@@ -1,0 +1,25 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+# Keep meta files – Unity needs them
+!*.meta
+# OS‑specific files
+.DS_Store
+Thumbs.db
+# IDE / editor files (optional – keep if you use them)
+*.csproj
+*.sln
+*.user
+*.unityproj
+*.pidb
+*.suo
+*.tmp
+*.booproj
+*.svd
+.idea/
+.vscode/
