@@ -1,0 +1,383 @@
+{
+  "checkpoint": "CP03-03",
+  "pack_name": "Exploration Asset Pack",
+  "status": "PASS",
+  "blender_version": "5.2.3 LTS",
+  "pack_blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Exploration\\AETHER_CP03_03_ExplorationPack_v001.blend",
+  "pack_blend_sha256": "9b097064cb1169c25136d1a74855511d0daf0d5f6cfdf2eb6d1c48af1ce66369",
+  "pack_blend_bytes": 556056,
+  "individual_blend_files": [
+    {
+      "asset": "AE_EXP_WoodenSignpost",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Exploration\\AE_EXP_WoodenSignpost_v001.blend",
+      "sha256": "4c2829fe6cde08398ccf99fb89db65905fa425e103d5eade03865dfa48139f01",
+      "bytes": 158867
+    },
+    {
+      "asset": "AE_EXP_RopeBridgeVariant",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Exploration\\AE_EXP_RopeBridgeVariant_v001.blend",
+      "sha256": "08862c7159285a20cfa72df0681237c41005ed993fba5620496e4716865273bd",
+      "bytes": 322757
+    },
+    {
+      "asset": "AE_EXP_StoneSteps",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Exploration\\AE_EXP_StoneSteps_v001.blend",
+      "sha256": "ab205333878619f8e3e95fa8a3c49009924b31135d12bd35df17fa151b959c22",
+      "bytes": 164645
+    },
+    {
+      "asset": "AE_EXP_ExplorerCampsite",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Exploration\\AE_EXP_ExplorerCampsite_v001.blend",
+      "sha256": "c88e7d846644daf1d15e89b25a34d83f4375c438e224199345df30b6c86f2650",
+      "bytes": 170141
+    },
+    {
+      "asset": "AE_EXP_WoodenLookoutPlatform",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Exploration\\AE_EXP_WoodenLookoutPlatform_v001.blend",
+      "sha256": "82b7011f648385dc139577d95e5f40727dadf926679b2465b65db85a9d5ac048",
+      "bytes": 199138
+    },
+    {
+      "asset": "AE_EXP_SupplyCrates",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Exploration\\AE_EXP_SupplyCrates_v001.blend",
+      "sha256": "4445d2142f45627adcec5eca31dca327019701178590f6a3d2bfee4cabda1c6a",
+      "bytes": 203228
+    }
+  ],
+  "fresh_process_reopened": true,
+  "asset_count": 6,
+  "total_triangles": 32490,
+  "total_vertices": 16749,
+  "shared_material_count": 15,
+  "materials": [
+    "AE_EXP_Accent_MarkerRose",
+    "AE_EXP_Accent_TrailTeal",
+    "AE_EXP_Campfire_Charcoal",
+    "AE_EXP_Campfire_Ember",
+    "AE_EXP_Fabric_CreamCanvas",
+    "AE_EXP_Fabric_WarmTan",
+    "AE_EXP_Lantern_WarmGlow",
+    "AE_EXP_Metal_ForgedIron",
+    "AE_EXP_Moss_CreviceGreen",
+    "AE_EXP_Rope_HempTan",
+    "AE_EXP_Stone_BaseSlate",
+    "AE_EXP_Stone_WeatheredGray",
+    "AE_EXP_Wood_CutBeam",
+    "AE_EXP_Wood_PlankWarm",
+    "AE_EXP_Wood_TimberDark"
+  ],
+  "geometry_issues": [],
+  "protected_files": {
+    "files_checked": 141,
+    "changed": [],
+    "missing": [],
+    "status": "PASS"
+  },
+  "renders": [
+    {
+      "asset": "AE_EXP_WoodenSignpost",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Review\\Exploration\\AE_EXP_WoodenSignpost.png",
+      "sha256": "5b0b59a9a522a6a1c743bad8ad9c88686c88519332e2de828e9bb56d92a1e4e8",
+      "bytes": 1367270
+    },
+    {
+      "asset": "AE_EXP_RopeBridgeVariant",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Review\\Exploration\\AE_EXP_RopeBridgeVariant.png",
+      "sha256": "3255b81444bf78851594c012f1c92ed0322b0b99acdb8edbb2fa288083ea3d32",
+      "bytes": 1480085
+    },
+    {
+      "asset": "AE_EXP_StoneSteps",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Review\\Exploration\\AE_EXP_StoneSteps.png",
+      "sha256": "92c04539af7cd558cf3f25d2237637101561cfd5d426c6419af4853685f86e6d",
+      "bytes": 1478270
+    },
+    {
+      "asset": "AE_EXP_ExplorerCampsite",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Review\\Exploration\\AE_EXP_ExplorerCampsite.png",
+      "sha256": "7ce430e9dde8c02228188ceedd8f2c7112b58f78010a2b2b4bb958ed37c87c1a",
+      "bytes": 1446851
+    },
+    {
+      "asset": "AE_EXP_WoodenLookoutPlatform",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Review\\Exploration\\AE_EXP_WoodenLookoutPlatform.png",
+      "sha256": "735a9bea603d4443a1326602f9a526a46d5dc2a4c9023d8e77d9cbf606eac953",
+      "bytes": 1488565
+    },
+    {
+      "asset": "AE_EXP_SupplyCrates",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Review\\Exploration\\AE_EXP_SupplyCrates.png",
+      "sha256": "d8397632fcfb61c3217dff132e19776420711caf86da12a5c9a8fabac5c1ede5",
+      "bytes": 1440755
+    },
+    {
+      "asset": "Ensemble_Overview",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Review\\Exploration\\AE_EXP_00_Ensemble_Overview.png",
+      "sha256": "7dd79b6058730d2a31eea3db26e26bd7dc84e0f38b2e55aafccda8f3383dc844",
+      "bytes": 1389730
+    }
+  ],
+  "assets": [
+    {
+      "name": "AE_EXP_WoodenSignpost",
+      "base_triangles": 1954,
+      "triangles": 1954,
+      "vertices": 1041,
+      "faces": 1118,
+      "modifiers": [],
+      "dimensions_m": [
+        1.61,
+        1.3609,
+        2.76
+      ],
+      "origin": [
+        -14.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.0,
+      "origin_to_ground_m": 0.0,
+      "materials": [
+        "AE_EXP_Stone_BaseSlate",
+        "AE_EXP_Stone_WeatheredGray",
+        "AE_EXP_Wood_TimberDark",
+        "AE_EXP_Wood_CutBeam",
+        "AE_EXP_Wood_PlankWarm",
+        "AE_EXP_Rope_HempTan",
+        "AE_EXP_Accent_TrailTeal",
+        "AE_EXP_Accent_MarkerRose",
+        "AE_EXP_Metal_ForgedIron",
+        "AE_EXP_Lantern_WarmGlow"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 41,
+      "closed_components": 41,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_EXP_RopeBridgeVariant",
+      "base_triangles": 16260,
+      "triangles": 16260,
+      "vertices": 8236,
+      "faces": 8190,
+      "modifiers": [],
+      "dimensions_m": [
+        9.41,
+        2.2104,
+        1.6373
+      ],
+      "origin": [
+        -7.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.0,
+      "origin_to_ground_m": 0.0,
+      "materials": [
+        "AE_EXP_Stone_WeatheredGray",
+        "AE_EXP_Stone_BaseSlate",
+        "AE_EXP_Wood_TimberDark",
+        "AE_EXP_Metal_ForgedIron",
+        "AE_EXP_Rope_HempTan",
+        "AE_EXP_Wood_PlankWarm",
+        "AE_EXP_Wood_CutBeam"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 181,
+      "closed_components": 181,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_EXP_StoneSteps",
+      "base_triangles": 1868,
+      "triangles": 1868,
+      "vertices": 1032,
+      "faces": 1202,
+      "modifiers": [],
+      "dimensions_m": [
+        3.16,
+        3.8542,
+        1.8122
+      ],
+      "origin": [
+        0.5,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.0,
+      "origin_to_ground_m": 0.0,
+      "materials": [
+        "AE_EXP_Stone_WeatheredGray",
+        "AE_EXP_Stone_BaseSlate",
+        "AE_EXP_Moss_CreviceGreen",
+        "AE_EXP_Accent_TrailTeal"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 49,
+      "closed_components": 49,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_EXP_ExplorerCampsite",
+      "base_triangles": 2420,
+      "triangles": 2420,
+      "vertices": 1360,
+      "faces": 1424,
+      "modifiers": [],
+      "dimensions_m": [
+        3.9526,
+        3.9557,
+        1.7923
+      ],
+      "origin": [
+        6.5,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.0,
+      "origin_to_ground_m": 0.0,
+      "materials": [
+        "AE_EXP_Stone_BaseSlate",
+        "AE_EXP_Wood_TimberDark",
+        "AE_EXP_Wood_PlankWarm",
+        "AE_EXP_Fabric_CreamCanvas",
+        "AE_EXP_Accent_TrailTeal",
+        "AE_EXP_Rope_HempTan",
+        "AE_EXP_Wood_CutBeam",
+        "AE_EXP_Fabric_WarmTan",
+        "AE_EXP_Stone_WeatheredGray",
+        "AE_EXP_Campfire_Charcoal",
+        "AE_EXP_Campfire_Ember",
+        "AE_EXP_Metal_ForgedIron"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 128,
+      "loose_vertices": 0,
+      "components": 48,
+      "closed_components": 44,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_EXP_WoodenLookoutPlatform",
+      "base_triangles": 5032,
+      "triangles": 5032,
+      "vertices": 2660,
+      "faces": 2788,
+      "modifiers": [],
+      "dimensions_m": [
+        3.66,
+        4.0632,
+        5.4428
+      ],
+      "origin": [
+        13.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.0,
+      "origin_to_ground_m": 0.0,
+      "materials": [
+        "AE_EXP_Stone_WeatheredGray",
+        "AE_EXP_Wood_TimberDark",
+        "AE_EXP_Rope_HempTan",
+        "AE_EXP_Wood_PlankWarm",
+        "AE_EXP_Wood_CutBeam",
+        "AE_EXP_Fabric_CreamCanvas",
+        "AE_EXP_Accent_TrailTeal",
+        "AE_EXP_Metal_ForgedIron",
+        "AE_EXP_Lantern_WarmGlow"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 92,
+      "closed_components": 92,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_EXP_SupplyCrates",
+      "base_triangles": 4956,
+      "triangles": 4956,
+      "vertices": 2420,
+      "faces": 2802,
+      "modifiers": [],
+      "dimensions_m": [
+        1.95,
+        1.62,
+        1.5229
+      ],
+      "origin": [
+        18.5,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.0,
+      "origin_to_ground_m": 0.0,
+      "materials": [
+        "AE_EXP_Wood_TimberDark",
+        "AE_EXP_Wood_PlankWarm",
+        "AE_EXP_Wood_CutBeam",
+        "AE_EXP_Metal_ForgedIron",
+        "AE_EXP_Accent_TrailTeal",
+        "AE_EXP_Accent_MarkerRose",
+        "AE_EXP_Fabric_CreamCanvas",
+        "AE_EXP_Rope_HempTan",
+        "AE_EXP_Fabric_WarmTan"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 360,
+      "loose_vertices": 0,
+      "components": 62,
+      "closed_components": 59,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    }
+  ]
+}

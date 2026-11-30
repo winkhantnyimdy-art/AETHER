@@ -1,0 +1,92 @@
+using UnityEngine;
+using UnityEngine.InputSystem;
+
+namespace Aether.M01
+{
+    /// <summary>Owns a private copy of the existing Player map; never changes project-wide actions.</summary>
+    [DefaultExecutionOrder(-100)]
+    public sealed class M01Input : MonoBehaviour
+    {
+        [SerializeField] private InputActionAsset sourceActions;
+        private InputActionMap playerMap;
+        private InputAction move, look, jump, sprint;
+        private InputAction releaseCursor, captureCursor, reset, zoom;
+
+        public bool GameplayActive => Application.isFocused && Cursor.lockState == CursorLockMode.Locked;
+        public Vector2 Move => GameplayActive ? move.ReadValue<Vector2>() : Vector2.zero;
+        public Vector2 Look => GameplayActive ? look.ReadValue<Vector2>() : Vector2.zero;
+        public bool JumpPressed => GameplayActive && jump.WasPressedThisFrame();
+        public bool Running => GameplayActive && sprint.IsPressed();
+        public bool ResetPressed => GameplayActive && reset.WasPressedThisFrame();
+        public float Zoom => GameplayActive ? zoom.ReadValue<Vector2>().y : 0f;
+
+        private void Awake()
+        {
+            if (sourceActions == null)
+            {
+                Debug.LogError("M01 requires the existing InputSystem_Actions asset.", this);
+                enabled = false;
+                return;
+            }
+
+            playerMap = sourceActions.FindActionMap("Player", true).Clone();
+            playerMap.bindingMask = InputBinding.MaskByGroup("Keyboard&Mouse");
+            move = playerMap.FindAction("Move", true);
+            look = playerMap.FindAction("Look", true);
+            jump = playerMap.FindAction("Jump", true);
+            sprint = playerMap.FindAction("Sprint", true);
+            releaseCursor = new InputAction("Release cursor", InputActionType.Button, "<Keyboard>/escape");
+            captureCursor = new InputAction("Capture cursor", InputActionType.Button, "<Mouse>/leftButton");
+            reset = new InputAction("Restart route", InputActionType.Button, "<Keyboard>/r");
+            zoom = new InputAction("Camera distance", InputActionType.Value, "<Mouse>/scroll");
+        }
+
+        private void OnEnable()
+        {
+            if (playerMap == null) return;
+            playerMap.Enable();
+            releaseCursor.Enable();
+            captureCursor.Enable();
+            reset.Enable();
+            zoom.Enable();
+            SetCursor(true);
+        }
+
+        private void Update()
+        {
+            if (releaseCursor.WasPressedThisFrame()) SetCursor(false);
+            else if (Application.isFocused && captureCursor.WasPressedThisFrame()) SetCursor(true);
+        }
+
+        private void OnApplicationFocus(bool focused)
+        {
+            // Never recapture automatically when the user returns from another window.
+            if (!focused) SetCursor(false);
+        }
+
+        private static void SetCursor(bool captured)
+        {
+            Cursor.lockState = captured ? CursorLockMode.Locked : CursorLockMode.None;
+            Cursor.visible = !captured;
+        }
+
+        private void OnDisable()
+        {
+            playerMap?.Disable();
+            releaseCursor?.Disable();
+            captureCursor?.Disable();
+            reset?.Disable();
+            zoom?.Disable();
+            SetCursor(false);
+        }
+
+        private void OnDestroy()
+        {
+            playerMap?.Dispose();
+            releaseCursor?.Dispose();
+            captureCursor?.Dispose();
+            reset?.Dispose();
+            zoom?.Dispose();
+        }
+    }
+}

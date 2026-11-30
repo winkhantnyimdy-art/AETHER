@@ -1,0 +1,94 @@
+{
+ "optimization": {
+  "source_working_blend": "Production/AETHER_CP05_YoungExplorer_v003_Animated.blend",
+  "export_ready_blend": "Production/AETHER_CP05_YoungExplorer_v004_ExportReady.blend",
+  "character_mesh_count": 33,
+  "total_bones": 26,
+  "deform_bones_exported": 22,
+  "control_bones_excluded": 4,
+  "character_materials": 26,
+  "pre_opt_base_tris": 28056,
+  "pre_opt_eval_tris_with_subsurf": 112488,
+  "post_opt_export_tris": 36308,
+  "triangle_reduction_percent": 67.72
+ },
+ "fbx_export": {
+  "fbx_path": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Export\\AETHER_CP05_YoungExplorer.fbx",
+  "fbx_size_bytes": 2637932,
+  "axis_forward": "-Z",
+  "axis_up": "Y",
+  "global_scale": 1.0,
+  "apply_scale_options": "FBX_SCALE_ALL",
+  "add_leaf_bones": false,
+  "use_armature_deform_only": true
+ },
+ "fbx_roundtrip_verification": {
+  "imported_armature_count": 1,
+  "imported_armature_scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "imported_mesh_count": 33,
+  "imported_non_character_objects": [],
+  "imported_bone_count": 22,
+  "imported_bones": [
+   "Root",
+   "Hips",
+   "Spine",
+   "Chest",
+   "Neck",
+   "Head",
+   "Shoulder.L",
+   "UpperArm.L",
+   "LowerArm.L",
+   "Hand.L",
+   "Shoulder.R",
+   "UpperArm.R",
+   "LowerArm.R",
+   "Hand.R",
+   "UpperLeg.L",
+   "LowerLeg.L",
+   "Foot.L",
+   "Toes.L",
+   "UpperLeg.R",
+   "LowerLeg.R",
+   "Foot.R",
+   "Toes.R"
+  ],
+  "leaf_bones_found": [],
+  "control_bones_leaked": [],
+  "imported_total_triangles": 36308,
+  "imported_actions": {
+   "YE_Armature|YE_Armature|YE_Fall_Loop": [
+    1.0,
+    20.0
+   ],
+   "YE_Armature|YE_Armature|YE_Idle": [
+    1.0,
+    48.0
+   ],
+   "YE_Armature|YE_Armature|YE_Jump_Airborne": [
+    1.0,
+    16.0
+   ],
+   "YE_Armature|YE_Armature|YE_Jump_Land": [
+    1.0,
+    12.0
+   ],
+   "YE_Armature|YE_Armature|YE_Jump_Start": [
+    1.0,
+    10.0
+   ],
+   "YE_Armature|YE_Armature|YE_Run": [
+    1.0,
+    16.0
+   ],
+   "YE_Armature|YE_Armature|YE_Walk": [
+    1.0,
+    24.0
+   ]
+  }
+ },
+ "pass": true
+}

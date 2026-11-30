@@ -1,0 +1,150 @@
+{
+  "checkpoint": "CP04-07",
+  "status": "PASS",
+  "creature_count": 6,
+  "total_mesh_parts": 87,
+  "total_base_triangles": 111192,
+  "total_evaluated_triangles": 280240,
+  "total_evaluated_vertices": 141656,
+  "total_materials": 88,
+  "protected_files": {
+    "files_checked": 220,
+    "changed": [],
+    "missing": [],
+    "status": "PASS"
+  },
+  "creatures": [
+    {
+      "checkpoint": "CP04-01",
+      "asset_name": "AE_CRE_MossDeer",
+      "status": "PASS",
+      "flying_creature": false,
+      "blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP04_Creatures\\Production\\AE_CRE_MossDeer_v001.blend",
+      "blend_sha256": "bff58231e4e1a9f12a1c73e8f39ceea0e048d37a16965e1b8b23406940d9b1f0",
+      "blend_bytes": 417179,
+      "mesh_part_count": 17,
+      "base_triangles": 24188,
+      "evaluated_triangles": 52760,
+      "evaluated_vertices": 26722,
+      "material_count": 17,
+      "dimensions_m": [
+        0.4472,
+        1.0527,
+        1.3365
+      ],
+      "min_z_world_m": 0.0,
+      "max_z_world_m": 1.3365,
+      "geometry_issues": []
+    },
+    {
+      "checkpoint": "CP04-02",
+      "asset_name": "AE_CRE_Puffling",
+      "status": "PASS",
+      "flying_creature": false,
+      "blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP04_Creatures\\Production\\AE_CRE_Puffling_v001.blend",
+      "blend_sha256": "76f7fb70d9e6a89aee348075d6b390d278b8af03dec1793b217aeeade1581886",
+      "blend_bytes": 337643,
+      "mesh_part_count": 14,
+      "base_triangles": 19652,
+      "evaluated_triangles": 42724,
+      "evaluated_vertices": 21760,
+      "material_count": 13,
+      "dimensions_m": [
+        0.5318,
+        0.5496,
+        0.5629
+      ],
+      "min_z_world_m": 0.0,
+      "max_z_world_m": 0.5629,
+      "geometry_issues": []
+    },
+    {
+      "checkpoint": "CP04-03",
+      "asset_name": "AE_CRE_EmberFox",
+      "status": "PASS",
+      "flying_creature": false,
+      "blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP04_Creatures\\Production\\AE_CRE_EmberFox_v001.blend",
+      "blend_sha256": "24a413c0ea57578e8a4eda1423b302a17fa5465c19f3040a63bd539f42970bbd",
+      "blend_bytes": 255709,
+      "mesh_part_count": 15,
+      "base_triangles": 13184,
+      "evaluated_triangles": 41404,
+      "evaluated_vertices": 20824,
+      "material_count": 18,
+      "dimensions_m": [
+        0.3953,
+        0.9551,
+        0.6797
+      ],
+      "min_z_world_m": 0.0,
+      "max_z_world_m": 0.6797,
+      "geometry_issues": []
+    },
+    {
+      "checkpoint": "CP04-04",
+      "asset_name": "AE_CRE_MossbackTurtle",
+      "status": "PASS",
+      "flying_creature": false,
+      "blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP04_Creatures\\Production\\AE_CRE_MossbackTurtle_v001.blend",
+      "blend_sha256": "53451a065699c2d96def137eee8b09c31799fa8587904b86ea6e0469c08cd907",
+      "blend_bytes": 441389,
+      "mesh_part_count": 15,
+      "base_triangles": 23440,
+      "evaluated_triangles": 46692,
+      "evaluated_vertices": 23688,
+      "material_count": 19,
+      "dimensions_m": [
+        0.6461,
+        0.8697,
+        0.629
+      ],
+      "min_z_world_m": 0.0,
+      "max_z_world_m": 0.629,
+      "geometry_issues": []
+    },
+    {
+      "checkpoint": "CP04-05",
+      "asset_name": "AE_CRE_MoonMoth",
+      "status": "PASS",
+      "flying_creature": true,
+      "blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP04_Creatures\\Production\\AE_CRE_MoonMoth_v001.blend",
+      "blend_sha256": "654f05c6d41934e1496a99e351e8fa4734f6f0f0b1e1cfa331ff4f3fc819ea70",
+      "blend_bytes": 233797,
+      "mesh_part_count": 16,
+      "base_triangles": 13884,
+      "evaluated_triangles": 40816,
+      "evaluated_vertices": 20570,
+      "material_count": 12,
+      "dimensions_m": [
+        0.9059,
+        0.2535,
+        0.5459
+      ],
+      "min_z_world_m": 0.1586,
+      "max_z_world_m": 0.7046,
+      "geometry_issues": []
+    },
+    {
+      "checkpoint": "CP04-06",
+      "asset_name": "AE_CRE_SkyJelly",
+      "status": "PASS",
+      "flying_creature": true,
+      "blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP04_Creatures\\Production\\AE_CRE_SkyJelly_v001.blend",
+      "blend_sha256": "d3ce652e5ac4b5a70966adbebcf50247fdab1d43dd0564a9a1c47c19d5b127c5",
+      "blend_bytes": 316939,
+      "mesh_part_count": 10,
+      "base_triangles": 16844,
+      "evaluated_triangles": 55844,
+      "evaluated_vertices": 28092,
+      "material_count": 9,
+      "dimensions_m": [
+        0.5949,
+        0.5953,
+        0.6532
+      ],
+      "min_z_world_m": 0.1368,
+      "max_z_world_m": 0.79,
+      "geometry_issues": []
+    }
+  ]
+}

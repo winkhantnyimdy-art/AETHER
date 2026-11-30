@@ -1,0 +1,2206 @@
+{
+ "blender": "5.2.3 LTS",
+ "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Character\\AETHER_CP03_01_YoungExplorer_v001.blend",
+ "scene": "Scene",
+ "fps": 24,
+ "unit_scale": 1.0,
+ "collections": {
+  "AE_CH_YoungExplorer_CP03": [
+   "AE_CH_YoungExplorer_CP03_ROOT",
+   "AE_CH_Tunic_Coat",
+   "AE_CH_Tunic_Layered_Hem_Panels",
+   "AE_CH_Inner_BlueGray_Layer",
+   "AE_CH_Tunic_FrontRight_Lapel",
+   "AE_CH_Leather_Straps_Belt",
+   "AE_CH_Metal_Buckles",
+   "AE_CH_Pouch_Satchel_Left",
+   "AE_CH_Pouch_Back",
+   "AE_CH_Pink_Geometric_Markings",
+   "AE_CH_Charm_Red_And_Ring_Green",
+   "AE_CH_Trousers_Plum",
+   "AE_CH_Boot_L_Shell",
+   "AE_CH_Boot_L_Sole",
+   "AE_CH_Boot_L_TealAccents",
+   "AE_CH_Boot_L_StrapsBuckles",
+   "AE_CH_Boot_R_Shell",
+   "AE_CH_Boot_R_Sole",
+   "AE_CH_Boot_R_TealAccents",
+   "AE_CH_Boot_R_StrapsBuckles",
+   "AE_CH_Sleeve_L",
+   "AE_CH_Sleeve_L_LeatherBands",
+   "AE_CH_Hand_L",
+   "AE_CH_Sleeve_R",
+   "AE_CH_Sleeve_R_LeatherBands",
+   "AE_CH_Hand_R",
+   "AE_CH_Sleeve_Markings",
+   "AE_CH_Face_Head",
+   "AE_CH_Eyes",
+   "AE_CH_Face_Seams",
+   "AE_CH_Scarf_Layers",
+   "AE_CH_Hood_Shell",
+   "AE_CH_Hood_Rim_Fold",
+   "AE_CH_Hood_Crease_Folds"
+  ],
+  "PREVIEW_Staging": [
+   "PREVIEW_Ground",
+   "PREVIEW_Key",
+   "PREVIEW_Fill",
+   "PREVIEW_Rim",
+   "CAM_01_Front",
+   "CAM_02_Back",
+   "CAM_03_Left",
+   "CAM_04_Right",
+   "CAM_05_ThreeQuarter",
+   "CAM_06_ReferenceAngle",
+   "CAM_07_RearThreeQuarter"
+  ]
+ },
+ "objects": [
+  {
+   "name": "AE_CH_Boot_L_Shell",
+   "type": "MESH",
+   "parent": "AE_CH_YoungExplorer_CP03_ROOT",
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "AE_CH_YoungExplorer_CP03"
+   ],
+   "modifiers": [
+    [
+     "Subdivision",
+     "SUBSURF"
+    ]
+   ],
+   "verts": 472,
+   "base_tris": 928,
+   "eval_tris": 3584,
+   "materials": [
+    "AE_CH_Boot_Brown",
+    "AE_CH_Leather_WarmTan"
+   ],
+   "uv_layers": [],
+   "vertex_groups": [],
+   "non_manifold_edges": 0,
+   "world_bbox": [
+    [
+     0.004999995231628418,
+     -0.17299999296665192,
+     0.029999999329447746
+    ],
+    [
+     0.19900000095367432,
+     0.09200000017881393,
+     0.2280000001192093
+    ]
+   ]
+  },
+  {
+   "name": "AE_CH_Boot_L_Sole",
+   "type": "MESH",
+   "parent": "AE_CH_YoungExplorer_CP03_ROOT",
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "AE_CH_YoungExplorer_CP03"
+   ],
+   "modifiers": [
+    [
+     "Subdivision",
+     "SUBSURF"
+    ]
+   ],
+   "verts": 152,
+   "base_tris": 296,
+   "eval_tris": 1104,
+   "materials": [
+    "AE_CH_Boot_Sole"
+   ],
+   "uv_layers": [],
+   "vertex_groups": [],
+   "non_manifold_edges": 0,
+   "world_bbox": [
+    [
+     0.01427999697625637,
+     -0.1876399964094162,
+     0.0
+    ],
+    [
+     0.1897200047969818,
+     0.08163999766111374,
+     0.0429999977350235
+    ]
+   ]
+  },
+  {
+   "name": "AE_CH_Boot_L_StrapsBuckles",
+   "type": "MESH",
+   "parent": "AE_CH_YoungExplorer_CP03_ROOT",
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "AE_CH_YoungExplorer_CP03"
+   ],
+   "modifiers": [],
+   "verts": 268,
+   "base_tris": 528,
+   "eval_tris": 528,
+   "materials": [
+    "AE_CH_Leather_Brown",
+    "AE_CH_Metal_WarmGray"
+   ],
+   "uv_layers": [],
+   "vertex_groups": [],
+   "non_manifold_edges": 0,
+   "world_bbox": [
+    [
+     0.008000001311302185,
+     -0.09804321825504303,
+     0.10899999737739563
+    ],
+    [
+     0.20100000500679016,
+     0.088043212890625,
+     0.18800000846385956
+    ]
+   ]
+  },
+  {
+   "name": "AE_CH_Boot_L_TealAccents",
+   "type": "MESH",
+   "parent": "AE_CH_YoungExplorer_CP03_ROOT",
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "AE_CH_YoungExplorer_CP03"
+   ],
+   "modifiers": [
+    [
+     "Subdivision",
+     "SUBSURF"
+    ]
+   ],
+   "verts": 172,
+   "base_tris": 332,
+   "eval_tris": 1264,
+   "materials": [
+    "AE_CH_Accent_Teal"
+   ],
+   "uv_layers": [],
+   "vertex_groups": [],
+   "non_manifold_edges": 0,
+   "world_bbox": [
+    [
+     0.016267258673906326,
+     -0.13663046061992645,
+     0.028779998421669006
+    ],
+    [
+     0.1877327263355255,
+     0.06499999761581421,
+     0.15321999788284302
+    ]
+   ]
+  },
+  {
+   "name": "AE_CH_Boot_R_Shell",
+   "type": "MESH",
+   "parent": "AE_CH_YoungExplorer_CP03_ROOT",
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "AE_CH_YoungExplorer_CP03"
+   ],
+   "modifiers": [
+    [
+     "Subdivision",
+     "SUBSURF"
+    ]
+   ],
+   "verts": 472,
+   "base_tris": 928,
+   "eval_tris": 3584,
+   "materials": [
+    "AE_CH_Boot_Brown",
+    "AE_CH_Leather_WarmTan"
+   ],
+   "uv_layers": [],
+   "vertex_groups": [],
+   "non_manifold_edges": 0,
+   "world_bbox": [
+    [
+     -0.19900000095367432,
+     -0.17299999296665192,
+     0.029999999329447746
+    ],
+    [
+     -0.004999995231628418,
+     0.09200000017881393,
+     0.2280000001192093
+    ]
+   ]
+  },
+  {
+   "name": "AE_CH_Boot_R_Sole",
+   "type": "MESH",
+   "parent": "AE_CH_YoungExplorer_CP03_ROOT",
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "AE_CH_YoungExplorer_CP03"
+   ],
+   "modifiers": [
+    [
+     "Subdivision",
+     "SUBSURF"
+    ]
+   ],
+   "verts": 152,
+   "base_tris": 296,
+   "eval_tris": 1104,
+   "materials": [
+    "AE_CH_Boot_Sole"
+   ],
+   "uv_layers": [],
+   "vertex_groups": [],
+   "non_manifold_edges": 0,
+   "world_bbox": [
+    [
+     -0.1897200047969818,
+     -0.1876399964094162,
+     0.0
+    ],
+    [
+     -0.01427999697625637,
+     0.08163999766111374,
+     0.0429999977350235
+    ]
+   ]
+  },
+  {
+   "name": "AE_CH_Boot_R_StrapsBuckles",
+   "type": "MESH",
+   "parent": "AE_CH_YoungExplorer_CP03_ROOT",
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "AE_CH_YoungExplorer_CP03"
+   ],
+   "modifiers": [],
+   "verts": 268,
+   "base_tris": 528,
+   "eval_tris": 528,
+   "materials": [
+    "AE_CH_Leather_Brown",
+    "AE_CH_Metal_WarmGray"
+   ],
+   "uv_layers": [],
+   "vertex_groups": [],
+   "non_manifold_edges": 0,
+   "world_bbox": [
+    [
+     -0.20100000500679016,
+     -0.09804321825504303,
+     0.10899999737739563
+    ],
+    [
+     -0.008000001311302185,
+     0.088043212890625,
+     0.18800000846385956
+    ]
+   ]
+  },
+  {
+   "name": "AE_CH_Boot_R_TealAccents",
+   "type": "MESH",
+   "parent": "AE_CH_YoungExplorer_CP03_ROOT",
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "AE_CH_YoungExplorer_CP03"
+   ],
+   "modifiers": [
+    [
+     "Subdivision",
+     "SUBSURF"
+    ]
+   ],
+   "verts": 172,
+   "base_tris": 332,
+   "eval_tris": 1264,
+   "materials": [
+    "AE_CH_Accent_Teal"
+   ],
+   "uv_layers": [],
+   "vertex_groups": [],
+   "non_manifold_edges": 0,
+   "world_bbox": [
+    [
+     -0.1877327263355255,
+     -0.13663046061992645,
+     0.028779998421669006
+    ],
+    [
+     -0.016267258673906326,
+     0.06499999761581421,
+     0.15321999788284302
+    ]
+   ]
+  },
+  {
+   "name": "AE_CH_Charm_Red_And_Ring_Green",
+   "type": "MESH",
+   "parent": "AE_CH_YoungExplorer_CP03_ROOT",
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "AE_CH_YoungExplorer_CP03"
+   ],
+   "modifiers": [],
+   "verts": 560,
+   "base_tris": 1096,
+   "eval_tris": 1096,
+   "materials": [
+    "AE_CH_Leather_Brown",
+    "AE_CH_Metal_WarmGray",
+    "AE_CH_Charm_Red",
+    "AE_CH_Tunic_Cream",
+    "AE_CH_Seam_Line",
+    "AE_CH_Ring_PaleGreen"
+   ],
+   "uv_layers": [],
+   "vertex_groups": [],
+   "non_manifold_edges": 0,
+   "world_bbox": [
+    [
+     -0.008328545838594437,
+     -0.21861058473587036,
+     0.4000000059604645
+    ],
+    [
+     0.07261097431182861,
+     -0.169161856174469,
+     0.6261921525001526
+    ]
+   ]
+  },
+  {
+   "name": "AE_CH_Eyes",
+   "type": "MESH",
+   "parent": "AE_CH_YoungExplorer_CP03_ROOT",
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "AE_CH_YoungExplorer_CP03"
+   ],
+   "modifiers": [],
+   "verts": 636,
+   "base_tris": 1240,
+   "eval_tris": 1240,
+   "materials": [
+    "AE_CH_Eye_Rim",
+    "AE_CH_Eye_Ring",
+    "AE_CH_Eye_Pupil",
+    "AE_CH_Eye_Glint"
+   ],
+   "uv_layers": [],
+   "vertex_groups": [],
+   "non_manifold_edges": 0,
+   "world_bbox": [
+    [
+     -0.11044560372829437,
+     -0.14277301728725433,
+     0.9070305228233337
+    ],
+    [
+     0.11044560372829437,
+     -0.09174178540706635,
+     1.0029693841934204
+    ]
+   ]
+  },
+  {
+   "name": "AE_CH_Face_Head",
+   "type": "MESH",
+   "parent": "AE_CH_YoungExplorer_CP03_ROOT",
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "AE_CH_YoungExplorer_CP03"
+   ],
+   "modifiers": [
+    [
+     "Subdivision",
+     "SUBSURF"
+    ]
+   ],
+   "verts": 478,
+   "base_tris": 952,
+   "eval_tris": 3920,
+   "materials": [
+    "AE_CH_Face_Pale"
+   ],
+   "uv_layers": [],
+   "vertex_groups": [],
+   "non_manifold_edges": 0,
+   "world_bbox": [
+    [
+     -0.16200000047683716,
+     -0.12999999523162842,
+     0.8149999976158142
+    ],
+    [
+     0.16200000047683716,
+     0.16600000858306885,
+     1.1050000190734863
+    ]
+   ]
+  },
+  {
+   "name": "AE_CH_Face_Seams",
+   "type": "MESH",
+   "parent": "AE_CH_YoungExplorer_CP03_ROOT",
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "AE_CH_YoungExplorer_CP03"
+   ],
+   "modifiers": [],
+   "verts": 240,
+   "base_tris": 464,
+   "eval_tris": 464,
+   "materials": [
+    "AE_CH_Seam_Line"
+   ],
+   "uv_layers": [],
+   "vertex_groups": [],
+   "non_manifold_edges": 0,
+   "world_bbox": [
+    [
+     -0.12576688826084137,
+     -0.12238826602697372,
+     0.893489420413971
+    ],
+    [
+     0.12576688826084137,
+     -0.0716017335653305,
+     1.006189227104187
+    ]
+   ]
+  },
+  {
+   "name": "AE_CH_Hand_L",
+   "type": "MESH",
+   "parent": "AE_CH_YoungExplorer_CP03_ROOT",
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "AE_CH_YoungExplorer_CP03"
+   ],
+   "modifiers": [
+    [
+     "Subdivision",
+     "SUBSURF"
+    ]
+   ],
+   "verts": 352,
+   "base_tris": 676,
+   "eval_tris": 2696,
+   "materials": [
+    "AE_CH_Glove_Cream",
+    "AE_CH_Leather_Brown"
+   ],
+   "uv_layers": [],
+   "vertex_groups": [],
+   "non_manifold_edges": 0,
+   "world_bbox": [
+    [
+     0.3758936822414398,
+     -0.06984071433544159,
+     0.4120326340198517
+    ],
+    [
+     0.4548708200454712,
+     0.02025376446545124,
+     0.5244699120521545
+    ]
+   ]
+  },
+  {
+   "name": "AE_CH_Hand_R",
+   "type": "MESH",
+   "parent": "AE_CH_YoungExplorer_CP03_ROOT",
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "AE_CH_YoungExplorer_CP03"
+   ],
+   "modifiers": [
+    [
+     "Subdivision",
+     "SUBSURF"
+    ]
+   ],
+   "verts": 352,
+   "base_tris": 676,
+   "eval_tris": 2696,
+   "materials": [
+    "AE_CH_Glove_Cream",
+    "AE_CH_Leather_Brown"
+   ],
+   "uv_layers": [],
+   "vertex_groups": [],
+   "non_manifold_edges": 0,
+   "world_bbox": [
+    [
+     -0.4548708200454712,
+     -0.06984071433544159,
+     0.4120326340198517
+    ],
+    [
+     -0.3758936822414398,
+     0.02025376446545124,
+     0.5244699120521545
+    ]
+   ]
+  },
+  {
+   "name": "AE_CH_Hood_Crease_Folds",
+   "type": "MESH",
+   "parent": "AE_CH_YoungExplorer_CP03_ROOT",
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "AE_CH_YoungExplorer_CP03"
+   ],
+   "modifiers": [
+    [
+     "Subdivision",
+     "SUBSURF"
+    ]
+   ],
+   "verts": 288,
+   "base_tris": 560,
+   "eval_tris": 2176,
+   "materials": [
+    "AE_CH_Hood_Ivory"
+   ],
+   "uv_layers": [],
+   "vertex_groups": [],
+   "non_manifold_edges": 0,
+   "world_bbox": [
+    [
+     -0.30128470063209534,
+     -0.2756815552711487,
+     0.8186962008476257
+    ],
+    [
+     0.2904011011123657,
+     -0.052497971802949905,
+     1.0612103939056396
+    ]
+   ]
+  },
+  {
+   "name": "AE_CH_Hood_Rim_Fold",
+   "type": "MESH",
+   "parent": "AE_CH_YoungExplorer_CP03_ROOT",
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "AE_CH_YoungExplorer_CP03"
+   ],
+   "modifiers": [
+    [
+     "Subdivision",
+     "SUBSURF"
+    ]
+   ],
+   "verts": 390,
+   "base_tris": 776,
+   "eval_tris": 3080,
+   "materials": [
+    "AE_CH_Hood_Ivory"
+   ],
+   "uv_layers": [],
+   "vertex_groups": [],
+   "non_manifold_edges": 0,
+   "world_bbox": [
+    [
+     -0.24404728412628174,
+     -0.29200857877731323,
+     0.8315349221229553
+    ],
+    [
+     0.24972684681415558,
+     -0.15711243450641632,
+     1.0535306930541992
+    ]
+   ]
+  },
+  {
+   "name": "AE_CH_Hood_Shell",
+   "type": "MESH",
+   "parent": "AE_CH_YoungExplorer_CP03_ROOT",
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "AE_CH_YoungExplorer_CP03"
+   ],
+   "modifiers": [
+    [
+     "Solidify",
+     "SOLIDIFY"
+    ],
+    [
+     "Subdivision",
+     "SUBSURF"
+    ]
+   ],
+   "verts": 1788,
+   "base_tris": 3484,
+   "eval_tris": 28816,
+   "materials": [
+    "AE_CH_Hood_Ivory",
+    "AE_CH_Hood_Inner_Shadow"
+   ],
+   "uv_layers": [],
+   "vertex_groups": [],
+   "non_manifold_edges": 92,
+   "world_bbox": [
+    [
+     -0.2978569567203522,
+     -0.2880898416042328,
+     0.763113260269165
+    ],
+    [
+     0.29320889711380005,
+     0.25661376118659973,
+     1.2999999523162842
+    ]
+   ]
+  },
+  {
+   "name": "AE_CH_Inner_BlueGray_Layer",
+   "type": "MESH",
+   "parent": "AE_CH_YoungExplorer_CP03_ROOT",
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "AE_CH_YoungExplorer_CP03"
+   ],
+   "modifiers": [
+    [
+     "Solidify",
+     "SOLIDIFY"
+    ],
+    [
+     "Subdivision",
+     "SUBSURF"
+    ]
+   ],
+   "verts": 81,
+   "base_tris": 128,
+   "eval_tris": 1280,
+   "materials": [
+    "AE_CH_Inner_BlueGray"
+   ],
+   "uv_layers": [],
+   "vertex_groups": [],
+   "non_manifold_edges": 32,
+   "world_bbox": [
+    [
+     -0.040638986974954605,
+     -0.1745162308216095,
+     0.4951484799385071
+    ],
+    [
+     0.10930880904197693,
+     -0.10713612288236618,
+     0.7713971138000488
+    ]
+   ]
+  },
+  {
+   "name": "AE_CH_Leather_Straps_Belt",
+   "type": "MESH",
+   "parent": "AE_CH_YoungExplorer_CP03_ROOT",
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "AE_CH_YoungExplorer_CP03"
+   ],
+   "modifiers": [],
+   "verts": 720,
+   "base_tris": 1416,
+   "eval_tris": 1416,
+   "materials": [
+    "AE_CH_Leather_Brown"
+   ],
+   "uv_layers": [],
+   "vertex_groups": [],
+   "non_manifold_edges": 0,
+   "world_bbox": [
+    [
+     -0.21234168112277985,
+     -0.18082647025585175,
+     0.43101754784584045
+    ],
+    [
+     0.24153800308704376,
+     0.18218174576759338,
+     0.798975944519043
+    ]
+   ]
+  },
+  {
+   "name": "AE_CH_Metal_Buckles",
+   "type": "MESH",
+   "parent": "AE_CH_YoungExplorer_CP03_ROOT",
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "AE_CH_YoungExplorer_CP03"
+   ],
+   "modifiers": [],
+   "verts": 80,
+   "base_tris": 152,
+   "eval_tris": 152,
+   "materials": [
+    "AE_CH_Metal_WarmGray"
+   ],
+   "uv_layers": [],
+   "vertex_groups": [],
+   "non_manifold_edges": 0,
+   "world_bbox": [
+    [
+     -0.10769174993038177,
+     -0.19285835325717926,
+     0.4690000116825104
+    ],
+    [
+     0.04821775108575821,
+     -0.14802268147468567,
+     0.7195188999176025
+    ]
+   ]
+  },
+  {
+   "name": "AE_CH_Pink_Geometric_Markings",
+   "type": "MESH",
+   "parent": "AE_CH_YoungExplorer_CP03_ROOT",
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "AE_CH_YoungExplorer_CP03"
+   ],
+   "modifiers": [],
+   "verts": 252,
+   "base_tris": 496,
+   "eval_tris": 496,
+   "materials": [
+    "AE_CH_Marking_RosePink"
+   ],
+   "uv_layers": [],
+   "vertex_groups": [],
+   "non_manifold_edges": 0,
+   "world_bbox": [
+    [
+     -0.16212230920791626,
+     -0.18423819541931152,
+     0.3779999911785126
+    ],
+    [
+     -0.03167666494846344,
+     -0.125982865691185,
+     0.6259999871253967
+    ]
+   ]
+  },
+  {
+   "name": "AE_CH_Pouch_Back",
+   "type": "MESH",
+   "parent": "AE_CH_YoungExplorer_CP03_ROOT",
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "AE_CH_YoungExplorer_CP03"
+   ],
+   "modifiers": [
+    [
+     "Subdivision",
+     "SUBSURF"
+    ]
+   ],
+   "verts": 178,
+   "base_tris": 340,
+   "eval_tris": 1408,
+   "materials": [
+    "AE_CH_Pouch_Leather",
+    "AE_CH_Leather_Brown",
+    "AE_CH_Leather_WarmTan",
+    "AE_CH_Metal_WarmGray"
+   ],
+   "uv_layers": [],
+   "vertex_groups": [],
+   "non_manifold_edges": 0,
+   "world_bbox": [
+    [
+     0.13763359189033508,
+     0.09191057085990906,
+     0.4121423363685608
+    ],
+    [
+     0.25188037753105164,
+     0.2016839236021042,
+     0.5176081657409668
+    ]
+   ]
+  },
+  {
+   "name": "AE_CH_Pouch_Satchel_Left",
+   "type": "MESH",
+   "parent": "AE_CH_YoungExplorer_CP03_ROOT",
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "AE_CH_YoungExplorer_CP03"
+   ],
+   "modifiers": [
+    [
+     "Subdivision",
+     "SUBSURF"
+    ]
+   ],
+   "verts": 332,
+   "base_tris": 624,
+   "eval_tris": 2592,
+   "materials": [
+    "AE_CH_Pouch_Leather",
+    "AE_CH_Pouch_WeatheredPatch",
+    "AE_CH_Leather_WarmTan",
+    "AE_CH_Leather_Brown",
+    "AE_CH_Metal_WarmGray"
+   ],
+   "uv_layers": [],
+   "vertex_groups": [],
+   "non_manifold_edges": 8,
+   "world_bbox": [
+    [
+     0.18331429362297058,
+     -0.18395744264125824,
+     0.3455105721950531
+    ],
+    [
+     0.33749842643737793,
+     -0.012962542474269867,
+     0.5137540698051453
+    ]
+   ]
+  },
+  {
+   "name": "AE_CH_Scarf_Layers",
+   "type": "MESH",
+   "parent": "AE_CH_YoungExplorer_CP03_ROOT",
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "AE_CH_YoungExplorer_CP03"
+   ],
+   "modifiers": [
+    [
+     "Subdivision",
+     "SUBSURF"
+    ]
+   ],
+   "verts": 1800,
+   "base_tris": 3596,
+   "eval_tris": 14360,
+   "materials": [
+    "AE_CH_Scarf_SandBeige",
+    "AE_CH_Scarf_Fold_Shade"
+   ],
+   "uv_layers": [],
+   "vertex_groups": [],
+   "non_manifold_edges": 0,
+   "world_bbox": [
+    [
+     -0.2687394618988037,
+     -0.2579730749130249,
+     0.7169517278671265
+    ],
+    [
+     0.27458471059799194,
+     0.24368032813072205,
+     0.9187352657318115
+    ]
+   ]
+  },
+  {
+   "name": "AE_CH_Sleeve_L",
+   "type": "MESH",
+   "parent": "AE_CH_YoungExplorer_CP03_ROOT",
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "AE_CH_YoungExplorer_CP03"
+   ],
+   "modifiers": [
+    [
+     "Solidify",
+     "SOLIDIFY"
+    ],
+    [
+     "Subdivision",
+     "SUBSURF"
+    ]
+   ],
+   "verts": 286,
+   "base_tris": 528,
+   "eval_tris": 4576,
+   "materials": [
+    "AE_CH_Tunic_Cream"
+   ],
+   "uv_layers": [],
+   "vertex_groups": [],
+   "non_manifold_edges": 44,
+   "world_bbox": [
+    [
+     0.08767412602901459,
+     -0.13475413620471954,
+     0.4302297830581665
+    ],
+    [
+     0.48682793974876404,
+     0.10299259424209595,
+     0.8233646750450134
+    ]
+   ]
+  },
+  {
+   "name": "AE_CH_Sleeve_L_LeatherBands",
+   "type": "MESH",
+   "parent": "AE_CH_YoungExplorer_CP03_ROOT",
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "AE_CH_YoungExplorer_CP03"
+   ],
+   "modifiers": [],
+   "verts": 408,
+   "base_tris": 788,
+   "eval_tris": 788,
+   "materials": [
+    "AE_CH_Leather_WarmTan",
+    "AE_CH_Leather_Brown"
+   ],
+   "uv_layers": [],
+   "vertex_groups": [],
+   "non_manifold_edges": 0,
+   "world_bbox": [
+    [
+     0.12269407510757446,
+     -0.15020188689231873,
+     0.4215065836906433
+    ],
+    [
+     0.4989665150642395,
+     0.11621446907520294,
+     0.806681752204895
+    ]
+   ]
+  },
+  {
+   "name": "AE_CH_Sleeve_Markings",
+   "type": "MESH",
+   "parent": "AE_CH_YoungExplorer_CP03_ROOT",
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "AE_CH_YoungExplorer_CP03"
+   ],
+   "modifiers": [],
+   "verts": 48,
+   "base_tris": 88,
+   "eval_tris": 88,
+   "materials": [
+    "AE_CH_Panel_Tan"
+   ],
+   "uv_layers": [],
+   "vertex_groups": [],
+   "non_manifold_edges": 0,
+   "world_bbox": [
+    [
+     -0.3013625741004944,
+     -0.10416747629642487,
+     0.611271321773529
+    ],
+    [
+     0.3013625741004944,
+     -0.08583252131938934,
+     0.638728678226471
+    ]
+   ]
+  },
+  {
+   "name": "AE_CH_Sleeve_R",
+   "type": "MESH",
+   "parent": "AE_CH_YoungExplorer_CP03_ROOT",
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "AE_CH_YoungExplorer_CP03"
+   ],
+   "modifiers": [
+    [
+     "Solidify",
+     "SOLIDIFY"
+    ],
+    [
+     "Subdivision",
+     "SUBSURF"
+    ]
+   ],
+   "verts": 286,
+   "base_tris": 528,
+   "eval_tris": 4576,
+   "materials": [
+    "AE_CH_Tunic_Cream"
+   ],
+   "uv_layers": [],
+   "vertex_groups": [],
+   "non_manifold_edges": 44,
+   "world_bbox": [
+    [
+     -0.4845481514930725,
+     -0.1375429630279541,
+     0.4302126169204712
+    ],
+    [
+     -0.08767412602901459,
+     0.10249069333076477,
+     0.8233646750450134
+    ]
+   ]
+  },
+  {
+   "name": "AE_CH_Sleeve_R_LeatherBands",
+   "type": "MESH",
+   "parent": "AE_CH_YoungExplorer_CP03_ROOT",
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "AE_CH_YoungExplorer_CP03"
+   ],
+   "modifiers": [],
+   "verts": 408,
+   "base_tris": 788,
+   "eval_tris": 788,
+   "materials": [
+    "AE_CH_Leather_WarmTan",
+    "AE_CH_Leather_Brown"
+   ],
+   "uv_layers": [],
+   "vertex_groups": [],
+   "non_manifold_edges": 0,
+   "world_bbox": [
+    [
+     -0.4989665150642395,
+     -0.15020188689231873,
+     0.4215065836906433
+    ],
+    [
+     -0.12269407510757446,
+     0.11567884683609009,
+     0.806681752204895
+    ]
+   ]
+  },
+  {
+   "name": "AE_CH_Trousers_Plum",
+   "type": "MESH",
+   "parent": "AE_CH_YoungExplorer_CP03_ROOT",
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "AE_CH_YoungExplorer_CP03"
+   ],
+   "modifiers": [
+    [
+     "Subdivision",
+     "SUBSURF"
+    ]
+   ],
+   "verts": 560,
+   "base_tris": 1108,
+   "eval_tris": 4392,
+   "materials": [
+    "AE_CH_Trousers_DeepPlum"
+   ],
+   "uv_layers": [],
+   "vertex_groups": [],
+   "non_manifold_edges": 0,
+   "world_bbox": [
+    [
+     -0.1934739500284195,
+     -0.11317692697048187,
+     0.20147253572940826
+    ],
+    [
+     0.19360904395580292,
+     0.1231769323348999,
+     0.4899999797344208
+    ]
+   ]
+  },
+  {
+   "name": "AE_CH_Tunic_Coat",
+   "type": "MESH",
+   "parent": "AE_CH_YoungExplorer_CP03_ROOT",
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "AE_CH_YoungExplorer_CP03"
+   ],
+   "modifiers": [
+    [
+     "Solidify",
+     "SOLIDIFY"
+    ],
+    [
+     "Subdivision",
+     "SUBSURF"
+    ]
+   ],
+   "verts": 704,
+   "base_tris": 1280,
+   "eval_tris": 11264,
+   "materials": [
+    "AE_CH_Tunic_Cream"
+   ],
+   "uv_layers": [],
+   "vertex_groups": [],
+   "non_manifold_edges": 128,
+   "world_bbox": [
+    [
+     -0.24920649826526642,
+     -0.19394896924495697,
+     0.35499998927116394
+    ],
+    [
+     0.25729259848594666,
+     0.19585245847702026,
+     0.7908118963241577
+    ]
+   ]
+  },
+  {
+   "name": "AE_CH_Tunic_FrontRight_Lapel",
+   "type": "MESH",
+   "parent": "AE_CH_YoungExplorer_CP03_ROOT",
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "AE_CH_YoungExplorer_CP03"
+   ],
+   "modifiers": [
+    [
+     "Solidify",
+     "SOLIDIFY"
+    ],
+    [
+     "Subdivision",
+     "SUBSURF"
+    ]
+   ],
+   "verts": 121,
+   "base_tris": 200,
+   "eval_tris": 1920,
+   "materials": [
+    "AE_CH_Tunic_Cream"
+   ],
+   "uv_layers": [],
+   "vertex_groups": [],
+   "non_manifold_edges": 40,
+   "world_bbox": [
+    [
+     -0.19709891080856323,
+     -0.19853156805038452,
+     0.35257723927497864
+    ],
+    [
+     -0.0011753878789022565,
+     -0.0821923241019249,
+     0.7611907720565796
+    ]
+   ]
+  },
+  {
+   "name": "AE_CH_Tunic_Layered_Hem_Panels",
+   "type": "MESH",
+   "parent": "AE_CH_YoungExplorer_CP03_ROOT",
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "AE_CH_YoungExplorer_CP03"
+   ],
+   "modifiers": [
+    [
+     "Bevel",
+     "BEVEL"
+    ]
+   ],
+   "verts": 980,
+   "base_tris": 1904,
+   "eval_tris": 3248,
+   "materials": [
+    "AE_CH_Tunic_Cream",
+    "AE_CH_Panel_Tan"
+   ],
+   "uv_layers": [],
+   "vertex_groups": [],
+   "non_manifold_edges": 0,
+   "world_bbox": [
+    [
+     -0.2731752395629883,
+     -0.21640492975711823,
+     0.23984311521053314
+    ],
+    [
+     0.28344956040382385,
+     0.2120363414287567,
+     0.5017067790031433
+    ]
+   ]
+  },
+  {
+   "name": "AE_CH_YoungExplorer_CP03_ROOT",
+   "type": "EMPTY",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "AE_CH_YoungExplorer_CP03"
+   ],
+   "modifiers": []
+  },
+  {
+   "name": "CAM_01_Front",
+   "type": "CAMERA",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    -3.116713047027588,
+    0.8359408974647522
+   ],
+   "rotation": [
+    1.5108681917190552,
+    -0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "PREVIEW_Staging"
+   ],
+   "modifiers": []
+  },
+  {
+   "name": "CAM_02_Back",
+   "type": "CAMERA",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    3.0841875076293945,
+    0.8361130952835083
+   ],
+   "rotation": [
+    1.5108681917190552,
+    8.726583189400117e-08,
+    3.1415927410125732
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "PREVIEW_Staging"
+   ],
+   "modifiers": []
+  },
+  {
+   "name": "CAM_03_Left",
+   "type": "CAMERA",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "location": [
+    3.1157219409942627,
+    -0.01769740879535675,
+    0.8369432687759399
+   ],
+   "rotation": [
+    1.5108681917190552,
+    -3.4253268665906944e-08,
+    1.5707961320877075
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "PREVIEW_Staging"
+   ],
+   "modifiers": []
+  },
+  {
+   "name": "CAM_04_Right",
+   "type": "CAMERA",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "location": [
+    -3.119123935699463,
+    -0.01769740879535675,
+    0.8371474146842957
+   ],
+   "rotation": [
+    1.5108681917190552,
+    3.068181086973709e-08,
+    -1.5707963705062866
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "PREVIEW_Staging"
+   ],
+   "modifiers": []
+  },
+  {
+   "name": "CAM_05_ThreeQuarter",
+   "type": "CAMERA",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "location": [
+    -1.8802708387374878,
+    -2.5247251987457275,
+    1.0009838342666626
+   ],
+   "rotation": [
+    1.4592615365982056,
+    -4.363628036685441e-08,
+    -0.643501341342926
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "PREVIEW_Staging"
+   ],
+   "modifiers": []
+  },
+  {
+   "name": "CAM_06_ReferenceAngle",
+   "type": "CAMERA",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "location": [
+    -0.3532724678516388,
+    -2.961634635925293,
+    1.2976661920547485
+   ],
+   "rotation": [
+    1.3557415008544922,
+    -5.797087254677535e-10,
+    -0.11942894011735916
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "PREVIEW_Staging"
+   ],
+   "modifiers": []
+  },
+  {
+   "name": "CAM_07_RearThreeQuarter",
+   "type": "CAMERA",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "location": [
+    1.863599419593811,
+    2.46710205078125,
+    0.9978718757629395
+   ],
+   "rotation": [
+    1.4592609405517578,
+    -8.132947471040097e-08,
+    2.498091459274292
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "PREVIEW_Staging"
+   ],
+   "modifiers": []
+  },
+  {
+   "name": "PREVIEW_Fill",
+   "type": "LIGHT",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "location": [
+    2.5999999046325684,
+    -1.899999976158142,
+    1.5
+   ],
+   "rotation": [
+    1.3272976875305176,
+    -1.5025971578097597e-08,
+    0.9397169351577759
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "PREVIEW_Staging"
+   ],
+   "modifiers": []
+  },
+  {
+   "name": "PREVIEW_Ground",
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "PREVIEW_Staging"
+   ],
+   "modifiers": [],
+   "verts": 257,
+   "base_tris": 510,
+   "eval_tris": 510,
+   "materials": [
+    "PREVIEW_Ground_Mat"
+   ],
+   "uv_layers": [],
+   "vertex_groups": [],
+   "non_manifold_edges": 0,
+   "world_bbox": [
+    [
+     -8.0,
+     -8.0,
+     0.0
+    ],
+    [
+     8.0,
+     8.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "PREVIEW_Key",
+   "type": "LIGHT",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "location": [
+    -2.0999999046325684,
+    -2.5999999046325684,
+    2.9000000953674316
+   ],
+   "rotation": [
+    0.9886377453804016,
+    3.785033086955991e-08,
+    -0.679413914680481
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "PREVIEW_Staging"
+   ],
+   "modifiers": []
+  },
+  {
+   "name": "PREVIEW_Rim",
+   "type": "LIGHT",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "location": [
+    0.699999988079071,
+    2.799999952316284,
+    2.5999999046325684
+   ],
+   "rotation": [
+    0.9886007905006409,
+    -6.076884062622412e-08,
+    2.8966140747070312
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "collections": [
+    "PREVIEW_Staging"
+   ],
+   "modifiers": []
+  }
+ ],
+ "materials": [
+  "AE_CH_Accent_Teal",
+  "AE_CH_Boot_Brown",
+  "AE_CH_Boot_Sole",
+  "AE_CH_Charm_Red",
+  "AE_CH_Eye_Glint",
+  "AE_CH_Eye_Pupil",
+  "AE_CH_Eye_Rim",
+  "AE_CH_Eye_Ring",
+  "AE_CH_Face_Pale",
+  "AE_CH_Glove_Cream",
+  "AE_CH_Hood_Inner_Shadow",
+  "AE_CH_Hood_Ivory",
+  "AE_CH_Inner_BlueGray",
+  "AE_CH_Leather_Brown",
+  "AE_CH_Leather_WarmTan",
+  "AE_CH_Marking_RosePink",
+  "AE_CH_Metal_WarmGray",
+  "AE_CH_Panel_Tan",
+  "AE_CH_Pouch_Leather",
+  "AE_CH_Pouch_WeatheredPatch",
+  "AE_CH_Ring_PaleGreen",
+  "AE_CH_Scarf_Fold_Shade",
+  "AE_CH_Scarf_SandBeige",
+  "AE_CH_Seam_Line",
+  "AE_CH_Trousers_DeepPlum",
+  "AE_CH_Tunic_Cream",
+  "PREVIEW_Ground_Mat"
+ ],
+ "actions": [],
+ "armatures": [],
+ "images": [],
+ "render_mesh_bbox": [
+  [
+   -8.0,
+   -8.0,
+   0.0
+  ],
+  [
+   8.0,
+   8.0,
+   1.2999999523162842
+  ]
+ ],
+ "render_mesh_dims": [
+  16.0,
+  16.0,
+  1.2999999523162842
+ ],
+ "total_base_tris": 28566,
+ "total_eval_tris": 112998,
+ "counts": {
+  "CAMERA": 7,
+  "EMPTY": 1,
+  "MESH": 34,
+  "LIGHT": 3
+ }
+}

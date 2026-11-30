@@ -1,0 +1,69 @@
+{
+  "saved_file_readback": "PASS",
+  "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP02_Character\\CP02_A\\production\\AETHER_CP02_A_YoungExplorer_Silhouette_v001.blend",
+  "sha256": "c31c74abf60b5da2b98fece75d6fddc15f129e18c09daed60adec34ea74341c1",
+  "height_m": 1.3000000715255737,
+  "character_mesh_objects": 56,
+  "scenes": 1,
+  "review_cameras": 6,
+  "packed_reference_byte_identical": true,
+  "rigs": 0,
+  "actions": 0,
+  "material_image_texture_nodes": 0,
+  "review_images_verified": [
+    {
+      "view": "Front",
+      "width_px": 1000,
+      "height_px": 1200,
+      "hash_verified": true
+    },
+    {
+      "view": "Back",
+      "width_px": 1000,
+      "height_px": 1200,
+      "hash_verified": true
+    },
+    {
+      "view": "Left",
+      "width_px": 1000,
+      "height_px": 1200,
+      "hash_verified": true
+    },
+    {
+      "view": "Right",
+      "width_px": 1000,
+      "height_px": 1200,
+      "hash_verified": true
+    },
+    {
+      "view": "ThreeQuarter",
+      "width_px": 1000,
+      "height_px": 1200,
+      "hash_verified": true
+    },
+    {
+      "view": "ReferenceAngle",
+      "width_px": 1000,
+      "height_px": 1200,
+      "hash_verified": true
+    }
+  ],
+  "review_sheets": [
+    {
+      "file": "AETHER_CP02_A_Silhouette_ContactSheet.png",
+      "dimensions_px": [
+        1800,
+        1600
+      ],
+      "sha256": "de098768a19ff007d11f54c8d5ebcfb16246f6cf3e1bf6fe6d83c8290884546a"
+    },
+    {
+      "file": "AETHER_CP02_A_Reference_Comparison.png",
+      "dimensions_px": [
+        1500,
+        1110
+      ],
+      "sha256": "441b2c2413ac5fe2f1b7e54bca2853660bb520be253564658a9a1fe6286b3b86"
+    }
+  ]
+}

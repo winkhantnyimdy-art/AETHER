@@ -1,0 +1,707 @@
+﻿[
+    {
+        "path":  "SourceArt\\CP01_C\\asset_inventory.csv",
+        "bytes":  7526,
+        "sha256":  "324F3FE8A636E2AA140E2F6449F8BB06B51B4DC570E76FB2B73EEF282DD49F55"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\asset_inventory.json",
+        "bytes":  43245,
+        "sha256":  "7EBCA50ACEFE1EE86BF6F3967F6A10D813749AF18829770AB333249D21B629A8"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\asset_inventory.md",
+        "bytes":  2820,
+        "sha256":  "FB6D28D1FFD6930189BFDEA338995F19FED0C2A4D219A34FD3243D62A1797C74"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\QUALITY_REPORT.md",
+        "bytes":  9276,
+        "sha256":  "9162B138B741F1791C201230A5389EF87E17FA45418502C0F44473B38F3C0830"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\README.md",
+        "bytes":  3343,
+        "sha256":  "37A2D3F20071730AAABE8BA195A9C29124EE653138D72CB2B977CBD34C66CE46"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\save_verification.json",
+        "bytes":  764,
+        "sha256":  "3ED575CBAF6056ED3D129FE6F2770A8224C262B371EC336381AC2BBE8A1D59D8"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\evidence\\atmosphere_overview.png",
+        "bytes":  1668282,
+        "sha256":  "055C47F8899050557CF5DE1E46EE180275A03D25CDF80539E2D9A1712096470D"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\evidence\\exploration_overview.png",
+        "bytes":  1794366,
+        "sha256":  "22C19FB420AEAB01492438FB55B42B68EC01BBAB6E75CF55CD4F3F1D4DBE1C90"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\evidence\\forest_detail_overview.png",
+        "bytes":  1704001,
+        "sha256":  "FD6CD687D070A6C754026985129A6F42AFC627A8C74159944AC81536B9D6E381"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\evidence\\forest_micro_detail.png",
+        "bytes":  1651244,
+        "sha256":  "9DF451CB96068FD8852B1870BF3A4488804F9A2F9E0AD1CBD4B8B8D9C0B84E63"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\evidence\\forest_overview.png",
+        "bytes":  1691501,
+        "sha256":  "5DF974BD6B4FBEAF8CAED39108D7DC975402C9B2122DA1B7365EC4404AF0C6D7"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\evidence\\island_side_validation.png",
+        "bytes":  1684019,
+        "sha256":  "F193DB4A0E489F3EEA501D9427135DCCCA1A5822B7B32AD9B17D2049C4CC7B63"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\evidence\\natural_overview.png",
+        "bytes":  1714957,
+        "sha256":  "D9EEBD356242277572E2C7EEC8A18C33DE600FCDAB43142F7A4369AE73144E72"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\evidence\\sunset_composition.png",
+        "bytes":  1923304,
+        "sha256":  "29CB105B288A0DE9C158C286D2655AA03DD4530750EF981563FF9528FACCDA2B"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\evidence\\terrain_modules_overview.png",
+        "bytes":  1682076,
+        "sha256":  "4EA834A15DCF88D082DD19BCF0E3776FCB8B09AF819728F1AB1F9409FB8367EF"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\evidence\\terrain_overview.png",
+        "bytes":  1758888,
+        "sha256":  "CF64735BAC744B9B304CD952B898FD4F0B4563D0DCE7A06D768D9E4A032371CA"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\production\\AETHER_CP01_C_AssetLibrary_v001.blend",
+        "bytes":  347981,
+        "sha256":  "D0510410BCB242D6FA8F9E2023D98C976D66D45BEFD0C8BE92386AC299B21229"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\production\\AETHER_CP01_C_AssetLibrary_v002.blend",
+        "bytes":  334368,
+        "sha256":  "0DDC67122CBEA7EEC2D9F0634F64764C21BC58FFBC0D17F0788A1011425EFCC1"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\production\\AETHER_CP01_C_working_001.blend",
+        "bytes":  106351,
+        "sha256":  "BA6A5224731EAD607F2C29065BE263CAE01DACBE1A77460F0AD725786E320F26"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\Review\\AETHER_CP01_C_Visual_Review_ContactSheet.png",
+        "bytes":  5379387,
+        "sha256":  "87C78990AE26F8AF8A44CCDA136D016E7EFEDEC5AF83D7F1CCC778DCE206D2C3"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\Review\\atmosphere_overview.png",
+        "bytes":  1668282,
+        "sha256":  "055C47F8899050557CF5DE1E46EE180275A03D25CDF80539E2D9A1712096470D"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\Review\\exploration_overview.png",
+        "bytes":  1794366,
+        "sha256":  "22C19FB420AEAB01492438FB55B42B68EC01BBAB6E75CF55CD4F3F1D4DBE1C90"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\Review\\forest_detail_overview.png",
+        "bytes":  1704001,
+        "sha256":  "FD6CD687D070A6C754026985129A6F42AFC627A8C74159944AC81536B9D6E381"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\Review\\forest_micro_detail.png",
+        "bytes":  1651244,
+        "sha256":  "9DF451CB96068FD8852B1870BF3A4488804F9A2F9E0AD1CBD4B8B8D9C0B84E63"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\Review\\forest_overview.png",
+        "bytes":  1691501,
+        "sha256":  "5DF974BD6B4FBEAF8CAED39108D7DC975402C9B2122DA1B7365EC4404AF0C6D7"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\Review\\island_side_validation.png",
+        "bytes":  1684019,
+        "sha256":  "F193DB4A0E489F3EEA501D9427135DCCCA1A5822B7B32AD9B17D2049C4CC7B63"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\Review\\natural_overview.png",
+        "bytes":  1714957,
+        "sha256":  "D9EEBD356242277572E2C7EEC8A18C33DE600FCDAB43142F7A4369AE73144E72"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\Review\\README.md",
+        "bytes":  3775,
+        "sha256":  "779DD0872AF488BE7B507A9036D9A6C8DC23020F6F5CD4FB58DDB24577780E45"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\Review\\review_manifest.json",
+        "bytes":  7559,
+        "sha256":  "5CBD7B9C9C10E0473E8CCFC1CA0C805C3FF83CE65C5B44CA3FE739B2A798E651"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\Review\\sunset_composition.png",
+        "bytes":  1923304,
+        "sha256":  "29CB105B288A0DE9C158C286D2655AA03DD4530750EF981563FF9528FACCDA2B"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\Review\\terrain_modules_overview.png",
+        "bytes":  1682076,
+        "sha256":  "4EA834A15DCF88D082DD19BCF0E3776FCB8B09AF819728F1AB1F9409FB8367EF"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\Review\\terrain_overview.png",
+        "bytes":  1758888,
+        "sha256":  "CF64735BAC744B9B304CD952B898FD4F0B4563D0DCE7A06D768D9E4A032371CA"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\Review\\Details\\cliff_rim_closeup.png",
+        "bytes":  1536198,
+        "sha256":  "5B2A4234352165E4F8003DB61D808E928BBD9D1A5FC762A4F0CF2E1267566091"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\Review\\Details\\clouds_closeup.png",
+        "bytes":  1523980,
+        "sha256":  "D30CF2E230B134D80EDEC4BBC1ABE1EDA66539EF344055849DCDCA773B767EA9"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\Review\\Details\\render_verification.json",
+        "bytes":  1601,
+        "sha256":  "2EF43B33FC3475CEE3B4441716A66763BB041AF5BE9B1B7145CEF08230CC8247"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\Review\\Details\\waterfall_closeup.png",
+        "bytes":  1735625,
+        "sha256":  "6CFC0E3513042EEE9890336EDFF7D03A49ACE87ABA7B25CD74ED59BF75D9E0B0"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\Review\\tools\\make_contact_sheet.ps1",
+        "bytes":  8423,
+        "sha256":  "FA4E44F26B880690C1CA51856F8A44E45EBCDDE4D26401BF97CEB9596B011E8D"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\Review\\tools\\prepare_review.py",
+        "bytes":  1991,
+        "sha256":  "D8B5AA9D62F681A8DA2649F990C36C4F81DC43FD3F85D88242B2B657F06AAEAD"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\Review\\tools\\render_review_details.py",
+        "bytes":  4400,
+        "sha256":  "E3A8B5E1C8CAEC3037D3E6207AFCCAFDC868D737631886A38AB07EBD0C040613"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\Review\\tools\\verify_review.py",
+        "bytes":  6005,
+        "sha256":  "DEFC6C65F6A3EC275E827A0E6EC5724670F7220DAAFB19C44B73BB693708CBB2"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\scripts\\audit_and_save.py",
+        "bytes":  7685,
+        "sha256":  "2CF03BEE2879EFC80E1F66F2A7BDD4EC7BB49B1161BBE7855581BF12BB290E88"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\scripts\\build_library.py",
+        "bytes":  11997,
+        "sha256":  "D8973C08E6F6A0A788C472E9D3F766F0D2A41AB74C830CB8B6B1C8AD68393531"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\scripts\\exploration_atmosphere.py",
+        "bytes":  8345,
+        "sha256":  "DE75B52A9ACF395A09398BB5661D36E472C3E699C4781E97F561A3B07A559AE9"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\scripts\\final_art_pass.py",
+        "bytes":  3570,
+        "sha256":  "D69BC0C24C3C7B38F84C49B74825374E689875E89CE99781E4688CA3351E68A2"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\scripts\\finish_geometry.py",
+        "bytes":  1667,
+        "sha256":  "8C1B45833749306BE7FB65BE0B07EFE3DE4660E9371411C49A78772F91C34234"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\scripts\\forest_natural.py",
+        "bytes":  7723,
+        "sha256":  "47E391722C161FBF7022FA5F69145FBDFF2C63D14ECA7678E4A9C605737DD2E9"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\scripts\\optimize_small_assets.py",
+        "bytes":  2967,
+        "sha256":  "D6BFABCDE1A5C6EDEA03A3CF81E9F5C1E4CE42D6A96FA16969F39E3AB743505E"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\scripts\\presentation.py",
+        "bytes":  7195,
+        "sha256":  "580560FC29808F1FA3966163B2B063452C506BE775E3B075B708B60C72EBB9EC"
+    },
+    {
+        "path":  "SourceArt\\CP01_C\\scripts\\refine_review.py",
+        "bytes":  3155,
+        "sha256":  "94702910454A1CB60581BEB26EEC33AC84F1047D2282A8F284F1C2B42811FD53"
+    },
+    {
+        "path":  "SourceArt\\CP02_Character\\CP02_A\\blockout_manifest.json",
+        "bytes":  2500,
+        "sha256":  "D7D4E352DEB8321649AAF6B39072C1515A54806473998484E225C3AD43AD2C80"
+    },
+    {
+        "path":  "SourceArt\\CP02_Character\\CP02_A\\preservation_after.json",
+        "bytes":  132,
+        "sha256":  "E1B062B3F5285F664C6B211727191172ADE76AFAE08613D17525C2E189DA6508"
+    },
+    {
+        "path":  "SourceArt\\CP02_Character\\CP02_A\\preservation_before.json",
+        "bytes":  13188,
+        "sha256":  "1180FC103066491A88F91E30132750928ED17C22F6659FC6DDF180F108F1BC84"
+    },
+    {
+        "path":  "SourceArt\\CP02_Character\\CP02_A\\README.md",
+        "bytes":  3546,
+        "sha256":  "86B9DDA33DED4D368648A21F7E11B708E837DF1CE7B32DE50C938031975FDF98"
+    },
+    {
+        "path":  "SourceArt\\CP02_Character\\CP02_A\\saved_file_verification.json",
+        "bytes":  1734,
+        "sha256":  "E72E6906D1E326A08E0A5A6D444A94678E21EC08EF2D47044E5215BB6FF4AF5D"
+    },
+    {
+        "path":  "SourceArt\\CP02_Character\\CP02_A\\production\\AETHER_CP02_A_Silhouette_working_001.blend",
+        "bytes":  304852,
+        "sha256":  "F675EA1C4F95BE2E02D0156C6E8B56ECB70B9F806BF3236638013E97DB4BF9A3"
+    },
+    {
+        "path":  "SourceArt\\CP02_Character\\CP02_A\\production\\AETHER_CP02_A_Silhouette_working_002.blend",
+        "bytes":  312064,
+        "sha256":  "07A189B7848210B35E098189ACA10F4B221E0B8A358FF65285CC3F010531C06B"
+    },
+    {
+        "path":  "SourceArt\\CP02_Character\\CP02_A\\production\\AETHER_CP02_A_YoungExplorer_Silhouette_v001.blend",
+        "bytes":  311863,
+        "sha256":  "C31C74ABF60B5DA2B98FECE75D6FDDC15F129E18C09DAED60ADEC34EA74341C1"
+    },
+    {
+        "path":  "SourceArt\\CP02_Character\\CP02_A\\production\\working_summary.json",
+        "bytes":  967,
+        "sha256":  "8C77DF580F3970953B9FF92133044127F382C00A5ED598310CF3FB8A3D2AC61B"
+    },
+    {
+        "path":  "SourceArt\\CP02_Character\\CP02_A\\Review\\01_Front.png",
+        "bytes":  1323510,
+        "sha256":  "81A824AA20127BA8D9D925B109F1F9624B9DF1382DE7FECA74A6CCE0B8F20CE9"
+    },
+    {
+        "path":  "SourceArt\\CP02_Character\\CP02_A\\Review\\02_Back.png",
+        "bytes":  1304387,
+        "sha256":  "7C9C3DADB3A5028117E095AEF5270401FED47AD03C47FCFDC415719BC62E05EC"
+    },
+    {
+        "path":  "SourceArt\\CP02_Character\\CP02_A\\Review\\03_Left.png",
+        "bytes":  1251074,
+        "sha256":  "7B9260076987DAB587F02E92E4EA411196C0217CB59AAA3FDDB8BCE9C2FC8511"
+    },
+    {
+        "path":  "SourceArt\\CP02_Character\\CP02_A\\Review\\04_Right.png",
+        "bytes":  1265692,
+        "sha256":  "8CD07FB7EAA7D9B7204E93193E191EDFB2A2420C8326A63DD5E44F8BE99A3835"
+    },
+    {
+        "path":  "SourceArt\\CP02_Character\\CP02_A\\Review\\05_ThreeQuarter.png",
+        "bytes":  1331065,
+        "sha256":  "1B6E11B5F7747FD7A979FB7E062105961DC13F5C688257B6CC74AE4C24C227F5"
+    },
+    {
+        "path":  "SourceArt\\CP02_Character\\CP02_A\\Review\\06_ReferenceAngle.png",
+        "bytes":  1312442,
+        "sha256":  "9ECD015FE83654230B1A7FC4568398F22ED54BFBFAD8BD2C71A0EDEF7473E2CF"
+    },
+    {
+        "path":  "SourceArt\\CP02_Character\\CP02_A\\Review\\AETHER_CP02_A_Reference_Comparison.png",
+        "bytes":  1277934,
+        "sha256":  "441B2C2413AC5FE2F1B7E54BCA2853660BB520BE253564658A9A1FE6286B3B86"
+    },
+    {
+        "path":  "SourceArt\\CP02_Character\\CP02_A\\Review\\AETHER_CP02_A_Silhouette_ContactSheet.png",
+        "bytes":  1789897,
+        "sha256":  "DE098768A19FF007D11F54C8D5EBCFB16246F6CF3E1BF6FE6D83C8290884546A"
+    },
+    {
+        "path":  "SourceArt\\CP02_Character\\CP02_A\\Review\\preview_Front.png",
+        "bytes":  1098503,
+        "sha256":  "E9B1EE33863257BEA8D76A8B6414BB54605B62752BC6657B850676A7157B78A9"
+    },
+    {
+        "path":  "SourceArt\\CP02_Character\\CP02_A\\Review\\preview_ThreeQuarter.png",
+        "bytes":  1110806,
+        "sha256":  "F636258FA06E1BBE2C767C9872AA368305D85DB6F72A4A736852DAA3721A4542"
+    },
+    {
+        "path":  "SourceArt\\CP02_Character\\CP02_A\\Review\\refined_Front.png",
+        "bytes":  1102969,
+        "sha256":  "51B5ECA17AD79B64D23E8AA48B3789ACB4B5296EE07A11E3FCD81B071A1A8D98"
+    },
+    {
+        "path":  "SourceArt\\CP02_Character\\CP02_A\\Review\\refined_ThreeQuarter.png",
+        "bytes":  1109345,
+        "sha256":  "4C9934362B0C9CA91547090A0B9261043CCAF2A9967D7999FA9A0ED758EC0077"
+    },
+    {
+        "path":  "SourceArt\\CP02_Character\\CP02_A\\scripts\\build_blockout.py",
+        "bytes":  22136,
+        "sha256":  "5B8AD123871C9809A08F896CE50111F47E49D09C2750673646FB6B20563E2E18"
+    },
+    {
+        "path":  "SourceArt\\CP02_Character\\CP02_A\\scripts\\capture_review.py",
+        "bytes":  4598,
+        "sha256":  "53E7B664649D4A4DB3D151620002A75D9469627C6FC874FE371546BAF971ACF0"
+    },
+    {
+        "path":  "SourceArt\\CP02_Character\\CP02_A\\scripts\\make_review_sheets.ps1",
+        "bytes":  4271,
+        "sha256":  "7ADD144C41CF3B62A68FEFCD1D26A11C42D4A46EC8471A483010BECE8F68382C"
+    },
+    {
+        "path":  "SourceArt\\CP02_Character\\CP02_A\\scripts\\preserve_inputs.py",
+        "bytes":  1950,
+        "sha256":  "1CD57EB3F4573583A361535B1CDFD82F942CA2778441136E86ABE9369D127CC5"
+    },
+    {
+        "path":  "SourceArt\\CP02_Character\\CP02_A\\scripts\\refine_blockout.py",
+        "bytes":  5632,
+        "sha256":  "860F9F73DE5353206BE835B8C79BED9DAC51D7ABDA5FF25A17753B861CEDCF53"
+    },
+    {
+        "path":  "SourceArt\\CP02_Character\\CP02_A\\scripts\\verify_saved_blockout.py",
+        "bytes":  2770,
+        "sha256":  "D403485A48CC7172437DCF8967FC0AB015D8E12D25BD473041B37BE42BAA6CFA"
+    },
+    {
+        "path":  "SourceArt\\CP02_Character\\References\\Aether Young Explorer Reference Sheet.png",
+        "bytes":  2259253,
+        "sha256":  "2004E2939ED40CC866041CF8504C3DBAA22BD4A9315C2CAF923CD7FE62900432"
+    },
+    {
+        "path":  "SourceArt\\CP02_Character\\References\\Young_Explorer_Reference.jpg",
+        "bytes":  29142,
+        "sha256":  "3ECE80AFCA5B92FD8126EBF848DB26AE97E43B16AA7F0B6720FB18286E4068CC"
+    },
+    {
+        "path":  "ProjectSettings\\AudioManager.asset",
+        "bytes":  413,
+        "sha256":  "AEEDEB3243F07B61DBBE854AA08B5EF6F0B5274DD9852AD9F6129DDE3E105A31"
+    },
+    {
+        "path":  "ProjectSettings\\ClusterInputManager.asset",
+        "bytes":  114,
+        "sha256":  "40E65DD214BF254955D2C8829CA8CE2130FD3510485560CE012E9A1DDD93E623"
+    },
+    {
+        "path":  "ProjectSettings\\DynamicsManager.asset",
+        "bytes":  1254,
+        "sha256":  "B7C9A9DC08B98990109D4346F68745E15E238DE400F96C583E53E1C83C743A78"
+    },
+    {
+        "path":  "ProjectSettings\\EditorBuildSettings.asset",
+        "bytes":  401,
+        "sha256":  "348BA1ECA4B0698957F264F877F76227B78583ACD3138FD5FC85BE92F158E261"
+    },
+    {
+        "path":  "ProjectSettings\\EditorSettings.asset",
+        "bytes":  1518,
+        "sha256":  "E604D57E55C4533BBCF097DA9E8C564AA5393F186BC793D01D60E0C3194B4847"
+    },
+    {
+        "path":  "ProjectSettings\\GraphicsSettings.asset",
+        "bytes":  2568,
+        "sha256":  "9C1BB28A2AAC0FEE9D3CFD844F6F345FE573F18D35A5C9FD3048B9E9A066C4DF"
+    },
+    {
+        "path":  "ProjectSettings\\InputManager.asset",
+        "bytes":  9731,
+        "sha256":  "7A1BB836A1008D26D0860D143E9D9DF7CA41731D30A72901B518063819C62DF2"
+    },
+    {
+        "path":  "ProjectSettings\\MemorySettings.asset",
+        "bytes":  1192,
+        "sha256":  "1E8379A461B10AE09F3F696911088C16875D63E87ED5F2D95DF9E1892703F9FD"
+    },
+    {
+        "path":  "ProjectSettings\\MultiplayerManager.asset",
+        "bytes":  157,
+        "sha256":  "ABA89FD1A1DDAD182727AD82727E536D27372E90328A8196DA2A4560398983DD"
+    },
+    {
+        "path":  "ProjectSettings\\NavMeshAreas.asset",
+        "bytes":  1308,
+        "sha256":  "80106CFA7E6181A1928B142C075F3E510D527441E3D79BC83590E4AC91E7CD66"
+    },
+    {
+        "path":  "ProjectSettings\\PackageManagerSettings.asset",
+        "bytes":  1003,
+        "sha256":  "A7DABBA589ABE7FC2B45BD3D3FBA3FE9BE97043492703F716DA2D9131C13A807"
+    },
+    {
+        "path":  "ProjectSettings\\Physics2DSettings.asset",
+        "bytes":  2028,
+        "sha256":  "E3CBDBF0BE15244B7B67D2F07BDB8E8981911C11A8C7FE8035F5261272FEC658"
+    },
+    {
+        "path":  "ProjectSettings\\PresetManager.asset",
+        "bytes":  146,
+        "sha256":  "29C125923FE6E29F90190D4FCE1C82D660E7051546E2C9D02908D18C9CF2436C"
+    },
+    {
+        "path":  "ProjectSettings\\ProjectSettings.asset",
+        "bytes":  25231,
+        "sha256":  "D9269ED73DB621EE4B4067977C44F2C949F17EEC5465EB810A64466980C00BDE"
+    },
+    {
+        "path":  "ProjectSettings\\ProjectVersion.txt",
+        "bytes":  85,
+        "sha256":  "50D98D63316B760ED3D7819E6C7A31BB0CCD40B2A7F4AD4901A2F073EAE1B734"
+    },
+    {
+        "path":  "ProjectSettings\\QualitySettings.asset",
+        "bytes":  3662,
+        "sha256":  "6814D6CC3EB850DD7D2A069A8B17BA9F7591DEBA8B1758A855978BD9C8627643"
+    },
+    {
+        "path":  "ProjectSettings\\ShaderGraphSettings.asset",
+        "bytes":  524,
+        "sha256":  "773803237466FFE9BBFED9ECEF9BBE25F63196DD47AB6B3003F0CD1649FD2BD0"
+    },
+    {
+        "path":  "ProjectSettings\\TagManager.asset",
+        "bytes":  657,
+        "sha256":  "23FC56B484AA3D7EDF5914CD3591F7A823CCEF5E3F3496F8A51F30388EAD63DC"
+    },
+    {
+        "path":  "ProjectSettings\\TimeManager.asset",
+        "bytes":  202,
+        "sha256":  "1A83E54ADBBDA7C9F4851103A0C6AB7F6448A3343D4EA5B7620452FA08416ECD"
+    },
+    {
+        "path":  "ProjectSettings\\UnityConnectSettings.asset",
+        "bytes":  943,
+        "sha256":  "D6034ACBEF6C9E3179866486C31EAB81FCBE5E7ED350CE71E0FA2B1449B77109"
+    },
+    {
+        "path":  "ProjectSettings\\URPProjectSettings.asset",
+        "bytes":  410,
+        "sha256":  "A3A626CB529CCFC0A82E388B8CD32BC60888F7226C33412FAD3BC50ABA802CD7"
+    },
+    {
+        "path":  "ProjectSettings\\VersionControlSettings.asset",
+        "bytes":  175,
+        "sha256":  "E8884DACDC17EBF61EFF77D6AA150FB644F4D7132682DFEDD1A84F56B21F3DEC"
+    },
+    {
+        "path":  "ProjectSettings\\VFXManager.asset",
+        "bytes":  308,
+        "sha256":  "F066C6483919961332415EE64204F74FE52F38C02E82892EB02B7A5B2E381F0E"
+    },
+    {
+        "path":  "ProjectSettings\\XRSettings.asset",
+        "bytes":  158,
+        "sha256":  "EDD2BEB4A2E388312B4B7DA241AA51070434005D82C59363F1237DD2E567585F"
+    },
+    {
+        "path":  "ProjectSettings\\Packages\\com.unity.ai.assistant\\Settings.json",
+        "bytes":  342,
+        "sha256":  "54BA37AABE4A7D2663325E93F66F063C6DCFDCAD92316CBADDBAD55FCBCB5698"
+    },
+    {
+        "path":  "Packages\\manifest.json",
+        "bytes":  2042,
+        "sha256":  "8ED0557CA3D81668741F1E56E84358A686900793ACE2BDEA9B58B1B972794BB8"
+    },
+    {
+        "path":  "Packages\\manifest.json.backup_20261106_132241",
+        "bytes":  2042,
+        "sha256":  "8ED0557CA3D81668741F1E56E84358A686900793ACE2BDEA9B58B1B972794BB8"
+    },
+    {
+        "path":  "Packages\\packages-lock.json",
+        "bytes":  14473,
+        "sha256":  "DDA822A8F777D1B8A12D7D7E6A138A0F0039BCB1F44B9768FD4EE00A3CAE25C4"
+    },
+    {
+        "path":  "CP01_B_SunsetIsland.blend",
+        "bytes":  115771,
+        "sha256":  "06627F7E433DABA3F9D2892CF32F2357217B809BC1A481EB77B6757E3D57AEB6"
+    },
+    {
+        "path":  "Assets\\InputSystem_Actions.inputactions",
+        "bytes":  41005,
+        "sha256":  "1C6CBB519D65ECFE19A29231735B7F54741A20AC1A8AD4F46A18E1BFB28A3C39"
+    },
+    {
+        "path":  "Assets\\InputSystem_Actions.inputactions.meta",
+        "bytes":  376,
+        "sha256":  "3B4E424A80F5B4FA76B6ABD774884A24285EAA61F22FF9BB20E5AD505FD8B569"
+    },
+    {
+        "path":  "Assets\\Readme.asset",
+        "bytes":  1144,
+        "sha256":  "6D098604E909B6A0E64FE5910C2719704864D49678BCF5413BD47B67E5490107"
+    },
+    {
+        "path":  "Assets\\Readme.asset.meta",
+        "bytes":  182,
+        "sha256":  "46C6B89AC1D47BD0C0D1A8B141AE3E32CD95D3E74C49381F0D9F942488C254CE"
+    },
+    {
+        "path":  "Assets\\Scenes.meta",
+        "bytes":  172,
+        "sha256":  "92598EF42AEAA7813A50E780BCEE1AD6C832B257592D09FFB0E6FB6116BB703F"
+    },
+    {
+        "path":  "Assets\\Settings.meta",
+        "bytes":  172,
+        "sha256":  "73C8E19843240273FACB0AF6BDBF430D719E397ADED705629594060CE25CE7AD"
+    },
+    {
+        "path":  "Assets\\TutorialInfo.meta",
+        "bytes":  172,
+        "sha256":  "07F022E5932C833D026E020B27D73452EBD781993B616D76003494AF1E140946"
+    },
+    {
+        "path":  "Assets\\Scenes\\SampleScene.unity",
+        "bytes":  11413,
+        "sha256":  "07FCE8B04804DDCCB3026DB5B43D8DC41BA138E49D50D36A5C24877081EACDCA"
+    },
+    {
+        "path":  "Assets\\Scenes\\SampleScene.unity.meta",
+        "bytes":  155,
+        "sha256":  "B5815A6B12AFAF810577BC89041C4CE46516C7CD6609693F8DB616F8E5584D80"
+    },
+    {
+        "path":  "Assets\\Settings\\DefaultVolumeProfile.asset",
+        "bytes":  23987,
+        "sha256":  "3A6F825E8D07FE8B9F3B52E7D4E2DFA0E22C555B22335ADB19F0ECC66DFA38DD"
+    },
+    {
+        "path":  "Assets\\Settings\\DefaultVolumeProfile.asset.meta",
+        "bytes":  189,
+        "sha256":  "EFBCB026CEE6B8E32FDF27018C06B0515296A6CCBB43969E792FEA270310700A"
+    },
+    {
+        "path":  "Assets\\Settings\\Mobile_Renderer.asset",
+        "bytes":  2189,
+        "sha256":  "2043EAF96A62493C1B43B600C02D8B6D1A5AEC5CA9CBCCB7AE9C6F9EC397245D"
+    },
+    {
+        "path":  "Assets\\Settings\\Mobile_Renderer.asset.meta",
+        "bytes":  189,
+        "sha256":  "A148EE2B4987B05B8FF7AE5F9BF84916184F77AEFDDC821DCEB551F5A69F8179"
+    },
+    {
+        "path":  "Assets\\Settings\\Mobile_RPAsset.asset",
+        "bytes":  4345,
+        "sha256":  "867614875F5AFC87B9712CEEC320D81A119FFA65AAED7FFC4AF9B00BA148B282"
+    },
+    {
+        "path":  "Assets\\Settings\\Mobile_RPAsset.asset.meta",
+        "bytes":  189,
+        "sha256":  "53EA46647712C615FD1A3F2E0DDDFA8559EEEDC649E9A1DBF93FF913DE28544C"
+    },
+    {
+        "path":  "Assets\\Settings\\PC_Renderer.asset",
+        "bytes":  3439,
+        "sha256":  "3D0B01D8DED3327263B6690BE128A3DE58D17C514943AE42FE743A3E084A9C79"
+    },
+    {
+        "path":  "Assets\\Settings\\PC_Renderer.asset.meta",
+        "bytes":  189,
+        "sha256":  "B5DF8DDB2708C6ED4C133A5FF9EE95A75CC20E4EE3ED6181366A61AEDBAF31EC"
+    },
+    {
+        "path":  "Assets\\Settings\\PC_RPAsset.asset",
+        "bytes":  4364,
+        "sha256":  "BCEF31006339D245D47D5E8AD208F9F34471618496D08E9F9D06E8D449C71D97"
+    },
+    {
+        "path":  "Assets\\Settings\\PC_RPAsset.asset.meta",
+        "bytes":  189,
+        "sha256":  "BB469B9B6F318E9E9BED29C3B2E73E79371C04743C6F95DD6603941F1CD3E53E"
+    },
+    {
+        "path":  "Assets\\Settings\\SampleSceneProfile.asset",
+        "bytes":  3703,
+        "sha256":  "A8677D4BAC051D24CAA11CD622E39F968155EE277BFCE132274F1DE225692FE9"
+    },
+    {
+        "path":  "Assets\\Settings\\SampleSceneProfile.asset.meta",
+        "bytes":  182,
+        "sha256":  "2E23ABC214069F0ADBF2B2207F1DB54BE7876629EC2A3681D0F4AA5B61622EF0"
+    },
+    {
+        "path":  "Assets\\Settings\\UniversalRenderPipelineGlobalSettings.asset",
+        "bytes":  14322,
+        "sha256":  "C85030367967BD6B663B7532D985042BA1A2A94CF76251B4343D7E9594A263EA"
+    },
+    {
+        "path":  "Assets\\Settings\\UniversalRenderPipelineGlobalSettings.asset.meta",
+        "bytes":  189,
+        "sha256":  "F61661D8BC8DBE531DAF09F6211EF978C7BA145C9207C8E76524396AE0722D7C"
+    },
+    {
+        "path":  "Assets\\TutorialInfo\\Icons.meta",
+        "bytes":  193,
+        "sha256":  "546E7D7AF6B4D5E17D284C8F1188D05472E681911B8359905EE9B9E20769A106"
+    },
+    {
+        "path":  "Assets\\TutorialInfo\\Layout.wlt",
+        "bytes":  15479,
+        "sha256":  "0A18BF035AA7CE914F19F7CE6B60A5A2D33E2371AF6F492A8EA7A1BC78755B8B"
+    },
+    {
+        "path":  "Assets\\TutorialInfo\\Layout.wlt.meta",
+        "bytes":  176,
+        "sha256":  "B8745A251DF078FFA75DBAAC0C4C6DEBECB61AB306B5B119A490CE6C635A11D8"
+    },
+    {
+        "path":  "Assets\\TutorialInfo\\Scripts.meta",
+        "bytes":  193,
+        "sha256":  "930D0C8276CEA1559A3E315F8500EA6CA8B58D980EEE3B44AAA1D461742C47E0"
+    },
+    {
+        "path":  "Assets\\TutorialInfo\\Icons\\URP.png",
+        "bytes":  24069,
+        "sha256":  "1D17A9FF3537859ABE2C008603D29D90CF43191AE77AA386167CC65E53BA03D9"
+    },
+    {
+        "path":  "Assets\\TutorialInfo\\Icons\\URP.png.meta",
+        "bytes":  3156,
+        "sha256":  "B330F1FCFC4E6CECCC95FC34A38434141603469B135633E1C4E8A03C19F9FDBC"
+    },
+    {
+        "path":  "Assets\\TutorialInfo\\Scripts\\Editor.meta",
+        "bytes":  193,
+        "sha256":  "7036BDBC8AF05799B5FD508484343B35C28A68B390198DA4673D34357D7D667F"
+    },
+    {
+        "path":  "Assets\\TutorialInfo\\Scripts\\Readme.cs",
+        "bytes":  302,
+        "sha256":  "C09C93844F93EB252A6FB39C222D169C63A63E96008FD040B9E7628C3E7CCC2E"
+    },
+    {
+        "path":  "Assets\\TutorialInfo\\Scripts\\Readme.cs.meta",
+        "bytes":  317,
+        "sha256":  "80A3DF9969FAB6E656583EE9BBCA884D0507E2B7DE3417F6EA3118FBA901CD60"
+    },
+    {
+        "path":  "Assets\\TutorialInfo\\Scripts\\Editor\\ReadmeEditor.cs",
+        "bytes":  6677,
+        "sha256":  "D2023934BC2BE23AF69CD930ADE85EFF41C5DB0A6F6666B05324B975BEFDB5B5"
+    },
+    {
+        "path":  "Assets\\TutorialInfo\\Scripts\\Editor\\ReadmeEditor.cs.meta",
+        "bytes":  264,
+        "sha256":  "F59080B424C16FA13EDD105BF006FDBAD98C11FCE0C921043E63C8877F144CD9"
+    }
+]

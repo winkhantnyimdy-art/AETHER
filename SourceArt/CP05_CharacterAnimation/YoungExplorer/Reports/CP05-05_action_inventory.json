@@ -1,0 +1,89 @@
+{
+ "fps": 24,
+ "actions": [
+  {
+   "name": "YE_Idle",
+   "frame_start": 1,
+   "frame_end": 48,
+   "baked_end_keyframe": 49,
+   "duration_frames": 48,
+   "fps": 24,
+   "duration_seconds": 2.0,
+   "looping": true,
+   "fake_user": true,
+   "description": "Subtle breathing, hip weight shift, head curiosity, arm lag"
+  },
+  {
+   "name": "YE_Walk",
+   "frame_start": 1,
+   "frame_end": 24,
+   "baked_end_keyframe": 25,
+   "duration_frames": 24,
+   "fps": 24,
+   "duration_seconds": 1.0,
+   "looping": true,
+   "fake_user": true,
+   "description": "In-place 24f walk cycle: heel strike, passing lift, arm swing"
+  },
+  {
+   "name": "YE_Run",
+   "frame_start": 1,
+   "frame_end": 16,
+   "baked_end_keyframe": 17,
+   "duration_frames": 16,
+   "fps": 24,
+   "duration_seconds": 0.667,
+   "looping": true,
+   "fake_user": true,
+   "description": "In-place 16f run cycle: forward lean, flight phase, strong stride"
+  },
+  {
+   "name": "YE_Jump_Start",
+   "frame_start": 1,
+   "frame_end": 10,
+   "baked_end_keyframe": 10,
+   "duration_frames": 10,
+   "fps": 24,
+   "duration_seconds": 0.417,
+   "looping": false,
+   "fake_user": true,
+   "description": "Non-looping anticipation squat + explosive launch into airborne"
+  },
+  {
+   "name": "YE_Jump_Airborne",
+   "frame_start": 1,
+   "frame_end": 16,
+   "baked_end_keyframe": 17,
+   "duration_frames": 16,
+   "fps": 24,
+   "duration_seconds": 0.667,
+   "looping": true,
+   "fake_user": true,
+   "description": "Cyclic airborne hover with asymmetric knee tuck and breeze motion"
+  },
+  {
+   "name": "YE_Fall_Loop",
+   "frame_start": 1,
+   "frame_end": 20,
+   "baked_end_keyframe": 21,
+   "duration_frames": 20,
+   "fps": 24,
+   "duration_seconds": 0.833,
+   "looping": true,
+   "fake_user": true,
+   "description": "Cyclic descent loop: downward gaze, balance arms, bracing legs"
+  },
+  {
+   "name": "YE_Jump_Land",
+   "frame_start": 1,
+   "frame_end": 12,
+   "baked_end_keyframe": 12,
+   "duration_frames": 12,
+   "fps": 24,
+   "duration_seconds": 0.5,
+   "looping": false,
+   "fake_user": true,
+   "description": "Non-looping touchdown impact squash + overshoot recovery to Idle"
+  }
+ ]
+}

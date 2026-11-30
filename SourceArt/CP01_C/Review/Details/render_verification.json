@@ -1,0 +1,48 @@
+{
+  "source_blend": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP01_C\\production\\AETHER_CP01_C_AssetLibrary_v002.blend",
+  "source_blend_sha256_after": "0ddc67122cbea7eec2d9f0634f64764c21bc58ffbc0d17f0788a1011425efcc1",
+  "background_process": true,
+  "blend_saved": false,
+  "source_mesh_digest_before": "2b03a087d80cc883525081873f2e44731521380c9796e38da313bf1ddd834710",
+  "source_mesh_digest_after": "2b03a087d80cc883525081873f2e44731521380c9796e38da313bf1ddd834710",
+  "source_models_unchanged": true,
+  "detail_renders": [
+    {
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP01_C\\Review\\Details\\waterfall_closeup.png",
+      "objects": [
+        "AE_ATM_Waterfall_Ribbon"
+      ],
+      "resolution": [
+        1200,
+        1500
+      ],
+      "type": "isolated detail render",
+      "camera_only_changes": true
+    },
+    {
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP01_C\\Review\\Details\\clouds_closeup.png",
+      "objects": [
+        "AE_ATM_Cloud_A",
+        "AE_ATM_Cloud_B"
+      ],
+      "resolution": [
+        1600,
+        1000
+      ],
+      "type": "isolated detail render",
+      "camera_only_changes": true
+    },
+    {
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP01_C\\Review\\Details\\cliff_rim_closeup.png",
+      "objects": [
+        "AE_TRN_Island_Main_45m"
+      ],
+      "resolution": [
+        1600,
+        1000
+      ],
+      "type": "intentional close crop",
+      "camera_only_changes": true
+    }
+  ]
+}

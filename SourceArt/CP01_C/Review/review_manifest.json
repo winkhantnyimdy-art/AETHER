@@ -1,0 +1,191 @@
+{
+  "purpose": "CP01-C review preparation only; no CP01-D or Unity integration",
+  "source_blend": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP01_C\\production\\AETHER_CP01_C_AssetLibrary_v002.blend",
+  "source_blend_sha256_before": "0ddc67122cbea7eec2d9f0634f64764c21bc58ffbc0d17f0788a1011425efcc1",
+  "source_evidence_directory": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP01_C\\evidence",
+  "review_directory": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP01_C\\Review",
+  "copies": [
+    {
+      "filename": "atmosphere_overview.png",
+      "source": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP01_C\\evidence\\atmosphere_overview.png",
+      "copy": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP01_C\\Review\\atmosphere_overview.png",
+      "sha256": "055c47f8899050557cf5de1e46ee180275a03d25cdf80539e2d9a1712096470d",
+      "byte_identical": true,
+      "dimensions_px": [
+        1600,
+        1050
+      ]
+    },
+    {
+      "filename": "exploration_overview.png",
+      "source": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP01_C\\evidence\\exploration_overview.png",
+      "copy": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP01_C\\Review\\exploration_overview.png",
+      "sha256": "22c19fb420aeab01492438fb55b42b68ec01bbab6e75cf55cd4f3f1d4dbe1c90",
+      "byte_identical": true,
+      "dimensions_px": [
+        1600,
+        1050
+      ]
+    },
+    {
+      "filename": "forest_detail_overview.png",
+      "source": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP01_C\\evidence\\forest_detail_overview.png",
+      "copy": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP01_C\\Review\\forest_detail_overview.png",
+      "sha256": "fd6cd687d070a6c754026985129a6f42afc627a8c74159944ac81536b9d6e381",
+      "byte_identical": true,
+      "dimensions_px": [
+        1600,
+        1050
+      ]
+    },
+    {
+      "filename": "forest_micro_detail.png",
+      "source": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP01_C\\evidence\\forest_micro_detail.png",
+      "copy": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP01_C\\Review\\forest_micro_detail.png",
+      "sha256": "9df451cb96068fd8852b1870bf3a4488804f9a2f9e0ad1cbd4b8b8d9c0b84e63",
+      "byte_identical": true,
+      "dimensions_px": [
+        1600,
+        1050
+      ]
+    },
+    {
+      "filename": "forest_overview.png",
+      "source": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP01_C\\evidence\\forest_overview.png",
+      "copy": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP01_C\\Review\\forest_overview.png",
+      "sha256": "5df974bd6b4fbeaf8caed39108d7dc975402c9b2122da1b7365ec4404af0c6d7",
+      "byte_identical": true,
+      "dimensions_px": [
+        1600,
+        1050
+      ]
+    },
+    {
+      "filename": "island_side_validation.png",
+      "source": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP01_C\\evidence\\island_side_validation.png",
+      "copy": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP01_C\\Review\\island_side_validation.png",
+      "sha256": "f193db4a0e489f3eea501d9427135dccca1a5822b7b32ad9b17d2049c4cc7b63",
+      "byte_identical": true,
+      "dimensions_px": [
+        1600,
+        1050
+      ]
+    },
+    {
+      "filename": "natural_overview.png",
+      "source": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP01_C\\evidence\\natural_overview.png",
+      "copy": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP01_C\\Review\\natural_overview.png",
+      "sha256": "d9eebd356242277572e2c7eec8a18c33de600fcdab43142f7a4369ae73144e72",
+      "byte_identical": true,
+      "dimensions_px": [
+        1600,
+        1050
+      ]
+    },
+    {
+      "filename": "sunset_composition.png",
+      "source": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP01_C\\evidence\\sunset_composition.png",
+      "copy": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP01_C\\Review\\sunset_composition.png",
+      "sha256": "29cb105b288a0de9c158c286d2655aa03dd4530750ef981563ff9528faccda2b",
+      "byte_identical": true,
+      "dimensions_px": [
+        1600,
+        1100
+      ]
+    },
+    {
+      "filename": "terrain_modules_overview.png",
+      "source": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP01_C\\evidence\\terrain_modules_overview.png",
+      "copy": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP01_C\\Review\\terrain_modules_overview.png",
+      "sha256": "4ea834a15dcf88d082dd19bcf0e3776fcb8b09af819728f1ab1f9409fb8367ef",
+      "byte_identical": true,
+      "dimensions_px": [
+        1600,
+        1050
+      ]
+    },
+    {
+      "filename": "terrain_overview.png",
+      "source": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP01_C\\evidence\\terrain_overview.png",
+      "copy": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP01_C\\Review\\terrain_overview.png",
+      "sha256": "cf64735bac744b9b304cd952b898fd4f0b4563d0dce7a06d768d9e4a032371ca",
+      "byte_identical": true,
+      "dimensions_px": [
+        1600,
+        1050
+      ]
+    }
+  ],
+  "contact_sheet": {
+    "path": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP01_C\\Review\\AETHER_CP01_C_Visual_Review_ContactSheet.png",
+    "dimensions_px": [
+      3600,
+      4560
+    ],
+    "sha256": "87c78990ae26f8af8a44ccda136d016e7efedec5af83d7f1ccc778dce206d2c3",
+    "image_panels": 13,
+    "note_panel": true
+  },
+  "detail_renders": [
+    {
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP01_C\\Review\\Details\\waterfall_closeup.png",
+      "objects": [
+        "AE_ATM_Waterfall_Ribbon"
+      ],
+      "resolution": [
+        1200,
+        1500
+      ],
+      "type": "isolated detail render",
+      "camera_only_changes": true,
+      "dimensions_px": [
+        1200,
+        1500
+      ],
+      "sha256": "6cfc0e3513042eee9890336edff7d03a49ace87aba7b25cd74ed59bf75d9e0b0"
+    },
+    {
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP01_C\\Review\\Details\\clouds_closeup.png",
+      "objects": [
+        "AE_ATM_Cloud_A",
+        "AE_ATM_Cloud_B"
+      ],
+      "resolution": [
+        1600,
+        1000
+      ],
+      "type": "isolated detail render",
+      "camera_only_changes": true,
+      "dimensions_px": [
+        1600,
+        1000
+      ],
+      "sha256": "d30cf2e230b134d80edec4bbc1abe1eda66539ef344055849dcdca773b767ea9"
+    },
+    {
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP01_C\\Review\\Details\\cliff_rim_closeup.png",
+      "objects": [
+        "AE_TRN_Island_Main_45m"
+      ],
+      "resolution": [
+        1600,
+        1000
+      ],
+      "type": "intentional close crop",
+      "camera_only_changes": true,
+      "dimensions_px": [
+        1600,
+        1000
+      ],
+      "sha256": "5b2a4234352165e4f8003db61d808e928bbd9d1a5fc762a4f0cf2e1267566091"
+    }
+  ],
+  "source_blend_sha256_after": "0ddc67122cbea7eec2d9f0634f64764c21bc58ffbc0d17f0788a1011425efcc1",
+  "source_blend_unchanged": true,
+  "source_evidence_unchanged": true,
+  "source_models_unchanged_during_detail_render": true,
+  "copied_original_images": 10,
+  "new_detail_images": 3,
+  "new_models": 0,
+  "unity_integration": false
+}

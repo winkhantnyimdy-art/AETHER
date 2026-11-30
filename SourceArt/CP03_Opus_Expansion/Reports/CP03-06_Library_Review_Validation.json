@@ -1,0 +1,1090 @@
+{
+  "checkpoint": "CP03-06",
+  "title": "AETHER CP03 Complete Library Review & Audit",
+  "status": "PASS",
+  "blender_version": "5.2.3 LTS",
+  "total_assets": 25,
+  "character_assets": 1,
+  "environment_assets": 24,
+  "total_blend_files_verified": 29,
+  "total_base_triangles": 104056,
+  "total_evaluated_triangles": 188488,
+  "total_environment_triangles": 76000,
+  "total_environment_vertices": 39766,
+  "total_unique_materials": 100,
+  "all_materials": [
+    "AE_ATM_Autumn_GoldenOchre",
+    "AE_ATM_Autumn_ScarletMaple",
+    "AE_ATM_Autumn_SunsetAmber",
+    "AE_ATM_Autumn_WarmRusset",
+    "AE_ATM_Cloud_DuskViolet",
+    "AE_ATM_Cloud_GoldenCrown",
+    "AE_ATM_Cloud_SunsetPeach",
+    "AE_ATM_Crystal_AetherPrism",
+    "AE_ATM_Crystal_AmethystBase",
+    "AE_ATM_Crystal_RadiantCore",
+    "AE_ATM_Firefly_AmberGlow",
+    "AE_ATM_Firefly_UmberBody",
+    "AE_ATM_Firefly_WingPale",
+    "AE_ATM_Flora_LanternCyan",
+    "AE_ATM_Flora_LumenMint",
+    "AE_ATM_Flora_StalkJade",
+    "AE_ATM_Flora_TwilightTeal",
+    "AE_ATM_Mist_DriftAzure",
+    "AE_ATM_Mist_HorizonPeach",
+    "AE_ATM_Mist_TwilightLavender",
+    "AE_ATM_Moss_ForestBed",
+    "AE_ATM_Pollen_AetherSpark",
+    "AE_ATM_Ruin_CarvedGold",
+    "AE_ATM_Stone_Weathered",
+    "AE_ATM_Swarm_LightTrail",
+    "AE_ATM_Wood_AncientRoot",
+    "AE_CH_Accent_Teal",
+    "AE_CH_Boot_Brown",
+    "AE_CH_Boot_Sole",
+    "AE_CH_Charm_Red",
+    "AE_CH_Eye_Glint",
+    "AE_CH_Eye_Pupil",
+    "AE_CH_Eye_Rim",
+    "AE_CH_Eye_Ring",
+    "AE_CH_Face_Pale",
+    "AE_CH_Glove_Cream",
+    "AE_CH_Hood_Inner_Shadow",
+    "AE_CH_Hood_Ivory",
+    "AE_CH_Inner_BlueGray",
+    "AE_CH_Leather_Brown",
+    "AE_CH_Leather_WarmTan",
+    "AE_CH_Marking_RosePink",
+    "AE_CH_Metal_WarmGray",
+    "AE_CH_Panel_Tan",
+    "AE_CH_Pouch_Leather",
+    "AE_CH_Pouch_WeatheredPatch",
+    "AE_CH_Ring_PaleGreen",
+    "AE_CH_Scarf_Fold_Shade",
+    "AE_CH_Scarf_SandBeige",
+    "AE_CH_Seam_Line",
+    "AE_CH_Trousers_DeepPlum",
+    "AE_CH_Tunic_Cream",
+    "AE_EXP_Accent_MarkerRose",
+    "AE_EXP_Accent_TrailTeal",
+    "AE_EXP_Campfire_Charcoal",
+    "AE_EXP_Campfire_Ember",
+    "AE_EXP_Fabric_CreamCanvas",
+    "AE_EXP_Fabric_WarmTan",
+    "AE_EXP_Lantern_WarmGlow",
+    "AE_EXP_Metal_ForgedIron",
+    "AE_EXP_Moss_CreviceGreen",
+    "AE_EXP_Rope_HempTan",
+    "AE_EXP_Stone_BaseSlate",
+    "AE_EXP_Stone_WeatheredGray",
+    "AE_EXP_Wood_CutBeam",
+    "AE_EXP_Wood_PlankWarm",
+    "AE_EXP_Wood_TimberDark",
+    "AE_FOR_Bark_DeepFurrow",
+    "AE_FOR_Bark_WarmBrown",
+    "AE_FOR_BracketFungus_Ochre",
+    "AE_FOR_Canopy_DeepSage",
+    "AE_FOR_Canopy_MutedGreen",
+    "AE_FOR_Canopy_WarmSage",
+    "AE_FOR_Fern_FrondGreen",
+    "AE_FOR_Flower_Cream",
+    "AE_FOR_Flower_MutedCoral",
+    "AE_FOR_Flower_SoftLavender",
+    "AE_FOR_Flower_WarmGold",
+    "AE_FOR_Heartwood_WarmTan",
+    "AE_FOR_Moss_MutedGreen",
+    "AE_FOR_Moss_SoftOlive",
+    "AE_FOR_Mushroom_AmberCap",
+    "AE_FOR_Mushroom_CreamStem",
+    "AE_FOR_Mushroom_GillTan",
+    "AE_FOR_Mushroom_RoseOchre",
+    "AE_FOR_Mushroom_SpotCream",
+    "AE_FOR_Pebble_WarmGray",
+    "AE_FOR_Soil_RichEarth",
+    "AE_FOR_Stem_SoftGreen",
+    "AE_RUIN_Carving_AncientTeal",
+    "AE_RUIN_Carving_FadedRose",
+    "AE_RUIN_Carving_MutedOchre",
+    "AE_RUIN_Earth_ForestFloor",
+    "AE_RUIN_Lantern_SunsetGlow",
+    "AE_RUIN_Moss_ReclaimedGreen",
+    "AE_RUIN_Moss_WarmOlive",
+    "AE_RUIN_Stone_DeepBasalt",
+    "AE_RUIN_Stone_WarmLimestone",
+    "AE_RUIN_Stone_WeatheredAshlar",
+    "AE_RUIN_Vine_AncientRoot"
+  ],
+  "naming_issues": [],
+  "transform_issues": [],
+  "unity_export_issues": [],
+  "geometry_issues": [],
+  "duplicate_name_collisions_with_cp01_cp04": 0,
+  "protected_baseline_141": {
+    "files_checked": 141,
+    "changed": [],
+    "missing": [],
+    "status": "PASS"
+  },
+  "protected_extended_245": {
+    "files_checked": 245,
+    "changed": [],
+    "missing": [],
+    "status": "PASS"
+  },
+  "character": {
+    "checkpoint": "CP03-01",
+    "asset_name": "AE_CH_YoungExplorer_CP03",
+    "blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Character\\AETHER_CP03_01_YoungExplorer_v001.blend",
+    "blend_sha256": "14c198401048b0fc929a4760fcea041eb4c0e250268b9ae24843458f41d47993",
+    "blend_bytes": 467578,
+    "mesh_part_count": 33,
+    "base_triangles": 28056,
+    "evaluated_triangles": 112488,
+    "evaluated_vertices": 56488,
+    "material_count": 26,
+    "dimensions_m": [
+      0.9979,
+      0.5486,
+      1.3
+    ],
+    "min_z_world_m": 0.0,
+    "status": "PASS"
+  },
+  "pack_files": [
+    {
+      "checkpoint": "CP03-02",
+      "category": "Forest",
+      "pack_blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Forest\\AETHER_CP03_02_ForestPack_v001.blend",
+      "pack_blend_sha256": "c71c8e9be6fae87f8164986059fea546f634a0a334e40c17ab139fe85a2acc35",
+      "pack_blend_bytes": 509918,
+      "collection": "AE_CP03_Forest_Assets",
+      "asset_count": 6,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "CP03-03",
+      "category": "Exploration",
+      "pack_blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Exploration\\AETHER_CP03_03_ExplorationPack_v001.blend",
+      "pack_blend_sha256": "9b097064cb1169c25136d1a74855511d0daf0d5f6cfdf2eb6d1c48af1ce66369",
+      "pack_blend_bytes": 556056,
+      "collection": "AE_CP03_Exploration_Assets",
+      "asset_count": 6,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "CP03-04",
+      "category": "Ruins",
+      "pack_blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Ruins\\AETHER_CP03_04_RuinsPack_v001.blend",
+      "pack_blend_sha256": "c469481561ea857a305338dfd0c268f3fe94b8d18432f33ee14121ada6a4bb7b",
+      "pack_blend_bytes": 254910,
+      "collection": "AE_CP03_Ruins_Assets",
+      "asset_count": 6,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "CP03-05",
+      "category": "Atmosphere",
+      "pack_blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Atmosphere\\AETHER_CP03_05_AtmospherePack_v001.blend",
+      "pack_blend_sha256": "cbee9cefbd3b5ec0999fcc3d32daa19b66408512336aa9636fe387805bc5e48c",
+      "pack_blend_bytes": 382532,
+      "collection": "AE_CP03_Atmosphere_Assets",
+      "asset_count": 6,
+      "status": "PASS"
+    }
+  ],
+  "environment_assets_inventory": [
+    {
+      "checkpoint": "CP03-02",
+      "category": "Forest",
+      "name": "AE_FOR_AncientTwistedTree",
+      "individual_blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Forest\\AE_FOR_AncientTwistedTree_v001.blend",
+      "individual_blend_sha256": "9059714d426723e326dab6902375e7a1fcac7dea844c7b8218cb17765e59d6d2",
+      "individual_blend_bytes": 238901,
+      "triangles": 5098,
+      "vertices": 2659,
+      "dimensions_m": [
+        7.2909,
+        6.0277,
+        8.099
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin_to_ground_m": 0.0,
+      "material_count": 8,
+      "materials": [
+        "AE_FOR_Moss_MutedGreen",
+        "AE_FOR_Bark_WarmBrown",
+        "AE_FOR_Moss_SoftOlive",
+        "AE_FOR_Bark_DeepFurrow",
+        "AE_FOR_Heartwood_WarmTan",
+        "AE_FOR_Canopy_MutedGreen",
+        "AE_FOR_Canopy_WarmSage",
+        "AE_FOR_Canopy_DeepSage"
+      ],
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_normals": 0,
+      "inverted_closed_components": 0,
+      "unity_export_ready": true,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "CP03-02",
+      "category": "Forest",
+      "name": "AE_FOR_FallenMossyLog",
+      "individual_blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Forest\\AE_FOR_FallenMossyLog_v001.blend",
+      "individual_blend_sha256": "86ccd815cd766a3832fd650df11e5c0b78193954283824bfb9bb1805786965c3",
+      "individual_blend_bytes": 182133,
+      "triangles": 2216,
+      "vertices": 1138,
+      "dimensions_m": [
+        4.6171,
+        1.361,
+        1.3541
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin_to_ground_m": 0.0,
+      "material_count": 7,
+      "materials": [
+        "AE_FOR_Soil_RichEarth",
+        "AE_FOR_Bark_WarmBrown",
+        "AE_FOR_Heartwood_WarmTan",
+        "AE_FOR_Moss_MutedGreen",
+        "AE_FOR_Moss_SoftOlive",
+        "AE_FOR_BracketFungus_Ochre",
+        "AE_FOR_Fern_FrondGreen"
+      ],
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_normals": 0,
+      "inverted_closed_components": 0,
+      "unity_export_ready": true,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "CP03-02",
+      "category": "Forest",
+      "name": "AE_FOR_FernBushCluster",
+      "individual_blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Forest\\AE_FOR_FernBushCluster_v001.blend",
+      "individual_blend_sha256": "733383e65baae9489a25e3c7ac3cc7627a9bbca50c0aa9c9c32e28d91b356cc4",
+      "individual_blend_bytes": 185974,
+      "triangles": 2420,
+      "vertices": 1248,
+      "dimensions_m": [
+        2.0899,
+        1.8403,
+        1.2428
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin_to_ground_m": 0.0,
+      "material_count": 6,
+      "materials": [
+        "AE_FOR_Soil_RichEarth",
+        "AE_FOR_Canopy_MutedGreen",
+        "AE_FOR_Canopy_DeepSage",
+        "AE_FOR_Canopy_WarmSage",
+        "AE_FOR_Fern_FrondGreen",
+        "AE_FOR_Moss_SoftOlive"
+      ],
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_normals": 0,
+      "inverted_closed_components": 0,
+      "unity_export_ready": true,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "CP03-02",
+      "category": "Forest",
+      "name": "AE_FOR_GiantRootCluster",
+      "individual_blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Forest\\AE_FOR_GiantRootCluster_v001.blend",
+      "individual_blend_sha256": "ef7b885c5adc5f298837bf9ffb02c5f998ba72c22b31a4f233fc46eb505e2b70",
+      "individual_blend_bytes": 193392,
+      "triangles": 2864,
+      "vertices": 1492,
+      "dimensions_m": [
+        4.3238,
+        4.2406,
+        2.4545
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin_to_ground_m": 0.0,
+      "material_count": 6,
+      "materials": [
+        "AE_FOR_Soil_RichEarth",
+        "AE_FOR_Bark_WarmBrown",
+        "AE_FOR_Bark_DeepFurrow",
+        "AE_FOR_Moss_MutedGreen",
+        "AE_FOR_Pebble_WarmGray",
+        "AE_FOR_Moss_SoftOlive"
+      ],
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_normals": 0,
+      "inverted_closed_components": 0,
+      "unity_export_ready": true,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "CP03-02",
+      "category": "Forest",
+      "name": "AE_FOR_MushroomCluster",
+      "individual_blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Forest\\AE_FOR_MushroomCluster_v001.blend",
+      "individual_blend_sha256": "836088dc89f37348e99c9c2c183dbf6e8be1832ee8fe460a29fc9e5b3dd9d0c3",
+      "individual_blend_bytes": 213540,
+      "triangles": 3960,
+      "vertices": 2074,
+      "dimensions_m": [
+        1.4033,
+        1.4168,
+        1.1589
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin_to_ground_m": 0.0,
+      "material_count": 6,
+      "materials": [
+        "AE_FOR_Moss_MutedGreen",
+        "AE_FOR_Mushroom_CreamStem",
+        "AE_FOR_Mushroom_GillTan",
+        "AE_FOR_Mushroom_AmberCap",
+        "AE_FOR_Mushroom_SpotCream",
+        "AE_FOR_Mushroom_RoseOchre"
+      ],
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_normals": 0,
+      "inverted_closed_components": 0,
+      "unity_export_ready": true,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "CP03-02",
+      "category": "Forest",
+      "name": "AE_FOR_WildflowerPatch",
+      "individual_blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Forest\\AE_FOR_WildflowerPatch_v001.blend",
+      "individual_blend_sha256": "20b5277da990f73347a74223f314e3be1358b5afaa2abe2136ded2927ae58fcd",
+      "individual_blend_bytes": 232567,
+      "triangles": 4776,
+      "vertices": 2620,
+      "dimensions_m": [
+        1.5576,
+        1.7308,
+        0.8329
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin_to_ground_m": 0.0,
+      "material_count": 7,
+      "materials": [
+        "AE_FOR_Moss_MutedGreen",
+        "AE_FOR_Fern_FrondGreen",
+        "AE_FOR_Stem_SoftGreen",
+        "AE_FOR_Flower_WarmGold",
+        "AE_FOR_Flower_Cream",
+        "AE_FOR_Flower_MutedCoral",
+        "AE_FOR_Flower_SoftLavender"
+      ],
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_normals": 0,
+      "inverted_closed_components": 0,
+      "unity_export_ready": true,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "CP03-03",
+      "category": "Exploration",
+      "name": "AE_EXP_ExplorerCampsite",
+      "individual_blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Exploration\\AE_EXP_ExplorerCampsite_v001.blend",
+      "individual_blend_sha256": "c88e7d846644daf1d15e89b25a34d83f4375c438e224199345df30b6c86f2650",
+      "individual_blend_bytes": 170141,
+      "triangles": 2420,
+      "vertices": 1360,
+      "dimensions_m": [
+        3.9526,
+        3.9557,
+        1.7923
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin_to_ground_m": 0.0,
+      "material_count": 12,
+      "materials": [
+        "AE_EXP_Stone_BaseSlate",
+        "AE_EXP_Wood_TimberDark",
+        "AE_EXP_Wood_PlankWarm",
+        "AE_EXP_Fabric_CreamCanvas",
+        "AE_EXP_Accent_TrailTeal",
+        "AE_EXP_Rope_HempTan",
+        "AE_EXP_Wood_CutBeam",
+        "AE_EXP_Fabric_WarmTan",
+        "AE_EXP_Stone_WeatheredGray",
+        "AE_EXP_Campfire_Charcoal",
+        "AE_EXP_Campfire_Ember",
+        "AE_EXP_Metal_ForgedIron"
+      ],
+      "non_manifold_edges": 128,
+      "loose_vertices": 0,
+      "zero_normals": 0,
+      "inverted_closed_components": 0,
+      "unity_export_ready": true,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "CP03-03",
+      "category": "Exploration",
+      "name": "AE_EXP_RopeBridgeVariant",
+      "individual_blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Exploration\\AE_EXP_RopeBridgeVariant_v001.blend",
+      "individual_blend_sha256": "08862c7159285a20cfa72df0681237c41005ed993fba5620496e4716865273bd",
+      "individual_blend_bytes": 322757,
+      "triangles": 16260,
+      "vertices": 8236,
+      "dimensions_m": [
+        9.41,
+        2.2104,
+        1.6373
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin_to_ground_m": 0.0,
+      "material_count": 7,
+      "materials": [
+        "AE_EXP_Stone_WeatheredGray",
+        "AE_EXP_Stone_BaseSlate",
+        "AE_EXP_Wood_TimberDark",
+        "AE_EXP_Metal_ForgedIron",
+        "AE_EXP_Rope_HempTan",
+        "AE_EXP_Wood_PlankWarm",
+        "AE_EXP_Wood_CutBeam"
+      ],
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_normals": 0,
+      "inverted_closed_components": 0,
+      "unity_export_ready": true,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "CP03-03",
+      "category": "Exploration",
+      "name": "AE_EXP_StoneSteps",
+      "individual_blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Exploration\\AE_EXP_StoneSteps_v001.blend",
+      "individual_blend_sha256": "ab205333878619f8e3e95fa8a3c49009924b31135d12bd35df17fa151b959c22",
+      "individual_blend_bytes": 164645,
+      "triangles": 1868,
+      "vertices": 1032,
+      "dimensions_m": [
+        3.16,
+        3.8542,
+        1.8122
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin_to_ground_m": 0.0,
+      "material_count": 4,
+      "materials": [
+        "AE_EXP_Stone_WeatheredGray",
+        "AE_EXP_Stone_BaseSlate",
+        "AE_EXP_Moss_CreviceGreen",
+        "AE_EXP_Accent_TrailTeal"
+      ],
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_normals": 0,
+      "inverted_closed_components": 0,
+      "unity_export_ready": true,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "CP03-03",
+      "category": "Exploration",
+      "name": "AE_EXP_SupplyCrates",
+      "individual_blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Exploration\\AE_EXP_SupplyCrates_v001.blend",
+      "individual_blend_sha256": "4445d2142f45627adcec5eca31dca327019701178590f6a3d2bfee4cabda1c6a",
+      "individual_blend_bytes": 203228,
+      "triangles": 4956,
+      "vertices": 2420,
+      "dimensions_m": [
+        1.95,
+        1.62,
+        1.5229
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin_to_ground_m": 0.0,
+      "material_count": 9,
+      "materials": [
+        "AE_EXP_Wood_TimberDark",
+        "AE_EXP_Wood_PlankWarm",
+        "AE_EXP_Wood_CutBeam",
+        "AE_EXP_Metal_ForgedIron",
+        "AE_EXP_Accent_TrailTeal",
+        "AE_EXP_Accent_MarkerRose",
+        "AE_EXP_Fabric_CreamCanvas",
+        "AE_EXP_Rope_HempTan",
+        "AE_EXP_Fabric_WarmTan"
+      ],
+      "non_manifold_edges": 360,
+      "loose_vertices": 0,
+      "zero_normals": 0,
+      "inverted_closed_components": 0,
+      "unity_export_ready": true,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "CP03-03",
+      "category": "Exploration",
+      "name": "AE_EXP_WoodenLookoutPlatform",
+      "individual_blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Exploration\\AE_EXP_WoodenLookoutPlatform_v001.blend",
+      "individual_blend_sha256": "82b7011f648385dc139577d95e5f40727dadf926679b2465b65db85a9d5ac048",
+      "individual_blend_bytes": 199138,
+      "triangles": 5032,
+      "vertices": 2660,
+      "dimensions_m": [
+        3.66,
+        4.0632,
+        5.4428
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin_to_ground_m": 0.0,
+      "material_count": 9,
+      "materials": [
+        "AE_EXP_Stone_WeatheredGray",
+        "AE_EXP_Wood_TimberDark",
+        "AE_EXP_Rope_HempTan",
+        "AE_EXP_Wood_PlankWarm",
+        "AE_EXP_Wood_CutBeam",
+        "AE_EXP_Fabric_CreamCanvas",
+        "AE_EXP_Accent_TrailTeal",
+        "AE_EXP_Metal_ForgedIron",
+        "AE_EXP_Lantern_WarmGlow"
+      ],
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_normals": 0,
+      "inverted_closed_components": 0,
+      "unity_export_ready": true,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "CP03-03",
+      "category": "Exploration",
+      "name": "AE_EXP_WoodenSignpost",
+      "individual_blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Exploration\\AE_EXP_WoodenSignpost_v001.blend",
+      "individual_blend_sha256": "4c2829fe6cde08398ccf99fb89db65905fa425e103d5eade03865dfa48139f01",
+      "individual_blend_bytes": 158867,
+      "triangles": 1954,
+      "vertices": 1041,
+      "dimensions_m": [
+        1.61,
+        1.3609,
+        2.76
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin_to_ground_m": 0.0,
+      "material_count": 10,
+      "materials": [
+        "AE_EXP_Stone_BaseSlate",
+        "AE_EXP_Stone_WeatheredGray",
+        "AE_EXP_Wood_TimberDark",
+        "AE_EXP_Wood_CutBeam",
+        "AE_EXP_Wood_PlankWarm",
+        "AE_EXP_Rope_HempTan",
+        "AE_EXP_Accent_TrailTeal",
+        "AE_EXP_Accent_MarkerRose",
+        "AE_EXP_Metal_ForgedIron",
+        "AE_EXP_Lantern_WarmGlow"
+      ],
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_normals": 0,
+      "inverted_closed_components": 0,
+      "unity_export_ready": true,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "CP03-04",
+      "category": "Ruins",
+      "name": "AE_RUIN_AncientShrine",
+      "individual_blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Ruins\\AE_RUIN_AncientShrine_v001.blend",
+      "individual_blend_sha256": "7caf9a03aad2dc064d5a00ba446edc50436d652bbf892768be95c5f2bd553ba5",
+      "individual_blend_bytes": 155050,
+      "triangles": 1774,
+      "vertices": 951,
+      "dimensions_m": [
+        2.8608,
+        3.3496,
+        3.6723
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin_to_ground_m": 0.0,
+      "material_count": 8,
+      "materials": [
+        "AE_RUIN_Stone_DeepBasalt",
+        "AE_RUIN_Stone_WeatheredAshlar",
+        "AE_RUIN_Stone_WarmLimestone",
+        "AE_RUIN_Carving_MutedOchre",
+        "AE_RUIN_Carving_AncientTeal",
+        "AE_RUIN_Lantern_SunsetGlow",
+        "AE_RUIN_Moss_ReclaimedGreen",
+        "AE_RUIN_Moss_WarmOlive"
+      ],
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_normals": 0,
+      "inverted_closed_components": 0,
+      "unity_export_ready": true,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "CP03-04",
+      "category": "Ruins",
+      "name": "AE_RUIN_BrokenStoneArch",
+      "individual_blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Ruins\\AE_RUIN_BrokenStoneArch_v001.blend",
+      "individual_blend_sha256": "27f25afc4905b33a8a3886b4cf0a4a7d18697b6028f2c07a18e975f0ce2ea230",
+      "individual_blend_bytes": 153309,
+      "triangles": 1612,
+      "vertices": 884,
+      "dimensions_m": [
+        4.8339,
+        1.4565,
+        4.5663
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin_to_ground_m": 0.0,
+      "material_count": 9,
+      "materials": [
+        "AE_RUIN_Earth_ForestFloor",
+        "AE_RUIN_Stone_DeepBasalt",
+        "AE_RUIN_Stone_WeatheredAshlar",
+        "AE_RUIN_Stone_WarmLimestone",
+        "AE_RUIN_Carving_MutedOchre",
+        "AE_RUIN_Carving_AncientTeal",
+        "AE_RUIN_Moss_ReclaimedGreen",
+        "AE_RUIN_Moss_WarmOlive",
+        "AE_RUIN_Vine_AncientRoot"
+      ],
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_normals": 0,
+      "inverted_closed_components": 0,
+      "unity_export_ready": true,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "CP03-04",
+      "category": "Ruins",
+      "name": "AE_RUIN_CarvedStoneMarkers",
+      "individual_blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Ruins\\AE_RUIN_CarvedStoneMarkers_v001.blend",
+      "individual_blend_sha256": "46ac7dd9b10994762abadbde5041caaaf46b395acd4dde43086768668c7bc692",
+      "individual_blend_bytes": 139462,
+      "triangles": 1098,
+      "vertices": 575,
+      "dimensions_m": [
+        2.5257,
+        1.8474,
+        2.1703
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin_to_ground_m": 0.0,
+      "material_count": 8,
+      "materials": [
+        "AE_RUIN_Moss_ReclaimedGreen",
+        "AE_RUIN_Stone_DeepBasalt",
+        "AE_RUIN_Stone_WarmLimestone",
+        "AE_RUIN_Carving_FadedRose",
+        "AE_RUIN_Carving_MutedOchre",
+        "AE_RUIN_Carving_AncientTeal",
+        "AE_RUIN_Stone_WeatheredAshlar",
+        "AE_RUIN_Moss_WarmOlive"
+      ],
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_normals": 0,
+      "inverted_closed_components": 0,
+      "unity_export_ready": true,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "CP03-04",
+      "category": "Ruins",
+      "name": "AE_RUIN_MossyPillars",
+      "individual_blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Ruins\\AE_RUIN_MossyPillars_v001.blend",
+      "individual_blend_sha256": "434db68a655081bffd8f96cdc2c7262bacce8dfe4a8fa5dc0d8215d2f09e9864",
+      "individual_blend_bytes": 148962,
+      "triangles": 1656,
+      "vertices": 872,
+      "dimensions_m": [
+        3.545,
+        2.4155,
+        3.8008
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin_to_ground_m": 0.0,
+      "material_count": 8,
+      "materials": [
+        "AE_RUIN_Earth_ForestFloor",
+        "AE_RUIN_Stone_DeepBasalt",
+        "AE_RUIN_Stone_WeatheredAshlar",
+        "AE_RUIN_Stone_WarmLimestone",
+        "AE_RUIN_Carving_MutedOchre",
+        "AE_RUIN_Moss_ReclaimedGreen",
+        "AE_RUIN_Moss_WarmOlive",
+        "AE_RUIN_Vine_AncientRoot"
+      ],
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_normals": 0,
+      "inverted_closed_components": 0,
+      "unity_export_ready": true,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "CP03-04",
+      "category": "Ruins",
+      "name": "AE_RUIN_RuinedWallSections",
+      "individual_blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Ruins\\AE_RUIN_RuinedWallSections_v001.blend",
+      "individual_blend_sha256": "86b2b708987c7a050082f65a6bb5b430fa49e2d64f41b37141812292dcc56316",
+      "individual_blend_bytes": 142038,
+      "triangles": 1088,
+      "vertices": 596,
+      "dimensions_m": [
+        4.8574,
+        2.0432,
+        2.8578
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin_to_ground_m": 0.0,
+      "material_count": 7,
+      "materials": [
+        "AE_RUIN_Stone_DeepBasalt",
+        "AE_RUIN_Stone_WeatheredAshlar",
+        "AE_RUIN_Stone_WarmLimestone",
+        "AE_RUIN_Carving_MutedOchre",
+        "AE_RUIN_Carving_AncientTeal",
+        "AE_RUIN_Moss_ReclaimedGreen",
+        "AE_RUIN_Moss_WarmOlive"
+      ],
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_normals": 0,
+      "inverted_closed_components": 0,
+      "unity_export_ready": true,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "CP03-04",
+      "category": "Ruins",
+      "name": "AE_RUIN_StoneLanterns",
+      "individual_blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Ruins\\AE_RUIN_StoneLanterns_v001.blend",
+      "individual_blend_sha256": "b39a283e5ed817093529af5526c0ee7c221233853a4a7f388631f902c409f14f",
+      "individual_blend_bytes": 143725,
+      "triangles": 1208,
+      "vertices": 654,
+      "dimensions_m": [
+        2.143,
+        1.7069,
+        2.0088
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin_to_ground_m": 0.0,
+      "material_count": 7,
+      "materials": [
+        "AE_RUIN_Moss_ReclaimedGreen",
+        "AE_RUIN_Stone_DeepBasalt",
+        "AE_RUIN_Stone_WeatheredAshlar",
+        "AE_RUIN_Carving_MutedOchre",
+        "AE_RUIN_Lantern_SunsetGlow",
+        "AE_RUIN_Stone_WarmLimestone",
+        "AE_RUIN_Moss_WarmOlive"
+      ],
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_normals": 0,
+      "inverted_closed_components": 0,
+      "unity_export_ready": true,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "CP03-05",
+      "category": "Atmosphere",
+      "name": "AE_ATM_AncientCrystalCluster",
+      "individual_blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Atmosphere\\AE_ATM_AncientCrystalCluster_v001.blend",
+      "individual_blend_sha256": "532cdbae88eb13da384db40d4b7157758af437c70c412630e182845ac1d6e5cb",
+      "individual_blend_bytes": 169474,
+      "triangles": 1000,
+      "vertices": 540,
+      "dimensions_m": [
+        2.068,
+        1.9562,
+        2.6893
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin_to_ground_m": 0.0,
+      "material_count": 6,
+      "materials": [
+        "AE_ATM_Moss_ForestBed",
+        "AE_ATM_Stone_Weathered",
+        "AE_ATM_Ruin_CarvedGold",
+        "AE_ATM_Crystal_RadiantCore",
+        "AE_ATM_Crystal_AetherPrism",
+        "AE_ATM_Crystal_AmethystBase"
+      ],
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_normals": 0,
+      "inverted_closed_components": 0,
+      "unity_export_ready": true,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "CP03-05",
+      "category": "Atmosphere",
+      "name": "AE_ATM_AutumnLeafDrift",
+      "individual_blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Atmosphere\\AE_ATM_AutumnLeafDrift_v001.blend",
+      "individual_blend_sha256": "1fa08d46ee05631ff9bc0a6acbb8a7551f971f52600c7dd87618057a0748b970",
+      "individual_blend_bytes": 206521,
+      "triangles": 2968,
+      "vertices": 1558,
+      "dimensions_m": [
+        2.3088,
+        1.5623,
+        1.6688
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin_to_ground_m": 0.0,
+      "material_count": 6,
+      "materials": [
+        "AE_ATM_Stone_Weathered",
+        "AE_ATM_Wood_AncientRoot",
+        "AE_ATM_Autumn_WarmRusset",
+        "AE_ATM_Autumn_SunsetAmber",
+        "AE_ATM_Autumn_ScarletMaple",
+        "AE_ATM_Autumn_GoldenOchre"
+      ],
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_normals": 0,
+      "inverted_closed_components": 0,
+      "unity_export_ready": true,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "CP03-05",
+      "category": "Atmosphere",
+      "name": "AE_ATM_FireflyPollenSwarm",
+      "individual_blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Atmosphere\\AE_ATM_FireflyPollenSwarm_v001.blend",
+      "individual_blend_sha256": "63a25bd413ae4b282d5f7f02e2ac41b4f2bca9663675c3c7181747b554cf7b1b",
+      "individual_blend_bytes": 191436,
+      "triangles": 2004,
+      "vertices": 1108,
+      "dimensions_m": [
+        1.6163,
+        1.6854,
+        2.0003
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin_to_ground_m": 0.0,
+      "material_count": 8,
+      "materials": [
+        "AE_ATM_Moss_ForestBed",
+        "AE_ATM_Stone_Weathered",
+        "AE_ATM_Flora_TwilightTeal",
+        "AE_ATM_Swarm_LightTrail",
+        "AE_ATM_Firefly_UmberBody",
+        "AE_ATM_Firefly_AmberGlow",
+        "AE_ATM_Firefly_WingPale",
+        "AE_ATM_Pollen_AetherSpark"
+      ],
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_normals": 0,
+      "inverted_closed_components": 0,
+      "unity_export_ready": true,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "CP03-05",
+      "category": "Atmosphere",
+      "name": "AE_ATM_GlowingFloraCluster",
+      "individual_blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Atmosphere\\AE_ATM_GlowingFloraCluster_v001.blend",
+      "individual_blend_sha256": "53f8245411b2dee261f7f228c0fe74fcb7d4dc4d4f2d18351a0be3abcebeadbf",
+      "individual_blend_bytes": 223377,
+      "triangles": 4416,
+      "vertices": 2302,
+      "dimensions_m": [
+        1.5654,
+        1.5176,
+        1.5109
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin_to_ground_m": 0.0,
+      "material_count": 7,
+      "materials": [
+        "AE_ATM_Moss_ForestBed",
+        "AE_ATM_Stone_Weathered",
+        "AE_ATM_Flora_TwilightTeal",
+        "AE_ATM_Flora_LumenMint",
+        "AE_ATM_Flora_StalkJade",
+        "AE_ATM_Flora_LanternCyan",
+        "AE_ATM_Firefly_AmberGlow"
+      ],
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_normals": 0,
+      "inverted_closed_components": 0,
+      "unity_export_ready": true,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "CP03-05",
+      "category": "Atmosphere",
+      "name": "AE_ATM_MistRibbonCards",
+      "individual_blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Atmosphere\\AE_ATM_MistRibbonCards_v001.blend",
+      "individual_blend_sha256": "3b4d347318e535133e556789d31eb785a4a977043a202df9c20a2876bf7f8bdc",
+      "individual_blend_bytes": 174982,
+      "triangles": 1512,
+      "vertices": 780,
+      "dimensions_m": [
+        5.7031,
+        1.5801,
+        1.5789
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin_to_ground_m": 0.0,
+      "material_count": 5,
+      "materials": [
+        "AE_ATM_Moss_ForestBed",
+        "AE_ATM_Stone_Weathered",
+        "AE_ATM_Mist_TwilightLavender",
+        "AE_ATM_Mist_DriftAzure",
+        "AE_ATM_Mist_HorizonPeach"
+      ],
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_normals": 0,
+      "inverted_closed_components": 0,
+      "unity_export_ready": true,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "CP03-05",
+      "category": "Atmosphere",
+      "name": "AE_ATM_SunsetCloudBank",
+      "individual_blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Atmosphere\\AE_ATM_SunsetCloudBank_v001.blend",
+      "individual_blend_sha256": "a41ca9f3624ba373240cb67e2b8edc828019136844255169a081ba7c4ef0ae36",
+      "individual_blend_bytes": 196029,
+      "triangles": 1840,
+      "vertices": 966,
+      "dimensions_m": [
+        10.8065,
+        3.4196,
+        3.9985
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin_to_ground_m": 0.0,
+      "material_count": 3,
+      "materials": [
+        "AE_ATM_Cloud_DuskViolet",
+        "AE_ATM_Cloud_SunsetPeach",
+        "AE_ATM_Cloud_GoldenCrown"
+      ],
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_normals": 0,
+      "inverted_closed_components": 0,
+      "unity_export_ready": true,
+      "status": "PASS"
+    }
+  ]
+}

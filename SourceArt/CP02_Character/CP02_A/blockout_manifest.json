@@ -1,0 +1,56 @@
+{
+  "checkpoint": "CP02-A silhouette blockout only; awaiting user visual approval",
+  "blender_version": "5.2.3 LTS",
+  "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP02_Character\\CP02_A\\production\\AETHER_CP02_A_YoungExplorer_Silhouette_v001.blend",
+  "reference_sha256": "3ece80afca5b92fd8126ebf848db26ae97e43b16aa7f0b6720fb18286e4068cc",
+  "reference_packed": true,
+  "character_mesh_objects": 56,
+  "character_dimensions_m": [
+    0.7435519099235535,
+    0.40137800574302673,
+    1.3000000715255737
+  ],
+  "ground_min_z_m": 0.0,
+  "base_triangles": 17600,
+  "evaluated_triangles": 51684,
+  "editable_modifiers": 71,
+  "armatures": 0,
+  "actions": 0,
+  "fine_costume_details": false,
+  "unity_export": false,
+  "side_back_status": "Conservative reconstruction from one near-frontal reference; requires approval",
+  "review_images": [
+    {
+      "view": "Front",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP02_Character\\CP02_A\\Review\\01_Front.png",
+      "sha256": "81a824aa20127ba8d9d925b109f1f9624b9df1382de7feca74a6cce0b8f20ce9"
+    },
+    {
+      "view": "Back",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP02_Character\\CP02_A\\Review\\02_Back.png",
+      "sha256": "7c9c3dadb3a5028117e095aef5270401fed47ad03c47fcfdc415719bc62e05ec"
+    },
+    {
+      "view": "Left",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP02_Character\\CP02_A\\Review\\03_Left.png",
+      "sha256": "7b9260076987dab587f02e92e4ea411196c0217cb59aaa3fddb8bce9c2fc8511"
+    },
+    {
+      "view": "Right",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP02_Character\\CP02_A\\Review\\04_Right.png",
+      "sha256": "8cd07fb7eaa7d9b7204e93193e191edfb2a2420c8326a63dd5e44f8be99a3835"
+    },
+    {
+      "view": "ThreeQuarter",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP02_Character\\CP02_A\\Review\\05_ThreeQuarter.png",
+      "sha256": "1b6e11b5f7747fd7a979fb7e062105961dc13f5c688257b6cc74ae4c24c227f5"
+    },
+    {
+      "view": "ReferenceAngle",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP02_Character\\CP02_A\\Review\\06_ReferenceAngle.png",
+      "sha256": "9ecd015fe83654230b1a7fc4568398f22ed54bfbfad8bd2c71a0edef7473e2cf"
+    }
+  ],
+  "blend_bytes": 311863,
+  "blend_sha256": "c31c74abf60b5da2b98fece75d6fddc15f129e18c09daed60adec34ea74341c1"
+}

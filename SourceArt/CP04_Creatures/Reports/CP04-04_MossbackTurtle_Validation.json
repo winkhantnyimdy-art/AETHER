@@ -1,0 +1,658 @@
+{
+  "checkpoint": "CP04-04",
+  "asset_name": "AE_CRE_MossbackTurtle",
+  "status": "PASS",
+  "flying_creature": false,
+  "blender_version": "5.2.3 LTS",
+  "blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP04_Creatures\\Production\\AE_CRE_MossbackTurtle_v001.blend",
+  "blend_sha256": "53451a065699c2d96def137eee8b09c31799fa8587904b86ea6e0469c08cd907",
+  "blend_bytes": 441389,
+  "fresh_process_reopened": true,
+  "mesh_part_count": 15,
+  "base_triangles": 23440,
+  "evaluated_triangles": 46692,
+  "evaluated_vertices": 23688,
+  "material_count": 19,
+  "materials": [
+    "AE_MT_Eye_Glint",
+    "AE_MT_Eye_IrisBrown",
+    "AE_MT_Eye_Pupil",
+    "AE_MT_Eye_Rim",
+    "AE_MT_Flower_Pink",
+    "AE_MT_Moss_Green",
+    "AE_MT_Moss_YellowGreen",
+    "AE_MT_Mush_CoralRed",
+    "AE_MT_Mush_CreamSpot",
+    "AE_MT_Mush_GillTan",
+    "AE_MT_Mush_StalkCream",
+    "AE_MT_Shell_Brown",
+    "AE_MT_Shell_GrooveDark",
+    "AE_MT_Shell_PlastronTan",
+    "AE_MT_Skin_SandBeige",
+    "AE_MT_Skin_ScaleSpot",
+    "AE_MT_Skin_WarmTan",
+    "AE_MT_Sprout_GlowGold",
+    "AE_MT_Toe_ClawTan"
+  ],
+  "dimensions_m": [
+    0.6461,
+    0.8697,
+    0.629
+  ],
+  "min_z_world_m": 0.0,
+  "max_z_world_m": 0.629,
+  "armatures": 0,
+  "actions": 0,
+  "geometry_issues": [],
+  "protected_files": {
+    "files_checked": 220,
+    "changed": [],
+    "missing": [],
+    "status": "PASS"
+  },
+  "renders": [
+    {
+      "view": "01_Front",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP04_Creatures\\Review\\AE_CRE_MossbackTurtle\\AE_CRE_MossbackTurtle_01_Front.png",
+      "sha256": "e1a647ec92da5de24301146f090780cb065043b843366786a55877f92ca20af5",
+      "bytes": 1224102
+    },
+    {
+      "view": "02_ThreeQuarterFront",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP04_Creatures\\Review\\AE_CRE_MossbackTurtle\\AE_CRE_MossbackTurtle_02_ThreeQuarterFront.png",
+      "sha256": "c219db63111cdcea4751b600d4d589b79a4552742c6bf0e0ad130373878c71db",
+      "bytes": 1177303
+    },
+    {
+      "view": "03_Side",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP04_Creatures\\Review\\AE_CRE_MossbackTurtle\\AE_CRE_MossbackTurtle_03_Side.png",
+      "sha256": "64986ff6ac9c75c2192c572a85ab019dd6c5fed0151417d7dd41b954ddf3cb98",
+      "bytes": 1170318
+    },
+    {
+      "view": "04_ThreeQuarterBack",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP04_Creatures\\Review\\AE_CRE_MossbackTurtle\\AE_CRE_MossbackTurtle_04_ThreeQuarterBack.png",
+      "sha256": "8e9a6e7955bb5841682196169ae391f5d40c049dceea433cbc449e650ce66216",
+      "bytes": 1172871
+    },
+    {
+      "view": "05_Back",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP04_Creatures\\Review\\AE_CRE_MossbackTurtle\\AE_CRE_MossbackTurtle_05_Back.png",
+      "sha256": "17e24a4daae04cb81398ea9a62c65ffdaea6194dbeafef2e5b8fe49f43feb824",
+      "bytes": 1233050
+    },
+    {
+      "view": "06_HeroAngle",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP04_Creatures\\Review\\AE_CRE_MossbackTurtle\\AE_CRE_MossbackTurtle_06_HeroAngle.png",
+      "sha256": "117433830e769558c1c08eeb78fef63ac26f79544be609d68d3e6c9b98737180",
+      "bytes": 1182256
+    }
+  ],
+  "parts": [
+    {
+      "name": "AE_CRE_MossbackTurtle_Eye_L",
+      "base_triangles": 1220,
+      "triangles": 1220,
+      "vertices": 618,
+      "faces": 672,
+      "modifiers": [],
+      "dimensions_m": [
+        0.0418,
+        0.0386,
+        0.0507
+      ],
+      "origin": [
+        0.0773,
+        -0.3735,
+        0.1995
+      ],
+      "min_z_world": 0.1742,
+      "materials": [
+        "AE_MT_Eye_Rim",
+        "AE_MT_Eye_IrisBrown",
+        "AE_MT_Eye_Pupil",
+        "AE_MT_Eye_Glint"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 4,
+      "closed_components": 4,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_MossbackTurtle_Eye_R",
+      "base_triangles": 1220,
+      "triangles": 1220,
+      "vertices": 618,
+      "faces": 672,
+      "modifiers": [],
+      "dimensions_m": [
+        0.0418,
+        0.0386,
+        0.0507
+      ],
+      "origin": [
+        -0.0773,
+        -0.3735,
+        0.1995
+      ],
+      "min_z_world": 0.1742,
+      "materials": [
+        "AE_MT_Eye_Rim",
+        "AE_MT_Eye_IrisBrown",
+        "AE_MT_Eye_Pupil",
+        "AE_MT_Eye_Glint"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 4,
+      "closed_components": 4,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_MossbackTurtle_Head_Neck",
+      "base_triangles": 1056,
+      "triangles": 4264,
+      "vertices": 2146,
+      "faces": 2132,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.1973,
+        0.2359,
+        0.1785
+      ],
+      "origin": [
+        0.0,
+        -0.3309,
+        0.1797
+      ],
+      "min_z_world": 0.0905,
+      "materials": [
+        "AE_MT_Skin_SandBeige",
+        "AE_MT_Skin_WarmTan",
+        "AE_MT_Shell_GrooveDark",
+        "AE_MT_Skin_ScaleSpot"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 7,
+      "closed_components": 7,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_MossbackTurtle_Leg_Back_L",
+      "base_triangles": 724,
+      "triangles": 2992,
+      "vertices": 1504,
+      "faces": 1496,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.1505,
+        0.1355,
+        0.1789
+      ],
+      "origin": [
+        0.2141,
+        0.2186,
+        0.097
+      ],
+      "min_z_world": 0.0016,
+      "materials": [
+        "AE_MT_Skin_SandBeige",
+        "AE_MT_Toe_ClawTan"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 4,
+      "closed_components": 4,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_MossbackTurtle_Leg_Back_R",
+      "base_triangles": 724,
+      "triangles": 2992,
+      "vertices": 1504,
+      "faces": 1496,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.1505,
+        0.1355,
+        0.1789
+      ],
+      "origin": [
+        -0.2141,
+        0.2186,
+        0.097
+      ],
+      "min_z_world": 0.0016,
+      "materials": [
+        "AE_MT_Skin_SandBeige",
+        "AE_MT_Toe_ClawTan"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 4,
+      "closed_components": 4,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_MossbackTurtle_Leg_Front_L",
+      "base_triangles": 1004,
+      "triangles": 4192,
+      "vertices": 2108,
+      "faces": 2096,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.1535,
+        0.165,
+        0.1824
+      ],
+      "origin": [
+        0.2184,
+        -0.1745,
+        0.0983
+      ],
+      "min_z_world": 0.0016,
+      "materials": [
+        "AE_MT_Skin_SandBeige",
+        "AE_MT_Skin_ScaleSpot",
+        "AE_MT_Toe_ClawTan"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 6,
+      "closed_components": 6,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_MossbackTurtle_Leg_Front_R",
+      "base_triangles": 1004,
+      "triangles": 4192,
+      "vertices": 2108,
+      "faces": 2096,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.1535,
+        0.165,
+        0.1824
+      ],
+      "origin": [
+        -0.2184,
+        -0.1745,
+        0.0983
+      ],
+      "min_z_world": 0.0016,
+      "materials": [
+        "AE_MT_Skin_SandBeige",
+        "AE_MT_Skin_ScaleSpot",
+        "AE_MT_Toe_ClawTan"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 6,
+      "closed_components": 6,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_MossbackTurtle_Moss_Blanket",
+      "base_triangles": 2884,
+      "triangles": 2884,
+      "vertices": 1502,
+      "faces": 1714,
+      "modifiers": [],
+      "dimensions_m": [
+        0.6262,
+        0.7108,
+        0.2623
+      ],
+      "origin": [
+        0.0,
+        0.04,
+        0.3001
+      ],
+      "min_z_world": 0.1689,
+      "materials": [
+        "AE_MT_Moss_Green",
+        "AE_MT_Moss_YellowGreen",
+        "AE_MT_Shell_Brown"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 30,
+      "closed_components": 30,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_MossbackTurtle_Moss_Flowers_Sprouts",
+      "base_triangles": 3024,
+      "triangles": 3024,
+      "vertices": 1572,
+      "faces": 1776,
+      "modifiers": [],
+      "dimensions_m": [
+        0.4702,
+        0.5606,
+        0.1523
+      ],
+      "origin": [
+        -0.0083,
+        0.0341,
+        0.353
+      ],
+      "min_z_world": 0.2768,
+      "materials": [
+        "AE_MT_Sprout_GlowGold",
+        "AE_MT_Flower_Pink",
+        "AE_MT_Moss_YellowGreen"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 30,
+      "closed_components": 30,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_MossbackTurtle_Mushroom_Spots",
+      "base_triangles": 5600,
+      "triangles": 5600,
+      "vertices": 2880,
+      "faces": 3200,
+      "modifiers": [],
+      "dimensions_m": [
+        0.6132,
+        0.3854,
+        0.252
+      ],
+      "origin": [
+        -0.0001,
+        0.0634,
+        0.503
+      ],
+      "min_z_world": 0.377,
+      "materials": [
+        "AE_MT_Mush_CreamSpot"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 40,
+      "closed_components": 40,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_MossbackTurtle_Mushrooms_Stalks_Caps",
+      "base_triangles": 2440,
+      "triangles": 9640,
+      "vertices": 4850,
+      "faces": 4820,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.6186,
+        0.412,
+        0.3113
+      ],
+      "origin": [
+        -0.0025,
+        0.0614,
+        0.4601
+      ],
+      "min_z_world": 0.3058,
+      "materials": [
+        "AE_MT_Mush_StalkCream",
+        "AE_MT_Mush_GillTan",
+        "AE_MT_Mush_CoralRed"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 15,
+      "closed_components": 15,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_MossbackTurtle_Shell_Carapace",
+      "base_triangles": 336,
+      "triangles": 1440,
+      "vertices": 722,
+      "faces": 720,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.5651,
+        0.6537,
+        0.2781
+      ],
+      "origin": [
+        0.0,
+        0.04,
+        0.2762
+      ],
+      "min_z_world": 0.137,
+      "materials": [
+        "AE_MT_Shell_Brown"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 1,
+      "closed_components": 1,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_MossbackTurtle_Shell_Marginal_Scutes",
+      "base_triangles": 1944,
+      "triangles": 1944,
+      "vertices": 1008,
+      "faces": 972,
+      "modifiers": [],
+      "dimensions_m": [
+        0.6461,
+        0.7467,
+        0.076
+      ],
+      "origin": [
+        0.0,
+        0.04,
+        0.1825
+      ],
+      "min_z_world": 0.1445,
+      "materials": [
+        "AE_MT_Shell_Brown",
+        "AE_MT_Shell_GrooveDark"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 18,
+      "closed_components": 18,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_MossbackTurtle_Shell_Plastron",
+      "base_triangles": 120,
+      "triangles": 560,
+      "vertices": 282,
+      "faces": 280,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.4565,
+        0.5326,
+        0.0765
+      ],
+      "origin": [
+        0.0,
+        0.04,
+        0.1122
+      ],
+      "min_z_world": 0.0738,
+      "materials": [
+        "AE_MT_Shell_PlastronTan"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 1,
+      "closed_components": 1,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_MossbackTurtle_Tail",
+      "base_triangles": 140,
+      "triangles": 528,
+      "vertices": 266,
+      "faces": 264,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.0645,
+        0.0898,
+        0.0547
+      ],
+      "origin": [
+        0.0,
+        0.3576,
+        0.1262
+      ],
+      "min_z_world": 0.0966,
+      "materials": [
+        "AE_MT_Skin_SandBeige"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 1,
+      "closed_components": 1,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    }
+  ]
+}

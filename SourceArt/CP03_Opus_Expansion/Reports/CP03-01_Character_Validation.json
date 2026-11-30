@@ -1,0 +1,1369 @@
+{
+  "checkpoint": "CP03-01",
+  "asset_name": "AE_CH_YoungExplorer_CP03",
+  "status": "PASS",
+  "blender_version": "5.2.3 LTS",
+  "blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Character\\AETHER_CP03_01_YoungExplorer_v001.blend",
+  "blend_sha256": "14c198401048b0fc929a4760fcea041eb4c0e250268b9ae24843458f41d47993",
+  "blend_bytes": 467578,
+  "fresh_process_reopened": true,
+  "mesh_part_count": 33,
+  "base_triangles": 28056,
+  "evaluated_triangles": 112488,
+  "evaluated_vertices": 56488,
+  "material_count": 26,
+  "materials": [
+    "AE_CH_Accent_Teal",
+    "AE_CH_Boot_Brown",
+    "AE_CH_Boot_Sole",
+    "AE_CH_Charm_Red",
+    "AE_CH_Eye_Glint",
+    "AE_CH_Eye_Pupil",
+    "AE_CH_Eye_Rim",
+    "AE_CH_Eye_Ring",
+    "AE_CH_Face_Pale",
+    "AE_CH_Glove_Cream",
+    "AE_CH_Hood_Inner_Shadow",
+    "AE_CH_Hood_Ivory",
+    "AE_CH_Inner_BlueGray",
+    "AE_CH_Leather_Brown",
+    "AE_CH_Leather_WarmTan",
+    "AE_CH_Marking_RosePink",
+    "AE_CH_Metal_WarmGray",
+    "AE_CH_Panel_Tan",
+    "AE_CH_Pouch_Leather",
+    "AE_CH_Pouch_WeatheredPatch",
+    "AE_CH_Ring_PaleGreen",
+    "AE_CH_Scarf_Fold_Shade",
+    "AE_CH_Scarf_SandBeige",
+    "AE_CH_Seam_Line",
+    "AE_CH_Trousers_DeepPlum",
+    "AE_CH_Tunic_Cream"
+  ],
+  "character_dimensions_m": [
+    0.9979,
+    0.5486,
+    1.3
+  ],
+  "min_z_world_m": 0.0,
+  "max_z_world_m": 1.3,
+  "armatures": 0,
+  "actions": 0,
+  "geometry_issues": [],
+  "protected_files": {
+    "files_checked": 141,
+    "changed": [],
+    "missing": [],
+    "status": "PASS"
+  },
+  "renders": [
+    {
+      "view": "01_Front",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Review\\Character\\AE_CH_YoungExplorer_01_Front.png",
+      "sha256": "e8741d23c62951c52ad9f5521cdbe6878dca8026e7185471dd83065e6a1167ba",
+      "bytes": 1455174
+    },
+    {
+      "view": "02_Back",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Review\\Character\\AE_CH_YoungExplorer_02_Back.png",
+      "sha256": "a620bace06d6bd44ec586c64d00aa55868fb636c850b7c441b6147a8ff105647",
+      "bytes": 1414044
+    },
+    {
+      "view": "03_Left",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Review\\Character\\AE_CH_YoungExplorer_03_Left.png",
+      "sha256": "bc26e52478699d339c375697672a68ba6b7ac9b11b447304dd5a677a68852436",
+      "bytes": 1368628
+    },
+    {
+      "view": "04_Right",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Review\\Character\\AE_CH_YoungExplorer_04_Right.png",
+      "sha256": "8a6a9ddab3037f4169c4dcd921a9b3b76375f6d7adedeba343addc3621e80352",
+      "bytes": 1399008
+    },
+    {
+      "view": "05_ThreeQuarter",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Review\\Character\\AE_CH_YoungExplorer_05_ThreeQuarter.png",
+      "sha256": "06199336faa0cee7aa957a2c2cbdbd69a5ee669533f5b1cf6f1cdf8425d35a1e",
+      "bytes": 1450059
+    },
+    {
+      "view": "06_ReferenceAngle",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Review\\Character\\AE_CH_YoungExplorer_06_ReferenceAngle.png",
+      "sha256": "e3558902d364ad369e96288981c84a6f872c820c61808d8f834722e8cbf6a950",
+      "bytes": 1456965
+    },
+    {
+      "view": "07_RearThreeQuarter",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Review\\Character\\AE_CH_YoungExplorer_07_RearThreeQuarter.png",
+      "sha256": "6870878e8e51ad1f2da34058b81fbcfdb2fb96dcb24c722f7d836f23048bc179",
+      "bytes": 1404174
+    }
+  ],
+  "parts": [
+    {
+      "name": "AE_CH_Boot_L_Shell",
+      "base_triangles": 928,
+      "triangles": 3584,
+      "vertices": 1800,
+      "faces": 1792,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.1876,
+        0.2614,
+        0.1969
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.0304,
+      "origin_to_ground_m": 0.0304,
+      "materials": [
+        "AE_CH_Boot_Brown",
+        "AE_CH_Leather_WarmTan"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 5,
+      "closed_components": 5,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CH_Boot_L_Sole",
+      "base_triangles": 296,
+      "triangles": 1104,
+      "vertices": 556,
+      "faces": 552,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.1736,
+        0.2664,
+        0.0426
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.0002,
+      "origin_to_ground_m": 0.0002,
+      "materials": [
+        "AE_CH_Boot_Sole"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 2,
+      "closed_components": 2,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CH_Boot_L_StrapsBuckles",
+      "base_triangles": 528,
+      "triangles": 528,
+      "vertices": 268,
+      "faces": 272,
+      "modifiers": [],
+      "dimensions_m": [
+        0.193,
+        0.1861,
+        0.079
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.109,
+      "origin_to_ground_m": 0.109,
+      "materials": [
+        "AE_CH_Leather_Brown",
+        "AE_CH_Metal_WarmGray"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 4,
+      "closed_components": 4,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CH_Boot_L_TealAccents",
+      "base_triangles": 332,
+      "triangles": 1264,
+      "vertices": 638,
+      "faces": 632,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.1681,
+        0.1999,
+        0.1142
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.0298,
+      "origin_to_ground_m": 0.0298,
+      "materials": [
+        "AE_CH_Accent_Teal"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 3,
+      "closed_components": 3,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CH_Boot_R_Shell",
+      "base_triangles": 928,
+      "triangles": 3584,
+      "vertices": 1800,
+      "faces": 1792,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.1876,
+        0.2614,
+        0.1969
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.0304,
+      "origin_to_ground_m": 0.0304,
+      "materials": [
+        "AE_CH_Boot_Brown",
+        "AE_CH_Leather_WarmTan"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 5,
+      "closed_components": 5,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CH_Boot_R_Sole",
+      "base_triangles": 296,
+      "triangles": 1104,
+      "vertices": 556,
+      "faces": 552,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.1736,
+        0.2664,
+        0.0426
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.0002,
+      "origin_to_ground_m": 0.0002,
+      "materials": [
+        "AE_CH_Boot_Sole"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 2,
+      "closed_components": 2,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CH_Boot_R_StrapsBuckles",
+      "base_triangles": 528,
+      "triangles": 528,
+      "vertices": 268,
+      "faces": 272,
+      "modifiers": [],
+      "dimensions_m": [
+        0.193,
+        0.1861,
+        0.079
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.109,
+      "origin_to_ground_m": 0.109,
+      "materials": [
+        "AE_CH_Leather_Brown",
+        "AE_CH_Metal_WarmGray"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 4,
+      "closed_components": 4,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CH_Boot_R_TealAccents",
+      "base_triangles": 332,
+      "triangles": 1264,
+      "vertices": 638,
+      "faces": 632,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.1681,
+        0.1999,
+        0.1142
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.0298,
+      "origin_to_ground_m": 0.0298,
+      "materials": [
+        "AE_CH_Accent_Teal"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 3,
+      "closed_components": 3,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CH_Charm_Red_And_Ring_Green",
+      "base_triangles": 1096,
+      "triangles": 1096,
+      "vertices": 560,
+      "faces": 564,
+      "modifiers": [],
+      "dimensions_m": [
+        0.0809,
+        0.0494,
+        0.2262
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.4,
+      "origin_to_ground_m": 0.4,
+      "materials": [
+        "AE_CH_Leather_Brown",
+        "AE_CH_Metal_WarmGray",
+        "AE_CH_Charm_Red",
+        "AE_CH_Tunic_Cream",
+        "AE_CH_Seam_Line",
+        "AE_CH_Ring_PaleGreen"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 8,
+      "closed_components": 8,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CH_Eyes",
+      "base_triangles": 1240,
+      "triangles": 1240,
+      "vertices": 636,
+      "faces": 800,
+      "modifiers": [],
+      "dimensions_m": [
+        0.2209,
+        0.051,
+        0.0959
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.907,
+      "origin_to_ground_m": 0.907,
+      "materials": [
+        "AE_CH_Eye_Rim",
+        "AE_CH_Eye_Ring",
+        "AE_CH_Eye_Pupil",
+        "AE_CH_Eye_Glint"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 8,
+      "closed_components": 8,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CH_Face_Head",
+      "base_triangles": 952,
+      "triangles": 3920,
+      "vertices": 1962,
+      "faces": 1960,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.3197,
+        0.292,
+        0.2894
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.8153,
+      "origin_to_ground_m": 0.8153,
+      "materials": [
+        "AE_CH_Face_Pale"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 1,
+      "closed_components": 1,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CH_Face_Seams",
+      "base_triangles": 464,
+      "triangles": 464,
+      "vertices": 240,
+      "faces": 224,
+      "modifiers": [],
+      "dimensions_m": [
+        0.2515,
+        0.0508,
+        0.1127
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.8935,
+      "origin_to_ground_m": 0.8935,
+      "materials": [
+        "AE_CH_Seam_Line"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 4,
+      "closed_components": 4,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CH_Hand_L",
+      "base_triangles": 676,
+      "triangles": 2696,
+      "vertices": 1362,
+      "faces": 1348,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.0752,
+        0.0866,
+        0.1084
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.4155,
+      "origin_to_ground_m": 0.4155,
+      "materials": [
+        "AE_CH_Glove_Cream",
+        "AE_CH_Leather_Brown"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 7,
+      "closed_components": 7,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CH_Hand_R",
+      "base_triangles": 676,
+      "triangles": 2696,
+      "vertices": 1362,
+      "faces": 1348,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.0752,
+        0.0866,
+        0.1084
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.4155,
+      "origin_to_ground_m": 0.4155,
+      "materials": [
+        "AE_CH_Glove_Cream",
+        "AE_CH_Leather_Brown"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 7,
+      "closed_components": 7,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CH_Hood_Crease_Folds",
+      "base_triangles": 560,
+      "triangles": 2176,
+      "vertices": 1096,
+      "faces": 1088,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.5786,
+        0.2088,
+        0.2378
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.821,
+      "origin_to_ground_m": 0.821,
+      "materials": [
+        "AE_CH_Hood_Ivory"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 4,
+      "closed_components": 4,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CH_Hood_Rim_Fold",
+      "base_triangles": 776,
+      "triangles": 3080,
+      "vertices": 1542,
+      "faces": 1540,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.4883,
+        0.1319,
+        0.2179
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.8331,
+      "origin_to_ground_m": 0.8331,
+      "materials": [
+        "AE_CH_Hood_Ivory"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 1,
+      "closed_components": 1,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CH_Hood_Shell",
+      "base_triangles": 3484,
+      "triangles": 28816,
+      "vertices": 14408,
+      "faces": 14408,
+      "modifiers": [
+        "SOLIDIFY",
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.5877,
+        0.5391,
+        0.5307
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.7688,
+      "origin_to_ground_m": 0.7688,
+      "materials": [
+        "AE_CH_Hood_Ivory",
+        "AE_CH_Hood_Inner_Shadow"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 1,
+      "closed_components": 1,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CH_Inner_BlueGray_Layer",
+      "base_triangles": 128,
+      "triangles": 1280,
+      "vertices": 642,
+      "faces": 640,
+      "modifiers": [
+        "SOLIDIFY",
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.1435,
+        0.0589,
+        0.269
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.4997,
+      "origin_to_ground_m": 0.4997,
+      "materials": [
+        "AE_CH_Inner_BlueGray"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 1,
+      "closed_components": 1,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CH_Leather_Straps_Belt",
+      "base_triangles": 1416,
+      "triangles": 1416,
+      "vertices": 720,
+      "faces": 708,
+      "modifiers": [],
+      "dimensions_m": [
+        0.4539,
+        0.363,
+        0.368
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.431,
+      "origin_to_ground_m": 0.431,
+      "materials": [
+        "AE_CH_Leather_Brown"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 7,
+      "closed_components": 7,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CH_Metal_Buckles",
+      "base_triangles": 152,
+      "triangles": 152,
+      "vertices": 80,
+      "faces": 84,
+      "modifiers": [],
+      "dimensions_m": [
+        0.1559,
+        0.0448,
+        0.2505
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.469,
+      "origin_to_ground_m": 0.469,
+      "materials": [
+        "AE_CH_Metal_WarmGray"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 4,
+      "closed_components": 4,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CH_Pink_Geometric_Markings",
+      "base_triangles": 496,
+      "triangles": 496,
+      "vertices": 252,
+      "faces": 284,
+      "modifiers": [],
+      "dimensions_m": [
+        0.1304,
+        0.0583,
+        0.248
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.378,
+      "origin_to_ground_m": 0.378,
+      "materials": [
+        "AE_CH_Marking_RosePink"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 4,
+      "closed_components": 4,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CH_Pouch_Back",
+      "base_triangles": 340,
+      "triangles": 1408,
+      "vertices": 712,
+      "faces": 704,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.1123,
+        0.1078,
+        0.1044
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.4127,
+      "origin_to_ground_m": 0.4127,
+      "materials": [
+        "AE_CH_Pouch_Leather",
+        "AE_CH_Leather_Brown",
+        "AE_CH_Leather_WarmTan",
+        "AE_CH_Metal_WarmGray"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 4,
+      "closed_components": 4,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CH_Pouch_Satchel_Left",
+      "base_triangles": 624,
+      "triangles": 2592,
+      "vertices": 1320,
+      "faces": 1296,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.1525,
+        0.168,
+        0.1641
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.3475,
+      "origin_to_ground_m": 0.3475,
+      "materials": [
+        "AE_CH_Pouch_Leather",
+        "AE_CH_Pouch_WeatheredPatch",
+        "AE_CH_Leather_WarmTan",
+        "AE_CH_Leather_Brown",
+        "AE_CH_Metal_WarmGray"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 16,
+      "loose_vertices": 0,
+      "components": 9,
+      "closed_components": 8,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CH_Scarf_Layers",
+      "base_triangles": 3596,
+      "triangles": 14360,
+      "vertices": 7182,
+      "faces": 7180,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.5379,
+        0.4963,
+        0.1995
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.7176,
+      "origin_to_ground_m": 0.7176,
+      "materials": [
+        "AE_CH_Scarf_SandBeige",
+        "AE_CH_Scarf_Fold_Shade"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 4,
+      "closed_components": 4,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CH_Sleeve_L",
+      "base_triangles": 528,
+      "triangles": 4576,
+      "vertices": 2288,
+      "faces": 2288,
+      "modifiers": [
+        "SOLIDIFY",
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.3871,
+        0.2305,
+        0.3828
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.4358,
+      "origin_to_ground_m": 0.4358,
+      "materials": [
+        "AE_CH_Tunic_Cream"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 1,
+      "closed_components": 1,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CH_Sleeve_L_LeatherBands",
+      "base_triangles": 788,
+      "triangles": 788,
+      "vertices": 408,
+      "faces": 422,
+      "modifiers": [],
+      "dimensions_m": [
+        0.3763,
+        0.2664,
+        0.3852
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.4215,
+      "origin_to_ground_m": 0.4215,
+      "materials": [
+        "AE_CH_Leather_WarmTan",
+        "AE_CH_Leather_Brown"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 9,
+      "closed_components": 9,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CH_Sleeve_Markings",
+      "base_triangles": 88,
+      "triangles": 88,
+      "vertices": 48,
+      "faces": 52,
+      "modifiers": [],
+      "dimensions_m": [
+        0.6027,
+        0.0183,
+        0.0275
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.6113,
+      "origin_to_ground_m": 0.6113,
+      "materials": [
+        "AE_CH_Panel_Tan"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 2,
+      "closed_components": 2,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CH_Sleeve_R",
+      "base_triangles": 528,
+      "triangles": 4576,
+      "vertices": 2288,
+      "faces": 2288,
+      "modifiers": [
+        "SOLIDIFY",
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.385,
+        0.2304,
+        0.3828
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.4358,
+      "origin_to_ground_m": 0.4358,
+      "materials": [
+        "AE_CH_Tunic_Cream"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 1,
+      "closed_components": 1,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CH_Sleeve_R_LeatherBands",
+      "base_triangles": 788,
+      "triangles": 788,
+      "vertices": 408,
+      "faces": 422,
+      "modifiers": [],
+      "dimensions_m": [
+        0.3763,
+        0.2659,
+        0.3852
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.4215,
+      "origin_to_ground_m": 0.4215,
+      "materials": [
+        "AE_CH_Leather_WarmTan",
+        "AE_CH_Leather_Brown"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 9,
+      "closed_components": 9,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CH_Trousers_Plum",
+      "base_triangles": 1108,
+      "triangles": 4392,
+      "vertices": 2202,
+      "faces": 2196,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.3792,
+        0.2313,
+        0.2834
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.2057,
+      "origin_to_ground_m": 0.2057,
+      "materials": [
+        "AE_CH_Trousers_DeepPlum"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 3,
+      "closed_components": 3,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CH_Tunic_Coat",
+      "base_triangles": 1280,
+      "triangles": 11264,
+      "vertices": 5632,
+      "faces": 5632,
+      "modifiers": [
+        "SOLIDIFY",
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.4978,
+        0.3829,
+        0.4294
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.3572,
+      "origin_to_ground_m": 0.3572,
+      "materials": [
+        "AE_CH_Tunic_Cream"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 1,
+      "closed_components": 1,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CH_Tunic_FrontRight_Lapel",
+      "base_triangles": 200,
+      "triangles": 1920,
+      "vertices": 962,
+      "faces": 960,
+      "modifiers": [
+        "SOLIDIFY",
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.1885,
+        0.1057,
+        0.4016
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.3567,
+      "origin_to_ground_m": 0.3567,
+      "materials": [
+        "AE_CH_Tunic_Cream"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 1,
+      "closed_components": 1,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CH_Tunic_Layered_Hem_Panels",
+      "base_triangles": 1904,
+      "triangles": 3248,
+      "vertices": 1652,
+      "faces": 1680,
+      "modifiers": [
+        "BEVEL"
+      ],
+      "dimensions_m": [
+        0.5566,
+        0.4284,
+        0.2619
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.2398,
+      "origin_to_ground_m": 0.2398,
+      "materials": [
+        "AE_CH_Tunic_Cream",
+        "AE_CH_Panel_Tan"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 14,
+      "closed_components": 14,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    }
+  ]
+}

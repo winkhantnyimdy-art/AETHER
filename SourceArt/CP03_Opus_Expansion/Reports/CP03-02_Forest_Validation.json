@@ -1,0 +1,379 @@
+{
+  "checkpoint": "CP03-02",
+  "pack_name": "Forest Asset Pack",
+  "status": "PASS",
+  "blender_version": "5.2.3 LTS",
+  "pack_blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Forest\\AETHER_CP03_02_ForestPack_v001.blend",
+  "pack_blend_sha256": "c71c8e9be6fae87f8164986059fea546f634a0a334e40c17ab139fe85a2acc35",
+  "pack_blend_bytes": 509918,
+  "individual_blend_files": [
+    {
+      "asset": "AE_FOR_AncientTwistedTree",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Forest\\AE_FOR_AncientTwistedTree_v001.blend",
+      "sha256": "9059714d426723e326dab6902375e7a1fcac7dea844c7b8218cb17765e59d6d2",
+      "bytes": 238901
+    },
+    {
+      "asset": "AE_FOR_FallenMossyLog",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Forest\\AE_FOR_FallenMossyLog_v001.blend",
+      "sha256": "86ccd815cd766a3832fd650df11e5c0b78193954283824bfb9bb1805786965c3",
+      "bytes": 182133
+    },
+    {
+      "asset": "AE_FOR_GiantRootCluster",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Forest\\AE_FOR_GiantRootCluster_v001.blend",
+      "sha256": "ef7b885c5adc5f298837bf9ffb02c5f998ba72c22b31a4f233fc46eb505e2b70",
+      "bytes": 193392
+    },
+    {
+      "asset": "AE_FOR_MushroomCluster",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Forest\\AE_FOR_MushroomCluster_v001.blend",
+      "sha256": "836088dc89f37348e99c9c2c183dbf6e8be1832ee8fe460a29fc9e5b3dd9d0c3",
+      "bytes": 213540
+    },
+    {
+      "asset": "AE_FOR_FernBushCluster",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Forest\\AE_FOR_FernBushCluster_v001.blend",
+      "sha256": "733383e65baae9489a25e3c7ac3cc7627a9bbca50c0aa9c9c32e28d91b356cc4",
+      "bytes": 185974
+    },
+    {
+      "asset": "AE_FOR_WildflowerPatch",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Forest\\AE_FOR_WildflowerPatch_v001.blend",
+      "sha256": "20b5277da990f73347a74223f314e3be1358b5afaa2abe2136ded2927ae58fcd",
+      "bytes": 232567
+    }
+  ],
+  "fresh_process_reopened": true,
+  "asset_count": 6,
+  "total_triangles": 21334,
+  "total_vertices": 11231,
+  "shared_material_count": 22,
+  "materials": [
+    "AE_FOR_Bark_DeepFurrow",
+    "AE_FOR_Bark_WarmBrown",
+    "AE_FOR_BracketFungus_Ochre",
+    "AE_FOR_Canopy_DeepSage",
+    "AE_FOR_Canopy_MutedGreen",
+    "AE_FOR_Canopy_WarmSage",
+    "AE_FOR_Fern_FrondGreen",
+    "AE_FOR_Flower_Cream",
+    "AE_FOR_Flower_MutedCoral",
+    "AE_FOR_Flower_SoftLavender",
+    "AE_FOR_Flower_WarmGold",
+    "AE_FOR_Heartwood_WarmTan",
+    "AE_FOR_Moss_MutedGreen",
+    "AE_FOR_Moss_SoftOlive",
+    "AE_FOR_Mushroom_AmberCap",
+    "AE_FOR_Mushroom_CreamStem",
+    "AE_FOR_Mushroom_GillTan",
+    "AE_FOR_Mushroom_RoseOchre",
+    "AE_FOR_Mushroom_SpotCream",
+    "AE_FOR_Pebble_WarmGray",
+    "AE_FOR_Soil_RichEarth",
+    "AE_FOR_Stem_SoftGreen"
+  ],
+  "geometry_issues": [],
+  "protected_files": {
+    "files_checked": 141,
+    "changed": [],
+    "missing": [],
+    "status": "PASS"
+  },
+  "renders": [
+    {
+      "asset": "AE_FOR_AncientTwistedTree",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Review\\Forest\\AE_FOR_AncientTwistedTree.png",
+      "sha256": "24cab350900ab8be951e357a7e80f9ff8fa796d01a2b3426990268010e47a5d2",
+      "bytes": 1392174
+    },
+    {
+      "asset": "AE_FOR_FallenMossyLog",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Review\\Forest\\AE_FOR_FallenMossyLog.png",
+      "sha256": "44dec3e650ab4efedc67915b122634bce0ad08d79259d7bebe3fcd7c25b91bd8",
+      "bytes": 1400258
+    },
+    {
+      "asset": "AE_FOR_GiantRootCluster",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Review\\Forest\\AE_FOR_GiantRootCluster.png",
+      "sha256": "112217900ada75a7582dc6bea369fe0a12aaec0b19334607fd4d2d62bf7ff1ce",
+      "bytes": 1419879
+    },
+    {
+      "asset": "AE_FOR_MushroomCluster",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Review\\Forest\\AE_FOR_MushroomCluster.png",
+      "sha256": "3b9e178391d0f1df1e258e218caea199ffea4baf7b27a4f2d7a2fbc73fce6490",
+      "bytes": 1417482
+    },
+    {
+      "asset": "AE_FOR_FernBushCluster",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Review\\Forest\\AE_FOR_FernBushCluster.png",
+      "sha256": "ca41f2bafd00ec2bbd4459a2ba8d9a9bcebf826235fa388cddcc7b47c970dddc",
+      "bytes": 1351452
+    },
+    {
+      "asset": "AE_FOR_WildflowerPatch",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Review\\Forest\\AE_FOR_WildflowerPatch.png",
+      "sha256": "15503bd0ea48378756ad90d4b9fdb434d7eed93e61d98bca608ced474b0f3161",
+      "bytes": 1431059
+    },
+    {
+      "asset": "Ensemble_Overview",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Review\\Forest\\AE_FOR_00_Ensemble_Overview.png",
+      "sha256": "87ef68ca83ad6f428311b551dc4a632b685e9fcde26ea3e836cfe45f25171439",
+      "bytes": 1370526
+    }
+  ],
+  "assets": [
+    {
+      "name": "AE_FOR_AncientTwistedTree",
+      "base_triangles": 5098,
+      "triangles": 5098,
+      "vertices": 2659,
+      "faces": 3394,
+      "modifiers": [],
+      "dimensions_m": [
+        7.2909,
+        6.0277,
+        8.099
+      ],
+      "origin": [
+        -12.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.0,
+      "origin_to_ground_m": 0.0,
+      "materials": [
+        "AE_FOR_Moss_MutedGreen",
+        "AE_FOR_Bark_WarmBrown",
+        "AE_FOR_Moss_SoftOlive",
+        "AE_FOR_Bark_DeepFurrow",
+        "AE_FOR_Heartwood_WarmTan",
+        "AE_FOR_Canopy_MutedGreen",
+        "AE_FOR_Canopy_WarmSage",
+        "AE_FOR_Canopy_DeepSage"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 56,
+      "closed_components": 56,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_FOR_FallenMossyLog",
+      "base_triangles": 2216,
+      "triangles": 2216,
+      "vertices": 1138,
+      "faces": 1350,
+      "modifiers": [],
+      "dimensions_m": [
+        4.6171,
+        1.361,
+        1.3541
+      ],
+      "origin": [
+        -5.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.0,
+      "origin_to_ground_m": 0.0,
+      "materials": [
+        "AE_FOR_Soil_RichEarth",
+        "AE_FOR_Bark_WarmBrown",
+        "AE_FOR_Heartwood_WarmTan",
+        "AE_FOR_Moss_MutedGreen",
+        "AE_FOR_Moss_SoftOlive",
+        "AE_FOR_BracketFungus_Ochre",
+        "AE_FOR_Fern_FrondGreen"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 19,
+      "closed_components": 19,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_FOR_GiantRootCluster",
+      "base_triangles": 2864,
+      "triangles": 2864,
+      "vertices": 1492,
+      "faces": 1558,
+      "modifiers": [],
+      "dimensions_m": [
+        4.3238,
+        4.2406,
+        2.4545
+      ],
+      "origin": [
+        1.5,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.0,
+      "origin_to_ground_m": 0.0,
+      "materials": [
+        "AE_FOR_Soil_RichEarth",
+        "AE_FOR_Bark_WarmBrown",
+        "AE_FOR_Bark_DeepFurrow",
+        "AE_FOR_Moss_MutedGreen",
+        "AE_FOR_Pebble_WarmGray",
+        "AE_FOR_Moss_SoftOlive"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 30,
+      "closed_components": 30,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_FOR_MushroomCluster",
+      "base_triangles": 3960,
+      "triangles": 3960,
+      "vertices": 2074,
+      "faces": 2200,
+      "modifiers": [],
+      "dimensions_m": [
+        1.4033,
+        1.4168,
+        1.1589
+      ],
+      "origin": [
+        6.5,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.0,
+      "origin_to_ground_m": 0.0,
+      "materials": [
+        "AE_FOR_Moss_MutedGreen",
+        "AE_FOR_Mushroom_CreamStem",
+        "AE_FOR_Mushroom_GillTan",
+        "AE_FOR_Mushroom_AmberCap",
+        "AE_FOR_Mushroom_SpotCream",
+        "AE_FOR_Mushroom_RoseOchre"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 52,
+      "closed_components": 52,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_FOR_FernBushCluster",
+      "base_triangles": 2420,
+      "triangles": 2420,
+      "vertices": 1248,
+      "faces": 1430,
+      "modifiers": [],
+      "dimensions_m": [
+        2.0899,
+        1.8403,
+        1.2428
+      ],
+      "origin": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.0,
+      "origin_to_ground_m": 0.0,
+      "materials": [
+        "AE_FOR_Soil_RichEarth",
+        "AE_FOR_Canopy_MutedGreen",
+        "AE_FOR_Canopy_DeepSage",
+        "AE_FOR_Canopy_WarmSage",
+        "AE_FOR_Fern_FrondGreen",
+        "AE_FOR_Moss_SoftOlive"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 22,
+      "closed_components": 22,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_FOR_WildflowerPatch",
+      "base_triangles": 4776,
+      "triangles": 4776,
+      "vertices": 2620,
+      "faces": 3128,
+      "modifiers": [],
+      "dimensions_m": [
+        1.5576,
+        1.7308,
+        0.8329
+      ],
+      "origin": [
+        13.5,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.0,
+      "origin_to_ground_m": 0.0,
+      "materials": [
+        "AE_FOR_Moss_MutedGreen",
+        "AE_FOR_Fern_FrondGreen",
+        "AE_FOR_Stem_SoftGreen",
+        "AE_FOR_Flower_WarmGold",
+        "AE_FOR_Flower_Cream",
+        "AE_FOR_Flower_MutedCoral",
+        "AE_FOR_Flower_SoftLavender"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 116,
+      "closed_components": 116,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+[
+    {
+        "Name":  "AETHER_CP03_01_YoungExplorer_v001.blend",
+        "SizeBytes":  467578,
+        "SHA256":  "14C198401048B0FC929A4760FCEA041EB4C0E250268B9AE24843458F41D47993",
+        "Path":  "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Character\\AETHER_CP03_01_YoungExplorer_v001.blend"
+    },
+    {
+        "Name":  "AETHER_CP03_01_YoungExplorer_v001_SOURCECOPY.blend",
+        "SizeBytes":  467578,
+        "SHA256":  "14C198401048B0FC929A4760FCEA041EB4C0E250268B9AE24843458F41D47993",
+        "Path":  "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Source\\AETHER_CP03_01_YoungExplorer_v001_SOURCECOPY.blend"
+    },
+    {
+        "Name":  "AETHER_CP05_YoungExplorer_v001_Armature.blend",
+        "SizeBytes":  472217,
+        "SHA256":  "1E89F02B52FD16A2413326CD5EA4E5050DC1AAAAE5001F7AD91982FF0A2508D1",
+        "Path":  "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Production\\AETHER_CP05_YoungExplorer_v001_Armature.blend"
+    },
+    {
+        "Name":  "AETHER_CP05_YoungExplorer_v002_Skinned.blend",
+        "SizeBytes":  572278,
+        "SHA256":  "49E55D281375CD1C4E64E35CC7D7F1D454C54A489FE653845F71960DFD3AE9C8",
+        "Path":  "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Production\\AETHER_CP05_YoungExplorer_v002_Skinned.blend"
+    },
+    {
+        "Name":  "AETHER_CP05_YoungExplorer_v003_Animated.blend",
+        "SizeBytes":  753700,
+        "SHA256":  "528616FB9CD924BDC1AE9E6910FAC55468B8F32661CEDD0D0CF52D4CD9ABBC29",
+        "Path":  "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Production\\AETHER_CP05_YoungExplorer_v003_Animated.blend"
+    },
+    {
+        "Name":  "AETHER_CP05_YoungExplorer_v004_ExportReady.blend",
+        "SizeBytes":  895777,
+        "SHA256":  "F4A7B2AAE997E1E2A460DE1D30644247649E8FB241BEEA7194C0FEAE35A169B4",
+        "Path":  "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Production\\AETHER_CP05_YoungExplorer_v004_ExportReady.blend"
+    },
+    {
+        "Name":  "AETHER_CP05_YoungExplorer.fbx",
+        "SizeBytes":  2637932,
+        "SHA256":  "6E1E1B6D80D44EDF5DD8FD48B968EBB02EC69FF652DE0B82D7EE273460FCB2DE",
+        "Path":  "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Export\\AETHER_CP05_YoungExplorer.fbx"
+    },
+    {
+        "Name":  "AETHER_CP05_1_YoungExplorer_v005_Animated.blend",
+        "SizeBytes":  763191,
+        "SHA256":  "F4EFC72B501784EE6ED16324002052E33C519FE53FF3D0375EC05B3E111D9776",
+        "Path":  "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Production\\AETHER_CP05_1_YoungExplorer_v005_Animated.blend"
+    },
+    {
+        "Name":  "AETHER_CP05_1_YoungExplorer_v006_ExportReady.blend",
+        "SizeBytes":  902742,
+        "SHA256":  "3920882E668AF4ABF3A5871DAA572ABF19E22A0D88B1D49209F8A85DF21C0EF9",
+        "Path":  "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Production\\AETHER_CP05_1_YoungExplorer_v006_ExportReady.blend"
+    },
+    {
+        "Name":  "AETHER_CP05_1_YoungExplorer.fbx",
+        "SizeBytes":  2639788,
+        "SHA256":  "9E839B038B78C6991ABDC60C6979F3538819BA653910E485E00FFBE852FD706E",
+        "Path":  "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Export\\AETHER_CP05_1_YoungExplorer.fbx"
+    },
+    {
+        "Name":  "AETHER_CP05_1_Animations_ContactSheet.png",
+        "SizeBytes":  3425651,
+        "SHA256":  "0B4F30ED5137402BEF6F0AE34E8829BEEA0C254B49D8043B3505A6E0EE10151A",
+        "Path":  "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\AETHER_CP05_1_Animations_ContactSheet.png"
+    },
+    {
+        "Name":  "AETHER_CP05_1_BeforeAfter_Comparison.png",
+        "SizeBytes":  2218646,
+        "SHA256":  "7D71E381EC6F125792A7FEEFCFF6225F9276F4E2FBB79EC6E1E45A822BC0CCA7",
+        "Path":  "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\AETHER_CP05_1_BeforeAfter_Comparison.png"
+    },
+    {
+        "Name":  "YE_01_Idle_Preview.mp4",
+        "SizeBytes":  534635,
+        "SHA256":  "5C9FF8453E85C1B2949ECB3FEFD495DA30AF1B8B57325B53FDE07616D57C2336",
+        "Path":  "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\CP05_1_Videos\\YE_01_Idle_Preview.mp4"
+    },
+    {
+        "Name":  "YE_02_Walk_Preview.mp4",
+        "SizeBytes":  576155,
+        "SHA256":  "5C8FA8AE16979157ECD0B8B9BC41A9F36F5C252F5CED760D319DE968D6C2A952",
+        "Path":  "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\CP05_1_Videos\\YE_02_Walk_Preview.mp4"
+    },
+    {
+        "Name":  "YE_03_Run_Preview.mp4",
+        "SizeBytes":  462343,
+        "SHA256":  "3CF80CD66F8800532737319A8EF8858DEBE968A29E33CB8EAE4AD0DD89E6496E",
+        "Path":  "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\CP05_1_Videos\\YE_03_Run_Preview.mp4"
+    },
+    {
+        "Name":  "YE_04_Jump_Airborne_Preview.mp4",
+        "SizeBytes":  318631,
+        "SHA256":  "87546EE7E03FFC4D771BBA655DBB8ADDE268FF6D7401770FAF4FF3223620F4E3",
+        "Path":  "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\CP05_1_Videos\\YE_04_Jump_Airborne_Preview.mp4"
+    },
+    {
+        "Name":  "YE_05_Fall_Loop_Preview.mp4",
+        "SizeBytes":  443925,
+        "SHA256":  "D3B037DA5D6B70A8A8DABB917159A539A5AC5599DAC1796FD4C262797B58856C",
+        "Path":  "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\CP05_1_Videos\\YE_05_Fall_Loop_Preview.mp4"
+    },
+    {
+        "Name":  "YE_06_Jump_Full_Sequence_Preview.mp4",
+        "SizeBytes":  971646,
+        "SHA256":  "45827F188371CDD561CFDFF1530255557EFF76E5C7B7C725B7EED35B8D9A4964",
+        "Path":  "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\CP05_1_Videos\\YE_06_Jump_Full_Sequence_Preview.mp4"
+    },
+    {
+        "Name":  "AETHER_CP05_1_AllAnimations_Showcase.mp4",
+        "SizeBytes":  2304690,
+        "SHA256":  "485F49746D314584FEDDB69AF3B080E9C407DAA752B2A7410A5DFAB2BD932051",
+        "Path":  "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\CP05_1_Videos\\AETHER_CP05_1_AllAnimations_Showcase.mp4"
+    }
+]

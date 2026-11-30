@@ -1,0 +1,681 @@
+{
+  "checkpoint": "CP04-05",
+  "asset_name": "AE_CRE_MoonMoth",
+  "status": "PASS",
+  "flying_creature": true,
+  "blender_version": "5.2.3 LTS",
+  "blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP04_Creatures\\Production\\AE_CRE_MoonMoth_v001.blend",
+  "blend_sha256": "654f05c6d41934e1496a99e351e8fa4734f6f0f0b1e1cfa331ff4f3fc819ea70",
+  "blend_bytes": 233797,
+  "fresh_process_reopened": true,
+  "mesh_part_count": 16,
+  "base_triangles": 13884,
+  "evaluated_triangles": 40816,
+  "evaluated_vertices": 20570,
+  "material_count": 12,
+  "materials": [
+    "AE_MM_Abdomen_Lavender",
+    "AE_MM_Antenna_GoldGlow",
+    "AE_MM_Eye_DarkTeal",
+    "AE_MM_Eye_Glint",
+    "AE_MM_Eye_TealGlow",
+    "AE_MM_Fur_Cream",
+    "AE_MM_Moon_PatternGold",
+    "AE_MM_Thorax_WarmTan",
+    "AE_MM_Wing_DuskBlue",
+    "AE_MM_Wing_Periwinkle",
+    "AE_MM_Wing_RimPeachGold",
+    "AE_MM_Wing_VeinLight"
+  ],
+  "dimensions_m": [
+    0.9059,
+    0.2535,
+    0.5459
+  ],
+  "min_z_world_m": 0.1586,
+  "max_z_world_m": 0.7046,
+  "armatures": 0,
+  "actions": 0,
+  "geometry_issues": [],
+  "protected_files": {
+    "files_checked": 220,
+    "changed": [],
+    "missing": [],
+    "status": "PASS"
+  },
+  "renders": [
+    {
+      "view": "01_Front",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP04_Creatures\\Review\\AE_CRE_MoonMoth\\AE_CRE_MoonMoth_01_Front.png",
+      "sha256": "4fcb39a643e8f74066fd44b2bd79c2c56e7fc8b2ca472149e75d4ce8bedbba24",
+      "bytes": 1120778
+    },
+    {
+      "view": "02_ThreeQuarterFront",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP04_Creatures\\Review\\AE_CRE_MoonMoth\\AE_CRE_MoonMoth_02_ThreeQuarterFront.png",
+      "sha256": "5dee4a7aac46dd21e6ccca6cc7a4e13e3e1f7359fa5d8fae5de62381340220c0",
+      "bytes": 1114003
+    },
+    {
+      "view": "03_Side",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP04_Creatures\\Review\\AE_CRE_MoonMoth\\AE_CRE_MoonMoth_03_Side.png",
+      "sha256": "baaa93261c5c7fa48469f8214397b25d0c03546595960961d676cdc601fcd02b",
+      "bytes": 1080071
+    },
+    {
+      "view": "04_ThreeQuarterBack",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP04_Creatures\\Review\\AE_CRE_MoonMoth\\AE_CRE_MoonMoth_04_ThreeQuarterBack.png",
+      "sha256": "9e1216a652975a856fbe416bdb4ddc08df92d39c1275a8fdcabac4362185fe45",
+      "bytes": 1116045
+    },
+    {
+      "view": "05_Back",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP04_Creatures\\Review\\AE_CRE_MoonMoth\\AE_CRE_MoonMoth_05_Back.png",
+      "sha256": "edfb9abc0576ad6f08a1b8fae144b5f72d7496111f5829ea1f7225041ba72316",
+      "bytes": 1099658
+    },
+    {
+      "view": "06_HeroAngle",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP04_Creatures\\Review\\AE_CRE_MoonMoth\\AE_CRE_MoonMoth_06_HeroAngle.png",
+      "sha256": "3851187a430d60e243736d252eb8ff89564e8056fba54e78ce4855545a2891c0",
+      "bytes": 1120086
+    }
+  ],
+  "parts": [
+    {
+      "name": "AE_CRE_MoonMoth_Abdomen",
+      "base_triangles": 284,
+      "triangles": 1088,
+      "vertices": 546,
+      "faces": 544,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.087,
+        0.093,
+        0.1531
+      ],
+      "origin": [
+        0.0,
+        -0.0313,
+        0.3278
+      ],
+      "min_z_world": 0.2486,
+      "materials": [
+        "AE_MM_Abdomen_Lavender"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 1,
+      "closed_components": 1,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_MoonMoth_Antenna_L",
+      "base_triangles": 588,
+      "triangles": 2304,
+      "vertices": 1176,
+      "faces": 1152,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.0997,
+        0.0293,
+        0.1465
+      ],
+      "origin": [
+        0.0663,
+        -0.096,
+        0.6277
+      ],
+      "min_z_world": 0.5554,
+      "materials": [
+        "AE_MM_Antenna_GoldGlow"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 12,
+      "closed_components": 12,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_MoonMoth_Antenna_R",
+      "base_triangles": 588,
+      "triangles": 2304,
+      "vertices": 1176,
+      "faces": 1152,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.0997,
+        0.0293,
+        0.1465
+      ],
+      "origin": [
+        -0.0663,
+        -0.096,
+        0.6277
+      ],
+      "min_z_world": 0.5554,
+      "materials": [
+        "AE_MM_Antenna_GoldGlow"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 12,
+      "closed_components": 12,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_MoonMoth_Eye_L",
+      "base_triangles": 932,
+      "triangles": 932,
+      "vertices": 472,
+      "faces": 512,
+      "modifiers": [],
+      "dimensions_m": [
+        0.0394,
+        0.0337,
+        0.0471
+      ],
+      "origin": [
+        0.0385,
+        -0.1243,
+        0.5121
+      ],
+      "min_z_world": 0.4885,
+      "materials": [
+        "AE_MM_Eye_TealGlow",
+        "AE_MM_Eye_DarkTeal",
+        "AE_MM_Eye_Glint"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 3,
+      "closed_components": 3,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_MoonMoth_Eye_R",
+      "base_triangles": 932,
+      "triangles": 932,
+      "vertices": 472,
+      "faces": 512,
+      "modifiers": [],
+      "dimensions_m": [
+        0.0394,
+        0.0337,
+        0.0471
+      ],
+      "origin": [
+        -0.0385,
+        -0.1243,
+        0.5121
+      ],
+      "min_z_world": 0.4885,
+      "materials": [
+        "AE_MM_Eye_TealGlow",
+        "AE_MM_Eye_DarkTeal",
+        "AE_MM_Eye_Glint"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 3,
+      "closed_components": 3,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_MoonMoth_Forewing_L",
+      "base_triangles": 1050,
+      "triangles": 4340,
+      "vertices": 2172,
+      "faces": 2170,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.4144,
+        0.1066,
+        0.2459
+      ],
+      "origin": [
+        0.2407,
+        0.0483,
+        0.542
+      ],
+      "min_z_world": 0.4186,
+      "materials": [
+        "AE_MM_Wing_DuskBlue",
+        "AE_MM_Wing_RimPeachGold"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 2,
+      "closed_components": 2,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_MoonMoth_Forewing_Patterns_L",
+      "base_triangles": 1052,
+      "triangles": 1052,
+      "vertices": 540,
+      "faces": 536,
+      "modifiers": [],
+      "dimensions_m": [
+        0.3596,
+        0.0896,
+        0.1817
+      ],
+      "origin": [
+        0.2314,
+        0.0443,
+        0.5291
+      ],
+      "min_z_world": 0.4382,
+      "materials": [
+        "AE_MM_Moon_PatternGold",
+        "AE_MM_Wing_VeinLight"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 7,
+      "closed_components": 7,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_MoonMoth_Forewing_Patterns_R",
+      "base_triangles": 1052,
+      "triangles": 1052,
+      "vertices": 540,
+      "faces": 536,
+      "modifiers": [],
+      "dimensions_m": [
+        0.3596,
+        0.0896,
+        0.1817
+      ],
+      "origin": [
+        -0.2314,
+        0.0443,
+        0.5291
+      ],
+      "min_z_world": 0.4382,
+      "materials": [
+        "AE_MM_Moon_PatternGold",
+        "AE_MM_Wing_VeinLight"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 7,
+      "closed_components": 7,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_MoonMoth_Forewing_R",
+      "base_triangles": 1050,
+      "triangles": 4340,
+      "vertices": 2172,
+      "faces": 2170,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.4144,
+        0.1066,
+        0.2459
+      ],
+      "origin": [
+        -0.2407,
+        0.0483,
+        0.542
+      ],
+      "min_z_world": 0.4186,
+      "materials": [
+        "AE_MM_Wing_DuskBlue",
+        "AE_MM_Wing_RimPeachGold"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 2,
+      "closed_components": 2,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_MoonMoth_Head",
+      "base_triangles": 804,
+      "triangles": 3400,
+      "vertices": 1708,
+      "faces": 1700,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.1098,
+        0.1019,
+        0.1142
+      ],
+      "origin": [
+        0.0,
+        -0.088,
+        0.5266
+      ],
+      "min_z_world": 0.4682,
+      "materials": [
+        "AE_MM_Fur_Cream"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 4,
+      "closed_components": 4,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_MoonMoth_Hindwing_L",
+      "base_triangles": 1050,
+      "triangles": 4340,
+      "vertices": 2172,
+      "faces": 2170,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.256,
+        0.0636,
+        0.275
+      ],
+      "origin": [
+        0.1569,
+        0.043,
+        0.2987
+      ],
+      "min_z_world": 0.1622,
+      "materials": [
+        "AE_MM_Wing_Periwinkle",
+        "AE_MM_Wing_RimPeachGold"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 2,
+      "closed_components": 2,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_MoonMoth_Hindwing_Patterns_L",
+      "base_triangles": 632,
+      "triangles": 632,
+      "vertices": 320,
+      "faces": 322,
+      "modifiers": [],
+      "dimensions_m": [
+        0.2044,
+        0.0505,
+        0.2221
+      ],
+      "origin": [
+        0.1508,
+        0.0409,
+        0.2951
+      ],
+      "min_z_world": 0.1841,
+      "materials": [
+        "AE_MM_Moon_PatternGold",
+        "AE_MM_Wing_VeinLight"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 3,
+      "closed_components": 3,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_MoonMoth_Hindwing_Patterns_R",
+      "base_triangles": 632,
+      "triangles": 632,
+      "vertices": 320,
+      "faces": 322,
+      "modifiers": [],
+      "dimensions_m": [
+        0.2044,
+        0.0505,
+        0.2221
+      ],
+      "origin": [
+        -0.1508,
+        0.0409,
+        0.2951
+      ],
+      "min_z_world": 0.1841,
+      "materials": [
+        "AE_MM_Moon_PatternGold",
+        "AE_MM_Wing_VeinLight"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 3,
+      "closed_components": 3,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_MoonMoth_Hindwing_R",
+      "base_triangles": 1050,
+      "triangles": 4340,
+      "vertices": 2172,
+      "faces": 2170,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.256,
+        0.0636,
+        0.275
+      ],
+      "origin": [
+        -0.1569,
+        0.043,
+        0.2987
+      ],
+      "min_z_world": 0.1622,
+      "materials": [
+        "AE_MM_Wing_Periwinkle",
+        "AE_MM_Wing_RimPeachGold"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 2,
+      "closed_components": 2,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_MoonMoth_Legs_Tucked",
+      "base_triangles": 640,
+      "triangles": 2432,
+      "vertices": 1232,
+      "faces": 1216,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.1665,
+        0.086,
+        0.2096
+      ],
+      "origin": [
+        0.0,
+        -0.0764,
+        0.3424
+      ],
+      "min_z_world": 0.2367,
+      "materials": [
+        "AE_MM_Fur_Cream",
+        "AE_MM_Wing_RimPeachGold"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 8,
+      "closed_components": 8,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_MoonMoth_Thorax_Fluff_Collar",
+      "base_triangles": 1548,
+      "triangles": 6696,
+      "vertices": 3380,
+      "faces": 3348,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.177,
+        0.161,
+        0.1583
+      ],
+      "origin": [
+        0.0,
+        -0.068,
+        0.4365
+      ],
+      "min_z_world": 0.3574,
+      "materials": [
+        "AE_MM_Fur_Cream",
+        "AE_MM_Thorax_WarmTan",
+        "AE_MM_Wing_RimPeachGold"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 16,
+      "closed_components": 16,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    }
+  ]
+}

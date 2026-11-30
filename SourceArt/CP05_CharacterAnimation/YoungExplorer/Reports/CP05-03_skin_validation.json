@@ -1,0 +1,575 @@
+{
+ "checks": [
+  {
+   "check": "armature exists",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "character mesh count == 33",
+   "pass": true,
+   "detail": 33
+  },
+  {
+   "check": "no detached character objects",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "modifier stack order valid (SOLIDIFY/BEVEL -> ARMATURE -> SUBSURF)",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "all vertex groups reference deform bones only",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "zero unweighted vertices across all skinned meshes",
+   "pass": true,
+   "detail": 0
+  },
+  {
+   "check": "zero vertices with >4 bone influences",
+   "pass": true,
+   "detail": 0
+  },
+  {
+   "check": "all vertex weights normalized (sum == 1.0 +- 0.01)",
+   "pass": true,
+   "detail": 0
+  }
+ ],
+ "meshes": {
+  "AE_CH_Boot_L_Shell": {
+   "binding": "armature_skinned",
+   "verts": 472,
+   "groups": [
+    "Foot.L",
+    "LowerLeg.L",
+    "Toes.L"
+   ],
+   "unweighted": 0,
+   "over_4_influences": 0,
+   "unnormalized": 0,
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  "AE_CH_Boot_L_Sole": {
+   "binding": "armature_skinned",
+   "verts": 152,
+   "groups": [
+    "Foot.L",
+    "Toes.L"
+   ],
+   "unweighted": 0,
+   "over_4_influences": 0,
+   "unnormalized": 0,
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  "AE_CH_Boot_L_StrapsBuckles": {
+   "binding": "armature_skinned",
+   "verts": 268,
+   "groups": [
+    "LowerLeg.L"
+   ],
+   "unweighted": 0,
+   "over_4_influences": 0,
+   "unnormalized": 0,
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  "AE_CH_Boot_L_TealAccents": {
+   "binding": "armature_skinned",
+   "verts": 172,
+   "groups": [
+    "Toes.L",
+    "Foot.L",
+    "LowerLeg.L"
+   ],
+   "unweighted": 0,
+   "over_4_influences": 0,
+   "unnormalized": 0,
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  "AE_CH_Boot_R_Shell": {
+   "binding": "armature_skinned",
+   "verts": 472,
+   "groups": [
+    "Foot.R",
+    "LowerLeg.R",
+    "Toes.R"
+   ],
+   "unweighted": 0,
+   "over_4_influences": 0,
+   "unnormalized": 0,
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  "AE_CH_Boot_R_Sole": {
+   "binding": "armature_skinned",
+   "verts": 152,
+   "groups": [
+    "Foot.R",
+    "Toes.R"
+   ],
+   "unweighted": 0,
+   "over_4_influences": 0,
+   "unnormalized": 0,
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  "AE_CH_Boot_R_StrapsBuckles": {
+   "binding": "armature_skinned",
+   "verts": 268,
+   "groups": [
+    "LowerLeg.R"
+   ],
+   "unweighted": 0,
+   "over_4_influences": 0,
+   "unnormalized": 0,
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  "AE_CH_Boot_R_TealAccents": {
+   "binding": "armature_skinned",
+   "verts": 172,
+   "groups": [
+    "Toes.R",
+    "Foot.R",
+    "LowerLeg.R"
+   ],
+   "unweighted": 0,
+   "over_4_influences": 0,
+   "unnormalized": 0,
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  "AE_CH_Charm_Red_And_Ring_Green": {
+   "binding": "armature_skinned",
+   "verts": 560,
+   "groups": [
+    "Spine",
+    "Chest",
+    "Hips"
+   ],
+   "unweighted": 0,
+   "over_4_influences": 0,
+   "unnormalized": 0,
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  "AE_CH_Eyes": {
+   "binding": "armature_skinned",
+   "verts": 636,
+   "groups": [
+    "Head"
+   ],
+   "unweighted": 0,
+   "over_4_influences": 0,
+   "unnormalized": 0,
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  "AE_CH_Face_Head": {
+   "binding": "armature_skinned",
+   "verts": 478,
+   "groups": [
+    "Head"
+   ],
+   "unweighted": 0,
+   "over_4_influences": 0,
+   "unnormalized": 0,
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  "AE_CH_Face_Seams": {
+   "binding": "armature_skinned",
+   "verts": 240,
+   "groups": [
+    "Head"
+   ],
+   "unweighted": 0,
+   "over_4_influences": 0,
+   "unnormalized": 0,
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  "AE_CH_Hand_L": {
+   "binding": "armature_skinned",
+   "verts": 352,
+   "groups": [
+    "Hand.L"
+   ],
+   "unweighted": 0,
+   "over_4_influences": 0,
+   "unnormalized": 0,
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  "AE_CH_Hand_R": {
+   "binding": "armature_skinned",
+   "verts": 352,
+   "groups": [
+    "Hand.R"
+   ],
+   "unweighted": 0,
+   "over_4_influences": 0,
+   "unnormalized": 0,
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  "AE_CH_Hood_Crease_Folds": {
+   "binding": "armature_skinned",
+   "verts": 288,
+   "groups": [
+    "Head"
+   ],
+   "unweighted": 0,
+   "over_4_influences": 0,
+   "unnormalized": 0,
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  "AE_CH_Hood_Rim_Fold": {
+   "binding": "armature_skinned",
+   "verts": 390,
+   "groups": [
+    "Head"
+   ],
+   "unweighted": 0,
+   "over_4_influences": 0,
+   "unnormalized": 0,
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  "AE_CH_Hood_Shell": {
+   "binding": "armature_skinned",
+   "verts": 1788,
+   "groups": [
+    "Neck",
+    "Head"
+   ],
+   "unweighted": 0,
+   "over_4_influences": 0,
+   "unnormalized": 0,
+   "modifiers": [
+    "SOLIDIFY",
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  "AE_CH_Inner_BlueGray_Layer": {
+   "binding": "armature_skinned",
+   "verts": 81,
+   "groups": [
+    "Neck",
+    "Head",
+    "Chest",
+    "Spine",
+    "Hips"
+   ],
+   "unweighted": 0,
+   "over_4_influences": 0,
+   "unnormalized": 0,
+   "modifiers": [
+    "SOLIDIFY",
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  "AE_CH_Leather_Straps_Belt": {
+   "binding": "armature_skinned",
+   "verts": 720,
+   "groups": [
+    "Neck",
+    "Chest",
+    "Head",
+    "Spine",
+    "Hips",
+    "UpperLeg.L",
+    "UpperArm.R",
+    "Shoulder.R",
+    "Shoulder.L",
+    "UpperArm.L"
+   ],
+   "unweighted": 0,
+   "over_4_influences": 0,
+   "unnormalized": 0,
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  "AE_CH_Metal_Buckles": {
+   "binding": "armature_skinned",
+   "verts": 80,
+   "groups": [
+    "Chest",
+    "Hips",
+    "Spine"
+   ],
+   "unweighted": 0,
+   "over_4_influences": 0,
+   "unnormalized": 0,
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  "AE_CH_Pink_Geometric_Markings": {
+   "binding": "armature_skinned",
+   "verts": 252,
+   "groups": [
+    "Spine",
+    "Chest",
+    "Hips",
+    "UpperLeg.R"
+   ],
+   "unweighted": 0,
+   "over_4_influences": 0,
+   "unnormalized": 0,
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  "AE_CH_Pouch_Back": {
+   "binding": "armature_skinned",
+   "verts": 178,
+   "groups": [
+    "Hips"
+   ],
+   "unweighted": 0,
+   "over_4_influences": 0,
+   "unnormalized": 0,
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  "AE_CH_Pouch_Satchel_Left": {
+   "binding": "armature_skinned",
+   "verts": 332,
+   "groups": [
+    "Hips"
+   ],
+   "unweighted": 0,
+   "over_4_influences": 0,
+   "unnormalized": 0,
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  "AE_CH_Scarf_Layers": {
+   "binding": "armature_skinned",
+   "verts": 1800,
+   "groups": [
+    "Neck",
+    "Head",
+    "Chest"
+   ],
+   "unweighted": 0,
+   "over_4_influences": 0,
+   "unnormalized": 0,
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  "AE_CH_Sleeve_L": {
+   "binding": "armature_skinned",
+   "verts": 286,
+   "groups": [
+    "Shoulder.L",
+    "UpperArm.L",
+    "Chest",
+    "LowerArm.L"
+   ],
+   "unweighted": 0,
+   "over_4_influences": 0,
+   "unnormalized": 0,
+   "modifiers": [
+    "SOLIDIFY",
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  "AE_CH_Sleeve_L_LeatherBands": {
+   "binding": "armature_skinned",
+   "verts": 408,
+   "groups": [
+    "LowerArm.L",
+    "UpperArm.L",
+    "Shoulder.L"
+   ],
+   "unweighted": 0,
+   "over_4_influences": 0,
+   "unnormalized": 0,
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  "AE_CH_Sleeve_Markings": {
+   "binding": "armature_skinned",
+   "verts": 48,
+   "groups": [
+    "LowerArm.R",
+    "UpperArm.R",
+    "LowerArm.L",
+    "UpperArm.L"
+   ],
+   "unweighted": 0,
+   "over_4_influences": 0,
+   "unnormalized": 0,
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  "AE_CH_Sleeve_R": {
+   "binding": "armature_skinned",
+   "verts": 286,
+   "groups": [
+    "Shoulder.R",
+    "UpperArm.R",
+    "Chest",
+    "LowerArm.R"
+   ],
+   "unweighted": 0,
+   "over_4_influences": 0,
+   "unnormalized": 0,
+   "modifiers": [
+    "SOLIDIFY",
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  "AE_CH_Sleeve_R_LeatherBands": {
+   "binding": "armature_skinned",
+   "verts": 408,
+   "groups": [
+    "LowerArm.R",
+    "UpperArm.R",
+    "Shoulder.R"
+   ],
+   "unweighted": 0,
+   "over_4_influences": 0,
+   "unnormalized": 0,
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  "AE_CH_Trousers_Plum": {
+   "binding": "armature_skinned",
+   "verts": 560,
+   "groups": [
+    "UpperLeg.R",
+    "UpperLeg.L",
+    "Hips",
+    "LowerLeg.R",
+    "LowerLeg.L"
+   ],
+   "unweighted": 0,
+   "over_4_influences": 0,
+   "unnormalized": 0,
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  "AE_CH_Tunic_Coat": {
+   "binding": "armature_skinned",
+   "verts": 704,
+   "groups": [
+    "Neck",
+    "Head",
+    "Shoulder.L",
+    "UpperArm.L",
+    "Shoulder.R",
+    "UpperArm.R",
+    "Chest",
+    "Spine",
+    "Hips",
+    "UpperLeg.L",
+    "UpperLeg.R"
+   ],
+   "unweighted": 0,
+   "over_4_influences": 0,
+   "unnormalized": 0,
+   "modifiers": [
+    "SOLIDIFY",
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  "AE_CH_Tunic_FrontRight_Lapel": {
+   "binding": "armature_skinned",
+   "verts": 121,
+   "groups": [
+    "Neck",
+    "Chest",
+    "UpperArm.R",
+    "Shoulder.R",
+    "Spine",
+    "Hips",
+    "UpperLeg.R"
+   ],
+   "unweighted": 0,
+   "over_4_influences": 0,
+   "unnormalized": 0,
+   "modifiers": [
+    "SOLIDIFY",
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  "AE_CH_Tunic_Layered_Hem_Panels": {
+   "binding": "armature_skinned",
+   "verts": 980,
+   "groups": [
+    "Hips",
+    "UpperLeg.R",
+    "LowerLeg.R",
+    "Spine",
+    "UpperLeg.L",
+    "LowerLeg.L"
+   ],
+   "unweighted": 0,
+   "over_4_influences": 0,
+   "unnormalized": 0,
+   "modifiers": [
+    "BEVEL",
+    "ARMATURE"
+   ]
+  }
+ },
+ "pass": true
+}

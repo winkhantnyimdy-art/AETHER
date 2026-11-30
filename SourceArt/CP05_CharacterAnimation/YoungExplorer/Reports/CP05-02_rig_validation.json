@@ -1,0 +1,478 @@
+{
+ "checks": [
+  {
+   "check": "armature object exists",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "armature transform identity",
+   "pass": true,
+   "detail": "(0.0, 0.0, 0.0) (1.0, 1.0, 1.0)"
+  },
+  {
+   "check": "all humanoid bones present",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "control bones are non-deforming",
+   "pass": true,
+   "detail": [
+    "IK_Foot.L",
+    "Pole_Knee.L",
+    "IK_Foot.R",
+    "Pole_Knee.R"
+   ]
+  },
+  {
+   "check": "deform bone count",
+   "pass": true,
+   "detail": "22 deform: ['Root', 'Hips', 'Spine', 'Chest', 'Neck', 'Head', 'Shoulder.L', 'UpperArm.L', 'LowerArm.L', 'Hand.L', 'Shoulder.R', 'UpperArm.R', 'LowerArm.R', 'Hand.R', 'UpperLeg.L', 'LowerLeg.L', 'Foot.L', 'Toes.L', 'UpperLeg.R', 'LowerLeg.R', 'Foot.R', 'Toes.R']"
+  },
+  {
+   "check": "Unity-compatible hierarchy",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "deform bones never parented to control bones",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "left/right bone positions mirror",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "left/right bone rolls mirror (Z axes)",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "bone roll convention (Z forward / Z up for feet)",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "constraint-evaluated rest pose matches edit rest (<2 mm)",
+   "pass": true,
+   "detail": "max 0.05 mm at LowerLeg.R"
+  },
+  {
+   "check": "deform joints inside character bounds",
+   "pass": true,
+   "detail": []
+  }
+ ],
+ "pass": true,
+ "character_bounds": [
+  [
+   -0.4989665150642395,
+   -0.29200857877731323,
+   0.0
+  ],
+  [
+   0.4989665150642395,
+   0.25661376118659973,
+   1.2999999523162842
+  ]
+ ],
+ "bones": {
+  "Root": {
+   "head": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tail": [
+    0.0,
+    -0.12,
+    0.0
+   ],
+   "parent": null,
+   "deform": true,
+   "length": 0.12
+  },
+  "Hips": {
+   "head": [
+    0.0,
+    0.0,
+    0.45
+   ],
+   "tail": [
+    0.0,
+    0.0,
+    0.54
+   ],
+   "parent": "Root",
+   "deform": true,
+   "length": 0.09
+  },
+  "Spine": {
+   "head": [
+    0.0,
+    0.0,
+    0.54
+   ],
+   "tail": [
+    0.0,
+    0.0,
+    0.63
+   ],
+   "parent": "Hips",
+   "deform": true,
+   "length": 0.09
+  },
+  "Chest": {
+   "head": [
+    0.0,
+    0.0,
+    0.63
+   ],
+   "tail": [
+    0.0,
+    0.0,
+    0.74
+   ],
+   "parent": "Spine",
+   "deform": true,
+   "length": 0.11
+  },
+  "Neck": {
+   "head": [
+    0.0,
+    0.0,
+    0.74
+   ],
+   "tail": [
+    0.0,
+    0.0,
+    0.82
+   ],
+   "parent": "Chest",
+   "deform": true,
+   "length": 0.08
+  },
+  "Head": {
+   "head": [
+    0.0,
+    0.0,
+    0.82
+   ],
+   "tail": [
+    0.0,
+    0.0,
+    1.1
+   ],
+   "parent": "Neck",
+   "deform": true,
+   "length": 0.28
+  },
+  "Shoulder.L": {
+   "head": [
+    0.03,
+    0.0,
+    0.715
+   ],
+   "tail": [
+    0.12,
+    0.0,
+    0.705
+   ],
+   "parent": "Chest",
+   "deform": true,
+   "length": 0.0906
+  },
+  "UpperArm.L": {
+   "head": [
+    0.12,
+    0.0,
+    0.705
+   ],
+   "tail": [
+    0.255,
+    0.008,
+    0.615
+   ],
+   "parent": "Shoulder.L",
+   "deform": true,
+   "length": 0.1624
+  },
+  "LowerArm.L": {
+   "head": [
+    0.255,
+    0.008,
+    0.615
+   ],
+   "tail": [
+    0.39,
+    -0.02,
+    0.53
+   ],
+   "parent": "UpperArm.L",
+   "deform": true,
+   "length": 0.162
+  },
+  "Hand.L": {
+   "head": [
+    0.39,
+    -0.02,
+    0.53
+   ],
+   "tail": [
+    0.44,
+    -0.022,
+    0.425
+   ],
+   "parent": "LowerArm.L",
+   "deform": true,
+   "length": 0.1163
+  },
+  "Shoulder.R": {
+   "head": [
+    -0.03,
+    0.0,
+    0.715
+   ],
+   "tail": [
+    -0.12,
+    0.0,
+    0.705
+   ],
+   "parent": "Chest",
+   "deform": true,
+   "length": 0.0906
+  },
+  "UpperArm.R": {
+   "head": [
+    -0.12,
+    0.0,
+    0.705
+   ],
+   "tail": [
+    -0.255,
+    0.008,
+    0.615
+   ],
+   "parent": "Shoulder.R",
+   "deform": true,
+   "length": 0.1624
+  },
+  "LowerArm.R": {
+   "head": [
+    -0.255,
+    0.008,
+    0.615
+   ],
+   "tail": [
+    -0.39,
+    -0.02,
+    0.53
+   ],
+   "parent": "UpperArm.R",
+   "deform": true,
+   "length": 0.162
+  },
+  "Hand.R": {
+   "head": [
+    -0.39,
+    -0.02,
+    0.53
+   ],
+   "tail": [
+    -0.44,
+    -0.022,
+    0.425
+   ],
+   "parent": "LowerArm.R",
+   "deform": true,
+   "length": 0.1163
+  },
+  "UpperLeg.L": {
+   "head": [
+    0.09,
+    0.0,
+    0.42
+   ],
+   "tail": [
+    0.1,
+    -0.012,
+    0.265
+   ],
+   "parent": "Hips",
+   "deform": true,
+   "length": 0.1558
+  },
+  "LowerLeg.L": {
+   "head": [
+    0.1,
+    -0.012,
+    0.265
+   ],
+   "tail": [
+    0.102,
+    0.0,
+    0.1
+   ],
+   "parent": "UpperLeg.L",
+   "deform": true,
+   "length": 0.1654
+  },
+  "Foot.L": {
+   "head": [
+    0.102,
+    0.0,
+    0.1
+   ],
+   "tail": [
+    0.102,
+    -0.1,
+    0.03
+   ],
+   "parent": "LowerLeg.L",
+   "deform": true,
+   "length": 0.1221
+  },
+  "Toes.L": {
+   "head": [
+    0.102,
+    -0.1,
+    0.03
+   ],
+   "tail": [
+    0.102,
+    -0.17,
+    0.03
+   ],
+   "parent": "Foot.L",
+   "deform": true,
+   "length": 0.07
+  },
+  "UpperLeg.R": {
+   "head": [
+    -0.09,
+    0.0,
+    0.42
+   ],
+   "tail": [
+    -0.1,
+    -0.012,
+    0.265
+   ],
+   "parent": "Hips",
+   "deform": true,
+   "length": 0.1558
+  },
+  "LowerLeg.R": {
+   "head": [
+    -0.1,
+    -0.012,
+    0.265
+   ],
+   "tail": [
+    -0.102,
+    0.0,
+    0.1
+   ],
+   "parent": "UpperLeg.R",
+   "deform": true,
+   "length": 0.1654
+  },
+  "Foot.R": {
+   "head": [
+    -0.102,
+    0.0,
+    0.1
+   ],
+   "tail": [
+    -0.102,
+    -0.1,
+    0.03
+   ],
+   "parent": "LowerLeg.R",
+   "deform": true,
+   "length": 0.1221
+  },
+  "Toes.R": {
+   "head": [
+    -0.102,
+    -0.1,
+    0.03
+   ],
+   "tail": [
+    -0.102,
+    -0.17,
+    0.03
+   ],
+   "parent": "Foot.R",
+   "deform": true,
+   "length": 0.07
+  },
+  "IK_Foot.L": {
+   "head": [
+    0.102,
+    0.0,
+    0.1
+   ],
+   "tail": [
+    0.102,
+    -0.1,
+    0.03
+   ],
+   "parent": "Root",
+   "deform": false,
+   "length": 0.1221
+  },
+  "Pole_Knee.L": {
+   "head": [
+    0.1,
+    -0.35,
+    0.265
+   ],
+   "tail": [
+    0.1,
+    -0.42,
+    0.265
+   ],
+   "parent": "Root",
+   "deform": false,
+   "length": 0.07
+  },
+  "IK_Foot.R": {
+   "head": [
+    -0.102,
+    0.0,
+    0.1
+   ],
+   "tail": [
+    -0.102,
+    -0.1,
+    0.03
+   ],
+   "parent": "Root",
+   "deform": false,
+   "length": 0.1221
+  },
+  "Pole_Knee.R": {
+   "head": [
+    -0.1,
+    -0.35,
+    0.265
+   ],
+   "tail": [
+    -0.1,
+    -0.42,
+    0.265
+   ],
+   "parent": "Root",
+   "deform": false,
+   "length": 0.07
+  }
+ },
+ "pole_angles_deg": {
+  ".L": 91.0,
+  ".R": 89.0
+ }
+}

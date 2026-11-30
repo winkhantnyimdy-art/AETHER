@@ -1,0 +1,451 @@
+{
+  "checkpoint": "CP04-06",
+  "asset_name": "AE_CRE_SkyJelly",
+  "status": "PASS",
+  "flying_creature": true,
+  "blender_version": "5.2.3 LTS",
+  "blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP04_Creatures\\Production\\AE_CRE_SkyJelly_v001.blend",
+  "blend_sha256": "d3ce652e5ac4b5a70966adbebcf50247fdab1d43dd0564a9a1c47c19d5b127c5",
+  "blend_bytes": 316939,
+  "fresh_process_reopened": true,
+  "mesh_part_count": 10,
+  "base_triangles": 16844,
+  "evaluated_triangles": 55844,
+  "evaluated_vertices": 28092,
+  "material_count": 9,
+  "materials": [
+    "AE_SJ_Bell_AzureViolet",
+    "AE_SJ_Bell_RimCyanGlow",
+    "AE_SJ_Biolum_Spot",
+    "AE_SJ_Inner_SpiritCore",
+    "AE_SJ_Sigil_OrangeGold",
+    "AE_SJ_Sigil_VioletGem",
+    "AE_SJ_SpiritEye_Gold",
+    "AE_SJ_Tentacle_CyanTip",
+    "AE_SJ_Tentacle_Lavender"
+  ],
+  "dimensions_m": [
+    0.5949,
+    0.5953,
+    0.6532
+  ],
+  "min_z_world_m": 0.1368,
+  "max_z_world_m": 0.79,
+  "armatures": 0,
+  "actions": 0,
+  "geometry_issues": [],
+  "protected_files": {
+    "files_checked": 220,
+    "changed": [],
+    "missing": [],
+    "status": "PASS"
+  },
+  "renders": [
+    {
+      "view": "01_Front",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP04_Creatures\\Review\\AE_CRE_SkyJelly\\AE_CRE_SkyJelly_01_Front.png",
+      "sha256": "9922d62024defd2bdf04647b94f7478b531518e4e7035c3886494c064e4b6707",
+      "bytes": 1133898
+    },
+    {
+      "view": "02_ThreeQuarterFront",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP04_Creatures\\Review\\AE_CRE_SkyJelly\\AE_CRE_SkyJelly_02_ThreeQuarterFront.png",
+      "sha256": "8668d8e619ea9bb376fcf864ef692488679255db0be15b6fa27f7565fe1e4bd9",
+      "bytes": 1102672
+    },
+    {
+      "view": "03_Side",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP04_Creatures\\Review\\AE_CRE_SkyJelly\\AE_CRE_SkyJelly_03_Side.png",
+      "sha256": "d2e7bb09c2d1dcadab8ce3660e04699ff9aba95935ab40e133e813e00249dcfa",
+      "bytes": 1117024
+    },
+    {
+      "view": "04_ThreeQuarterBack",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP04_Creatures\\Review\\AE_CRE_SkyJelly\\AE_CRE_SkyJelly_04_ThreeQuarterBack.png",
+      "sha256": "59e566430bf89002dce48838d6ea5a16e822ef936b0237d66f5d18f647173c0f",
+      "bytes": 1105856
+    },
+    {
+      "view": "05_Back",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP04_Creatures\\Review\\AE_CRE_SkyJelly\\AE_CRE_SkyJelly_05_Back.png",
+      "sha256": "5192ae9a8faf27c8d8d764b280c8ae22dfbbbc3b9b7d5538e6446c69ead9f7f4",
+      "bytes": 1132622
+    },
+    {
+      "view": "06_HeroAngle",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP04_Creatures\\Review\\AE_CRE_SkyJelly\\AE_CRE_SkyJelly_06_HeroAngle.png",
+      "sha256": "ab2b6a2e830520b7c52e03181c0ed5bd7ef936a481d092fb50797c20aa863f5a",
+      "bytes": 1116879
+    }
+  ],
+  "parts": [
+    {
+      "name": "AE_CRE_SkyJelly_Bell_Glow_Spots",
+      "base_triangles": 2940,
+      "triangles": 2940,
+      "vertices": 1512,
+      "faces": 1680,
+      "modifiers": [],
+      "dimensions_m": [
+        0.4291,
+        0.4303,
+        0.1534
+      ],
+      "origin": [
+        -0.0104,
+        0.0192,
+        0.7109
+      ],
+      "min_z_world": 0.6342,
+      "materials": [
+        "AE_SJ_Biolum_Spot"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 21,
+      "closed_components": 21,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_SkyJelly_Bell_Outer_Dome",
+      "base_triangles": 4320,
+      "triangles": 17520,
+      "vertices": 8762,
+      "faces": 8760,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.5547,
+        0.5559,
+        0.2902
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.6408
+      ],
+      "min_z_world": 0.4997,
+      "materials": [
+        "AE_SJ_Bell_AzureViolet"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 1,
+      "closed_components": 1,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_SkyJelly_Bell_Scalloped_Rim",
+      "base_triangles": 1920,
+      "triangles": 7680,
+      "vertices": 3840,
+      "faces": 3840,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.5927,
+        0.5931,
+        0.0546
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.5214
+      ],
+      "min_z_world": 0.494,
+      "materials": [
+        "AE_SJ_Bell_RimCyanGlow"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 1,
+      "closed_components": 1,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_SkyJelly_Core_Diamond_Medallion",
+      "base_triangles": 312,
+      "triangles": 312,
+      "vertices": 176,
+      "faces": 132,
+      "modifiers": [],
+      "dimensions_m": [
+        0.0982,
+        0.2201,
+        0.1221
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.415
+      ],
+      "min_z_world": 0.3539,
+      "materials": [
+        "AE_SJ_Sigil_OrangeGold",
+        "AE_SJ_Sigil_VioletGem"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 10,
+      "closed_components": 10,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_SkyJelly_Inner_Spirit_Core",
+      "base_triangles": 664,
+      "triangles": 2640,
+      "vertices": 1330,
+      "faces": 1320,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.2353,
+        0.2353,
+        0.2563
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.4245
+      ],
+      "min_z_world": 0.2959,
+      "materials": [
+        "AE_SJ_Inner_SpiritCore",
+        "AE_SJ_Tentacle_Lavender"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 5,
+      "closed_components": 5,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_SkyJelly_Spirit_Eye_L",
+      "base_triangles": 352,
+      "triangles": 352,
+      "vertices": 178,
+      "faces": 192,
+      "modifiers": [],
+      "dimensions_m": [
+        0.0333,
+        0.0328,
+        0.0651
+      ],
+      "origin": [
+        0.075,
+        -0.2513,
+        0.6133
+      ],
+      "min_z_world": 0.5807,
+      "materials": [
+        "AE_SJ_SpiritEye_Gold"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 1,
+      "closed_components": 1,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_SkyJelly_Spirit_Eye_R",
+      "base_triangles": 352,
+      "triangles": 352,
+      "vertices": 178,
+      "faces": 192,
+      "modifiers": [],
+      "dimensions_m": [
+        0.0333,
+        0.0328,
+        0.0651
+      ],
+      "origin": [
+        -0.075,
+        -0.2513,
+        0.6133
+      ],
+      "min_z_world": 0.5807,
+      "materials": [
+        "AE_SJ_SpiritEye_Gold"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 1,
+      "closed_components": 1,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_SkyJelly_Tentacles_Main_Ribbon_L",
+      "base_triangles": 2464,
+      "triangles": 9984,
+      "vertices": 5032,
+      "faces": 4992,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.1629,
+        0.3797,
+        0.3566
+      ],
+      "origin": [
+        0.1373,
+        0.0262,
+        0.3206
+      ],
+      "min_z_world": 0.1392,
+      "materials": [
+        "AE_SJ_Tentacle_Lavender",
+        "AE_SJ_Tentacle_CyanTip",
+        "AE_SJ_Biolum_Spot"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 20,
+      "closed_components": 20,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_SkyJelly_Tentacles_Main_Ribbon_R",
+      "base_triangles": 2464,
+      "triangles": 9984,
+      "vertices": 5032,
+      "faces": 4992,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.185,
+        0.3625,
+        0.3572
+      ],
+      "origin": [
+        -0.1274,
+        0.0104,
+        0.321
+      ],
+      "min_z_world": 0.1392,
+      "materials": [
+        "AE_SJ_Tentacle_Lavender",
+        "AE_SJ_Tentacle_CyanTip",
+        "AE_SJ_Biolum_Spot"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 20,
+      "closed_components": 20,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_CRE_SkyJelly_Tentacles_Outer_Cyan",
+      "base_triangles": 1056,
+      "triangles": 4080,
+      "vertices": 2052,
+      "faces": 2040,
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.3968,
+        0.3696,
+        0.1984
+      ],
+      "origin": [
+        0.0,
+        -0.0156,
+        0.3976
+      ],
+      "min_z_world": 0.2962,
+      "materials": [
+        "AE_SJ_Tentacle_CyanTip"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 6,
+      "closed_components": 6,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    }
+  ]
+}

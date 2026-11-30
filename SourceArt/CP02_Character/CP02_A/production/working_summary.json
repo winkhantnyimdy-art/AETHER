@@ -1,0 +1,33 @@
+{
+  "blender_version": "5.2.3 LTS",
+  "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP02_Character\\CP02_A\\production\\AETHER_CP02_A_Silhouette_working_001.blend",
+  "character_mesh_objects": 55,
+  "height_m": 1.3000000715255737,
+  "width_m": 0.7435519099235535,
+  "depth_m": 0.38165560364723206,
+  "base_mesh_vertices": 8611,
+  "collections": [
+    "01_Hood",
+    "02_Face_Eyes",
+    "03_Layered_Scarf",
+    "04_Tunic_Sleeves",
+    "05_Leather_Straps_Pouch",
+    "06_Trousers_Hands",
+    "07_Chunky_Boots",
+    "90_Reference_Viewport_Only",
+    "99_Review_Stage"
+  ],
+  "views": [
+    "Front",
+    "Back",
+    "Left",
+    "Right",
+    "ThreeQuarter",
+    "ReferenceAngle"
+  ],
+  "source_reference": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP02_Character\\References\\Young_Explorer_Reference.jpg",
+  "rigged": false,
+  "animated": false,
+  "fine_decoration": false,
+  "unity_export": false
+}

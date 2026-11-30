@@ -1,0 +1,90 @@
+{
+ "revision": "CP05.1",
+ "pass": true,
+ "videos": [
+  {
+   "video": "YE_01_Idle_Preview.mp4",
+   "path": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\CP05_1_Videos\\YE_01_Idle_Preview.mp4",
+   "frames": 96,
+   "duration_seconds": 4.0,
+   "fps": 24,
+   "resolution": "512x512",
+   "codec": "H.264 (MP4)",
+   "size_bytes": 534635,
+   "exists": true,
+   "description": "YE_Idle looped 2x (96 frames, 4.0s @ 24 FPS) \u2014 Front view breathing & contrapposto weight shift"
+  },
+  {
+   "video": "YE_02_Walk_Preview.mp4",
+   "path": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\CP05_1_Videos\\YE_02_Walk_Preview.mp4",
+   "frames": 96,
+   "duration_seconds": 4.0,
+   "fps": 24,
+   "resolution": "512x512",
+   "codec": "H.264 (MP4)",
+   "size_bytes": 576155,
+   "exists": true,
+   "description": "YE_Walk looped 4x (96 frames, 4.0s @ 24 FPS) \u2014 Three-quarter view refined arm swing & satchel clearance"
+  },
+  {
+   "video": "YE_03_Run_Preview.mp4",
+   "path": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\CP05_1_Videos\\YE_03_Run_Preview.mp4",
+   "frames": 80,
+   "duration_seconds": 3.33,
+   "fps": 24,
+   "resolution": "512x512",
+   "codec": "H.264 (MP4)",
+   "size_bytes": 462343,
+   "exists": true,
+   "description": "YE_Run looped 5x (80 frames, 3.33s @ 24 FPS) \u2014 Side view energetic torso wave, knee drive & flight phase"
+  },
+  {
+   "video": "YE_04_Jump_Airborne_Preview.mp4",
+   "path": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\CP05_1_Videos\\YE_04_Jump_Airborne_Preview.mp4",
+   "frames": 64,
+   "duration_seconds": 2.67,
+   "fps": 24,
+   "resolution": "512x512",
+   "codec": "H.264 (MP4)",
+   "size_bytes": 318631,
+   "exists": true,
+   "description": "YE_Jump_Airborne looped 4x (64 frames, 2.67s @ 24 FPS) \u2014 Ascending/apex soar posture with upward gaze"
+  },
+  {
+   "video": "YE_05_Fall_Loop_Preview.mp4",
+   "path": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\CP05_1_Videos\\YE_05_Fall_Loop_Preview.mp4",
+   "frames": 80,
+   "duration_seconds": 3.33,
+   "fps": 24,
+   "resolution": "512x512",
+   "codec": "H.264 (MP4)",
+   "size_bytes": 443925,
+   "exists": true,
+   "description": "YE_Fall_Loop looped 4x (80 frames, 3.33s @ 24 FPS) \u2014 Parachute descent posture with wide wing arms & downward gaze"
+  },
+  {
+   "video": "YE_06_Jump_Full_Sequence_Preview.mp4",
+   "path": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\CP05_1_Videos\\YE_06_Jump_Full_Sequence_Preview.mp4",
+   "frames": 180,
+   "duration_seconds": 7.5,
+   "fps": 24,
+   "resolution": "512x512",
+   "codec": "H.264 (MP4)",
+   "size_bytes": 971646,
+   "exists": true,
+   "description": "Continuous chained Jump Sequence (Idle -> Jump_Start -> Airborne -> Fall_Loop -> Jump_Land -> Idle) looped 2x (180 frames, 7.5s)"
+  },
+  {
+   "video": "AETHER_CP05_1_AllAnimations_Showcase.mp4",
+   "path": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\CP05_1_Videos\\AETHER_CP05_1_AllAnimations_Showcase.mp4",
+   "frames": 412,
+   "duration_seconds": 17.17,
+   "fps": 24,
+   "resolution": "512x512",
+   "codec": "H.264 (MP4)",
+   "size_bytes": 2304690,
+   "exists": true,
+   "description": "Complete CP05.1 Showcase Reel combining Idle, Walk, Run, and Full Jump Sequence (412 frames, 17.17s @ 24 FPS)"
+  }
+ ]
+}

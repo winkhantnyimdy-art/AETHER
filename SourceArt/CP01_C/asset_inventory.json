@@ -1,0 +1,1940 @@
+{
+  "summary": {
+    "blender_version": "5.2.3 LTS",
+    "source_asset_count": 41,
+    "source_triangles": 10892,
+    "source_vertices": 6068,
+    "shared_source_materials": 22,
+    "material_slots_sum": 126,
+    "category_totals": {
+      "Terrain": {
+        "assets": 10,
+        "triangles": 2192
+      },
+      "Forest": {
+        "assets": 9,
+        "triangles": 3084
+      },
+      "Natural": {
+        "assets": 8,
+        "triangles": 828
+      },
+      "Exploration": {
+        "assets": 9,
+        "triangles": 2244
+      },
+      "Atmosphere": {
+        "assets": 5,
+        "triangles": 2544
+      }
+    },
+    "geometry_audit_failures": [],
+    "source_modifiers": 0,
+    "source_image_texture_nodes": 0,
+    "reference_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\CP01_B_SunsetIsland.blend",
+    "reference_sha256": "06627f7e433daba3f9d2892cf32f2357217b809bc1a481eb77b6757e3d57aeb6",
+    "reference_unchanged": true,
+    "preview_instance_count": 41,
+    "preview_instance_triangles": 15978,
+    "performance_fps_measured": false,
+    "unity_integration_done": false,
+    "notes": [
+      "Triangle totals exclude presentation floors, labels, cameras and lights.",
+      "Source objects have identity rotation/scale; translation arranges the catalog.",
+      "Some assets contain intersecting closed shells. No Boolean union or self-intersection proof was performed.",
+      "No LODs, colliders, UV/lightmap unwraps, wind, waterfall animation or Unity material conversion authored.",
+      "Blender preview materials and lighting are not a Unity URP performance test."
+    ]
+  },
+  "assets": [
+    {
+      "name": "AE_ATM_Cloud_A",
+      "collection": "E_ATMOSPHERIC_GEOMETRY",
+      "category": "Atmosphere",
+      "triangles": 580,
+      "vertices": 300,
+      "polygons": 260,
+      "dimensions_m": [
+        8.7615,
+        3.2768,
+        4.11
+      ],
+      "local_z_range_m": [
+        0.0,
+        4.11
+      ],
+      "origin": "lower cloud plane at local Z=0",
+      "catalog_location_m": [
+        185.0,
+        8.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_Cloud"
+      ],
+      "material_slots": 1,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 58.077766,
+      "marked_as_asset": true,
+      "notes": "Opaque faceted silhouette mesh for distant placement; no volumetric shader"
+    },
+    {
+      "name": "AE_ATM_Cloud_B",
+      "collection": "E_ATMOSPHERIC_GEOMETRY",
+      "category": "Atmosphere",
+      "triangles": 580,
+      "vertices": 300,
+      "polygons": 260,
+      "dimensions_m": [
+        9.1855,
+        2.7307,
+        2.596
+      ],
+      "local_z_range_m": [
+        0.0,
+        2.596
+      ],
+      "origin": "lower cloud plane at local Z=0",
+      "catalog_location_m": [
+        198.0,
+        8.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_Cloud"
+      ],
+      "material_slots": 1,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 37.345554,
+      "marked_as_asset": true,
+      "notes": "Opaque faceted silhouette mesh for distant placement; no volumetric shader"
+    },
+    {
+      "name": "AE_ATM_DistantIsland",
+      "collection": "E_ATMOSPHERIC_GEOMETRY",
+      "category": "Atmosphere",
+      "triangles": 884,
+      "vertices": 456,
+      "polygons": 550,
+      "dimensions_m": [
+        13.0,
+        8.773,
+        11.5939
+      ],
+      "local_z_range_m": [
+        -7.0939,
+        4.5
+      ],
+      "origin": "plateau centre; local Z=0 is the nominal walking datum",
+      "catalog_location_m": [
+        185.0,
+        -8.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_RockMid",
+        "MAT_AE_RockLight",
+        "MAT_AE_Grass",
+        "MAT_AE_Bark",
+        "MAT_AE_Pine",
+        "MAT_AE_PineLight"
+      ],
+      "material_slots": 6,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 319.534972,
+      "marked_as_asset": true,
+      "notes": "Original distant island with three baked tree silhouettes; six shared material slots, reduced from twelve"
+    },
+    {
+      "name": "AE_ATM_SuspendedRockFormation",
+      "collection": "E_ATMOSPHERIC_GEOMETRY",
+      "category": "Atmosphere",
+      "triangles": 240,
+      "vertices": 128,
+      "polygons": 174,
+      "dimensions_m": [
+        3.982,
+        2.0054,
+        7.9
+      ],
+      "local_z_range_m": [
+        -6.0,
+        1.9
+      ],
+      "origin": "formation anchor at local origin",
+      "catalog_location_m": [
+        208.0,
+        -8.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_RockShadow",
+        "MAT_AE_RockMid",
+        "MAT_AE_RockLight"
+      ],
+      "material_slots": 3,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 11.400601,
+      "marked_as_asset": true,
+      "notes": "Four disconnected closed rock shells; intended as one decorative suspended cluster"
+    },
+    {
+      "name": "AE_ATM_Waterfall_Ribbon",
+      "collection": "E_ATMOSPHERIC_GEOMETRY",
+      "category": "Atmosphere",
+      "triangles": 260,
+      "vertices": 140,
+      "polygons": 130,
+      "dimensions_m": [
+        2.1187,
+        2.24,
+        9.9
+      ],
+      "local_z_range_m": [
+        -9.9,
+        0.0
+      ],
+      "origin": "top lip at local Z=0; falls toward negative Z",
+      "catalog_location_m": [
+        199.0,
+        -8.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_Water",
+        "MAT_AE_WaterLight"
+      ],
+      "material_slots": 2,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 1.56816,
+      "marked_as_asset": true,
+      "notes": "Static opaque waterfall geometry; no animation, foam shader, transparency or fluid simulation"
+    },
+    {
+      "name": "AE_EXP_Bench",
+      "collection": "D_EXPLORATION",
+      "category": "Exploration",
+      "triangles": 152,
+      "vertices": 100,
+      "polygons": 74,
+      "dimensions_m": [
+        2.2228,
+        0.7428,
+        1.165
+      ],
+      "local_z_range_m": [
+        0.0,
+        1.165
+      ],
+      "origin": "ground contact at local Z=0",
+      "catalog_location_m": [
+        145.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_Wood",
+        "MAT_AE_WoodLight"
+      ],
+      "material_slots": 2,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 0.282106,
+      "marked_as_asset": true,
+      "notes": ""
+    },
+    {
+      "name": "AE_EXP_Fence_3m",
+      "collection": "D_EXPLORATION",
+      "category": "Exploration",
+      "triangles": 120,
+      "vertices": 74,
+      "polygons": 51,
+      "dimensions_m": [
+        3.2078,
+        0.24,
+        1.45
+      ],
+      "local_z_range_m": [
+        0.0,
+        1.45
+      ],
+      "origin": "ground contact at local Z=0",
+      "catalog_location_m": [
+        142.0,
+        9.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_Wood",
+        "MAT_AE_WoodLight"
+      ],
+      "material_slots": 2,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 0.171775,
+      "marked_as_asset": true,
+      "notes": "Post centers at +/-1.5m; duplicate at 3m increments"
+    },
+    {
+      "name": "AE_EXP_Lantern",
+      "collection": "D_EXPLORATION",
+      "category": "Exploration",
+      "triangles": 164,
+      "vertices": 104,
+      "polygons": 74,
+      "dimensions_m": [
+        0.46,
+        0.46,
+        1.1168
+      ],
+      "local_z_range_m": [
+        0.0,
+        1.1168
+      ],
+      "origin": "ground contact at local Z=0",
+      "catalog_location_m": [
+        147.0,
+        9.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_Iron",
+        "MAT_AE_LanternGlow"
+      ],
+      "material_slots": 2,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 0.064517,
+      "marked_as_asset": true,
+      "notes": "Emissive geometry only; does not add a real-time light"
+    },
+    {
+      "name": "AE_EXP_LookoutPlatform",
+      "collection": "D_EXPLORATION",
+      "category": "Exploration",
+      "triangles": 616,
+      "vertices": 380,
+      "polygons": 262,
+      "dimensions_m": [
+        3.8826,
+        4.5625,
+        3.5679
+      ],
+      "local_z_range_m": [
+        0.0,
+        3.56786
+      ],
+      "origin": "ground contact at local Z=0",
+      "catalog_location_m": [
+        153.0,
+        4.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_Bark",
+        "MAT_AE_Wood",
+        "MAT_AE_WoodLight"
+      ],
+      "material_slots": 3,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 4.008969,
+      "marked_as_asset": true,
+      "notes": "4m square deck, 2.4m above ground, guard rails and geometric ladder; no collision/gameplay"
+    },
+    {
+      "name": "AE_EXP_Path_Curve",
+      "collection": "D_EXPLORATION",
+      "category": "Exploration",
+      "triangles": 164,
+      "vertices": 88,
+      "polygons": 115,
+      "dimensions_m": [
+        1.9783,
+        2.3235,
+        0.13
+      ],
+      "local_z_range_m": [
+        0.0,
+        0.13
+      ],
+      "origin": "ground contact at local Z=0",
+      "catalog_location_m": [
+        135.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_RockLight",
+        "MAT_AE_RockWarm"
+      ],
+      "material_slots": 2,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 0.135108,
+      "marked_as_asset": true,
+      "notes": ""
+    },
+    {
+      "name": "AE_EXP_Path_Single",
+      "collection": "D_EXPLORATION",
+      "category": "Exploration",
+      "triangles": 60,
+      "vertices": 32,
+      "polygons": 44,
+      "dimensions_m": [
+        1.0006,
+        0.7275,
+        0.13
+      ],
+      "local_z_range_m": [
+        0.0,
+        0.13
+      ],
+      "origin": "ground contact at local Z=0",
+      "catalog_location_m": [
+        140.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_RockLight",
+        "MAT_AE_RockWarm"
+      ],
+      "material_slots": 2,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 0.043979,
+      "marked_as_asset": true,
+      "notes": ""
+    },
+    {
+      "name": "AE_EXP_Path_Straight",
+      "collection": "D_EXPLORATION",
+      "category": "Exploration",
+      "triangles": 164,
+      "vertices": 88,
+      "polygons": 115,
+      "dimensions_m": [
+        1.2971,
+        2.7235,
+        0.13
+      ],
+      "local_z_range_m": [
+        0.0,
+        0.13
+      ],
+      "origin": "ground contact at local Z=0",
+      "catalog_location_m": [
+        130.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_RockLight",
+        "MAT_AE_RockWarm"
+      ],
+      "material_slots": 2,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 0.135108,
+      "marked_as_asset": true,
+      "notes": ""
+    },
+    {
+      "name": "AE_EXP_Signpost",
+      "collection": "D_EXPLORATION",
+      "category": "Exploration",
+      "triangles": 96,
+      "vertices": 58,
+      "polygons": 39,
+      "dimensions_m": [
+        1.64,
+        0.24,
+        2.5023
+      ],
+      "local_z_range_m": [
+        0.0,
+        2.50228
+      ],
+      "origin": "ground contact at local Z=0",
+      "catalog_location_m": [
+        137.0,
+        9.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_Bark",
+        "MAT_AE_WoodLight",
+        "MAT_AE_Iron"
+      ],
+      "material_slots": 3,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 0.253438,
+      "marked_as_asset": true,
+      "notes": ""
+    },
+    {
+      "name": "AE_EXP_WoodenBridge_6m",
+      "collection": "D_EXPLORATION",
+      "category": "Exploration",
+      "triangles": 708,
+      "vertices": 440,
+      "polygons": 306,
+      "dimensions_m": [
+        6.3599,
+        2.78,
+        1.672
+      ],
+      "local_z_range_m": [
+        0.0,
+        1.67197
+      ],
+      "origin": "ground contact at local Z=0",
+      "catalog_location_m": [
+        130.0,
+        9.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_Bark",
+        "MAT_AE_Wood",
+        "MAT_AE_WoodLight",
+        "MAT_AE_Iron"
+      ],
+      "material_slots": 4,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 3.031069,
+      "marked_as_asset": true,
+      "notes": "6m span; 2.4m deck; rail height ~1m above deck; solid planks, no rope simulation"
+    },
+    {
+      "name": "AE_FOR_Bush",
+      "collection": "B_FOREST",
+      "category": "Forest",
+      "triangles": 180,
+      "vertices": 96,
+      "polygons": 127,
+      "dimensions_m": [
+        1.9237,
+        1.2601,
+        1.325
+      ],
+      "local_z_range_m": [
+        0.0,
+        1.325
+      ],
+      "origin": "ground contact at local Z=0",
+      "catalog_location_m": [
+        90.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_GrassShade",
+        "MAT_AE_Pine",
+        "MAT_AE_PineLight"
+      ],
+      "material_slots": 3,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 1.43337,
+      "marked_as_asset": true,
+      "notes": ""
+    },
+    {
+      "name": "AE_FOR_FallenLog",
+      "collection": "B_FOREST",
+      "category": "Forest",
+      "triangles": 116,
+      "vertices": 66,
+      "polygons": 41,
+      "dimensions_m": [
+        3.68,
+        0.8288,
+        1.0333
+      ],
+      "local_z_range_m": [
+        0.0,
+        1.03325
+      ],
+      "origin": "ground contact at local Z=0",
+      "catalog_location_m": [
+        102.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_Bark",
+        "MAT_AE_WoodEnd"
+      ],
+      "material_slots": 2,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 1.127771,
+      "marked_as_asset": true,
+      "notes": ""
+    },
+    {
+      "name": "AE_FOR_GrassClump",
+      "collection": "B_FOREST",
+      "category": "Forest",
+      "triangles": 44,
+      "vertices": 44,
+      "polygons": 44,
+      "dimensions_m": [
+        0.7615,
+        0.7655,
+        0.7539
+      ],
+      "local_z_range_m": [
+        0.0,
+        0.75386
+      ],
+      "origin": "ground contact at local Z=0",
+      "catalog_location_m": [
+        94.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_Grass",
+        "MAT_AE_GrassLight",
+        "MAT_AE_GrassShade"
+      ],
+      "material_slots": 3,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 0.003682,
+      "marked_as_asset": true,
+      "notes": ""
+    },
+    {
+      "name": "AE_FOR_Pine_A_Tall",
+      "collection": "B_FOREST",
+      "category": "Forest",
+      "triangles": 826,
+      "vertices": 459,
+      "polygons": 358,
+      "dimensions_m": [
+        3.6465,
+        3.8613,
+        9.2053
+      ],
+      "local_z_range_m": [
+        0.0,
+        9.20532
+      ],
+      "origin": "ground contact at local Z=0",
+      "catalog_location_m": [
+        90.0,
+        8.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_PineDark",
+        "MAT_AE_Pine",
+        "MAT_AE_PineLight",
+        "MAT_AE_Bark"
+      ],
+      "material_slots": 4,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 39.400786,
+      "marked_as_asset": true,
+      "notes": "Solid faceted foliage; no alpha cards; distinct reusable pine silhouette"
+    },
+    {
+      "name": "AE_FOR_Pine_B_Wide",
+      "collection": "B_FOREST",
+      "category": "Forest",
+      "triangles": 672,
+      "vertices": 374,
+      "polygons": 291,
+      "dimensions_m": [
+        6.0618,
+        5.7029,
+        7.1053
+      ],
+      "local_z_range_m": [
+        0.0,
+        7.10532
+      ],
+      "origin": "ground contact at local Z=0",
+      "catalog_location_m": [
+        98.0,
+        8.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_PineDark",
+        "MAT_AE_Pine",
+        "MAT_AE_PineLight",
+        "MAT_AE_Bark"
+      ],
+      "material_slots": 4,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 50.486051,
+      "marked_as_asset": true,
+      "notes": "Solid faceted foliage; no alpha cards; distinct reusable pine silhouette"
+    },
+    {
+      "name": "AE_FOR_Pine_C_Young",
+      "collection": "B_FOREST",
+      "category": "Forest",
+      "triangles": 518,
+      "vertices": 289,
+      "polygons": 224,
+      "dimensions_m": [
+        3.0236,
+        3.0315,
+        4.9053
+      ],
+      "local_z_range_m": [
+        0.0,
+        4.90532
+      ],
+      "origin": "ground contact at local Z=0",
+      "catalog_location_m": [
+        106.0,
+        8.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_PineDark",
+        "MAT_AE_Pine",
+        "MAT_AE_PineLight",
+        "MAT_AE_Bark"
+      ],
+      "material_slots": 4,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 6.812113,
+      "marked_as_asset": true,
+      "notes": "Solid faceted foliage; no alpha cards; distinct reusable pine silhouette"
+    },
+    {
+      "name": "AE_FOR_Sapling",
+      "collection": "B_FOREST",
+      "category": "Forest",
+      "triangles": 364,
+      "vertices": 204,
+      "polygons": 157,
+      "dimensions_m": [
+        1.2637,
+        1.2396,
+        2.2053
+      ],
+      "local_z_range_m": [
+        0.0,
+        2.2053
+      ],
+      "origin": "ground contact at local Z=0",
+      "catalog_location_m": [
+        112.0,
+        8.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_PineDark",
+        "MAT_AE_Pine",
+        "MAT_AE_PineLight",
+        "MAT_AE_Bark"
+      ],
+      "material_slots": 4,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 0.434836,
+      "marked_as_asset": true,
+      "notes": "Solid faceted foliage; no alpha cards; distinct reusable pine silhouette"
+    },
+    {
+      "name": "AE_FOR_TreeStump",
+      "collection": "B_FOREST",
+      "category": "Forest",
+      "triangles": 160,
+      "vertices": 96,
+      "polygons": 64,
+      "dimensions_m": [
+        1.7687,
+        1.5587,
+        0.9067
+      ],
+      "local_z_range_m": [
+        0.0,
+        0.90667
+      ],
+      "origin": "ground contact at local Z=0",
+      "catalog_location_m": [
+        108.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_Bark",
+        "MAT_AE_WoodEnd"
+      ],
+      "material_slots": 2,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 0.808677,
+      "marked_as_asset": true,
+      "notes": ""
+    },
+    {
+      "name": "AE_FOR_Wildflower",
+      "collection": "B_FOREST",
+      "category": "Forest",
+      "triangles": 204,
+      "vertices": 150,
+      "polygons": 177,
+      "dimensions_m": [
+        0.6856,
+        0.4624,
+        0.7211
+      ],
+      "local_z_range_m": [
+        0.0,
+        0.72114
+      ],
+      "origin": "ground contact at local Z=0",
+      "catalog_location_m": [
+        97.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_Grass",
+        "MAT_AE_GrassShade",
+        "MAT_AE_Petal",
+        "MAT_AE_FlowerHeart"
+      ],
+      "material_slots": 4,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 0.002973,
+      "marked_as_asset": true,
+      "notes": "Three opaque five-petal flowers; 8-triangle petals; optimized from 1124 to 204 triangles"
+    },
+    {
+      "name": "AE_NAT_Boulder_A",
+      "collection": "C_NATURAL_PROPS",
+      "category": "Natural",
+      "triangles": 60,
+      "vertices": 32,
+      "polygons": 43,
+      "dimensions_m": [
+        2.8543,
+        2.2765,
+        2.3
+      ],
+      "local_z_range_m": [
+        0.0,
+        2.3
+      ],
+      "origin": "ground contact at local Z=0",
+      "catalog_location_m": [
+        90.0,
+        -15.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_RockMid",
+        "MAT_AE_RockLight",
+        "MAT_AE_RockWarm"
+      ],
+      "material_slots": 3,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 7.781056,
+      "marked_as_asset": true,
+      "notes": ""
+    },
+    {
+      "name": "AE_NAT_Boulder_B",
+      "collection": "C_NATURAL_PROPS",
+      "category": "Natural",
+      "triangles": 52,
+      "vertices": 28,
+      "polygons": 40,
+      "dimensions_m": [
+        1.7734,
+        3.1522,
+        1.5
+      ],
+      "local_z_range_m": [
+        0.0,
+        1.5
+      ],
+      "origin": "ground contact at local Z=0",
+      "catalog_location_m": [
+        96.0,
+        -15.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_RockMid",
+        "MAT_AE_RockLight",
+        "MAT_AE_RockWarm"
+      ],
+      "material_slots": 3,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 3.933409,
+      "marked_as_asset": true,
+      "notes": ""
+    },
+    {
+      "name": "AE_NAT_Boulder_C",
+      "collection": "C_NATURAL_PROPS",
+      "category": "Natural",
+      "triangles": 68,
+      "vertices": 36,
+      "polygons": 48,
+      "dimensions_m": [
+        2.3222,
+        2.1027,
+        3.5
+      ],
+      "local_z_range_m": [
+        0.0,
+        3.5
+      ],
+      "origin": "ground contact at local Z=0",
+      "catalog_location_m": [
+        102.0,
+        -15.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_RockMid",
+        "MAT_AE_RockLight",
+        "MAT_AE_RockWarm"
+      ],
+      "material_slots": 3,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 8.455417,
+      "marked_as_asset": true,
+      "notes": ""
+    },
+    {
+      "name": "AE_NAT_BrokenBranch",
+      "collection": "C_NATURAL_PROPS",
+      "category": "Natural",
+      "triangles": 36,
+      "vertices": 22,
+      "polygons": 15,
+      "dimensions_m": [
+        1.9582,
+        0.7737,
+        0.2388
+      ],
+      "local_z_range_m": [
+        0.0,
+        0.23878
+      ],
+      "origin": "ground contact at local Z=0",
+      "catalog_location_m": [
+        96.0,
+        -22.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_Bark"
+      ],
+      "material_slots": 1,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 0.037882,
+      "marked_as_asset": true,
+      "notes": ""
+    },
+    {
+      "name": "AE_NAT_GroundDebris",
+      "collection": "C_NATURAL_PROPS",
+      "category": "Natural",
+      "triangles": 88,
+      "vertices": 58,
+      "polygons": 52,
+      "dimensions_m": [
+        1.2876,
+        0.9206,
+        0.07
+      ],
+      "local_z_range_m": [
+        0.0,
+        0.07
+      ],
+      "origin": "ground contact at local Z=0",
+      "catalog_location_m": [
+        108.0,
+        -22.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_Bark",
+        "MAT_AE_WoodLight"
+      ],
+      "material_slots": 2,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 0.004212,
+      "marked_as_asset": true,
+      "notes": "Four twig fragments and three leaf/wood chips; 88 triangles"
+    },
+    {
+      "name": "AE_NAT_MossyRock",
+      "collection": "C_NATURAL_PROPS",
+      "category": "Natural",
+      "triangles": 216,
+      "vertices": 116,
+      "polygons": 155,
+      "dimensions_m": [
+        2.2128,
+        1.6536,
+        1.45
+      ],
+      "local_z_range_m": [
+        0.0,
+        1.45
+      ],
+      "origin": "ground contact at local Z=0",
+      "catalog_location_m": [
+        90.0,
+        -22.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_RockMid",
+        "MAT_AE_RockLight",
+        "MAT_AE_RockWarm",
+        "MAT_AE_Grass",
+        "MAT_AE_GrassShade"
+      ],
+      "material_slots": 5,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 2.571634,
+      "marked_as_asset": true,
+      "notes": ""
+    },
+    {
+      "name": "AE_NAT_RootFormation",
+      "collection": "C_NATURAL_PROPS",
+      "category": "Natural",
+      "triangles": 144,
+      "vertices": 88,
+      "polygons": 60,
+      "dimensions_m": [
+        3.2812,
+        3.3581,
+        0.6687
+      ],
+      "local_z_range_m": [
+        0.0,
+        0.66869
+      ],
+      "origin": "ground contact at local Z=0",
+      "catalog_location_m": [
+        102.0,
+        -22.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_Bark"
+      ],
+      "material_slots": 1,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 0.330125,
+      "marked_as_asset": true,
+      "notes": ""
+    },
+    {
+      "name": "AE_NAT_Stones_Cluster",
+      "collection": "C_NATURAL_PROPS",
+      "category": "Natural",
+      "triangles": 164,
+      "vertices": 88,
+      "polygons": 126,
+      "dimensions_m": [
+        1.0989,
+        0.6694,
+        0.275
+      ],
+      "local_z_range_m": [
+        0.0,
+        0.275
+      ],
+      "origin": "ground contact at local Z=0",
+      "catalog_location_m": [
+        108.0,
+        -15.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_RockMid",
+        "MAT_AE_RockLight",
+        "MAT_AE_RockWarm"
+      ],
+      "material_slots": 3,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 0.043841,
+      "marked_as_asset": true,
+      "notes": ""
+    },
+    {
+      "name": "AE_TRN_Cliff_Buttress_A",
+      "collection": "A_TERRAIN",
+      "category": "Terrain",
+      "triangles": 116,
+      "vertices": 60,
+      "polygons": 91,
+      "dimensions_m": [
+        7.1204,
+        3.9715,
+        8.0
+      ],
+      "local_z_range_m": [
+        0.0,
+        8.0
+      ],
+      "origin": "ground contact at local Z=0",
+      "catalog_location_m": [
+        35.0,
+        8.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_RockMid",
+        "MAT_AE_RockLight",
+        "MAT_AE_RockWarm"
+      ],
+      "material_slots": 3,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 113.056571,
+      "marked_as_asset": true,
+      "notes": ""
+    },
+    {
+      "name": "AE_TRN_Cliff_Buttress_B",
+      "collection": "A_TERRAIN",
+      "category": "Terrain",
+      "triangles": 116,
+      "vertices": 60,
+      "polygons": 87,
+      "dimensions_m": [
+        5.3325,
+        4.071,
+        6.0
+      ],
+      "local_z_range_m": [
+        0.0,
+        6.0
+      ],
+      "origin": "ground contact at local Z=0",
+      "catalog_location_m": [
+        44.0,
+        8.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_RockMid",
+        "MAT_AE_RockLight",
+        "MAT_AE_RockWarm"
+      ],
+      "material_slots": 3,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 59.283563,
+      "marked_as_asset": true,
+      "notes": ""
+    },
+    {
+      "name": "AE_TRN_Cliff_Ridge_C",
+      "collection": "A_TERRAIN",
+      "category": "Terrain",
+      "triangles": 116,
+      "vertices": 60,
+      "polygons": 88,
+      "dimensions_m": [
+        9.7404,
+        4.1296,
+        5.0
+      ],
+      "local_z_range_m": [
+        0.0,
+        5.0
+      ],
+      "origin": "ground contact at local Z=0",
+      "catalog_location_m": [
+        54.0,
+        8.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_RockMid",
+        "MAT_AE_RockLight",
+        "MAT_AE_RockWarm"
+      ],
+      "material_slots": 3,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 103.929622,
+      "marked_as_asset": true,
+      "notes": ""
+    },
+    {
+      "name": "AE_TRN_FloatingRock_Small",
+      "collection": "A_TERRAIN",
+      "category": "Terrain",
+      "triangles": 518,
+      "vertices": 261,
+      "polygons": 391,
+      "dimensions_m": [
+        9.0,
+        7.0354,
+        5.387
+      ],
+      "local_z_range_m": [
+        -5.08788,
+        0.29913
+      ],
+      "origin": "plateau centre; local Z=0 is the nominal walking datum",
+      "catalog_location_m": [
+        55.0,
+        -13.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_RockShadow",
+        "MAT_AE_RockMid",
+        "MAT_AE_RockLight",
+        "MAT_AE_RockWarm",
+        "MAT_AE_Soil",
+        "MAT_AE_Grass",
+        "MAT_AE_GrassLight",
+        "MAT_AE_GrassShade"
+      ],
+      "material_slots": 8,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 122.712828,
+      "marked_as_asset": true,
+      "notes": "Closed layered shell with tapered offset underside and broad near-level interior; no collision/LOD authored"
+    },
+    {
+      "name": "AE_TRN_GrassSection_A",
+      "collection": "A_TERRAIN",
+      "category": "Terrain",
+      "triangles": 56,
+      "vertices": 30,
+      "polygons": 22,
+      "dimensions_m": [
+        7.4682,
+        4.3762,
+        0.72
+      ],
+      "local_z_range_m": [
+        0.0,
+        0.72
+      ],
+      "origin": "ground contact at local Z=0",
+      "catalog_location_m": [
+        34.0,
+        -11.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_RockWarm",
+        "MAT_AE_Soil",
+        "MAT_AE_Grass"
+      ],
+      "material_slots": 3,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 15.223011,
+      "marked_as_asset": true,
+      "notes": ""
+    },
+    {
+      "name": "AE_TRN_GrassSection_B",
+      "collection": "A_TERRAIN",
+      "category": "Terrain",
+      "triangles": 56,
+      "vertices": 30,
+      "polygons": 22,
+      "dimensions_m": [
+        5.0471,
+        3.9154,
+        0.72
+      ],
+      "local_z_range_m": [
+        0.0,
+        0.72
+      ],
+      "origin": "ground contact at local Z=0",
+      "catalog_location_m": [
+        44.0,
+        -11.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_RockWarm",
+        "MAT_AE_Soil",
+        "MAT_AE_Grass"
+      ],
+      "material_slots": 3,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 8.558367,
+      "marked_as_asset": true,
+      "notes": ""
+    },
+    {
+      "name": "AE_TRN_Island_Main_45m",
+      "collection": "A_TERRAIN",
+      "category": "Terrain",
+      "triangles": 1034,
+      "vertices": 537,
+      "polygons": 769,
+      "dimensions_m": [
+        45.0,
+        34.4956,
+        20.6071
+      ],
+      "local_z_range_m": [
+        -16.10709,
+        4.5
+      ],
+      "origin": "plateau centre; local Z=0 is the nominal walking datum",
+      "catalog_location_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_RockShadow",
+        "MAT_AE_RockMid",
+        "MAT_AE_RockLight",
+        "MAT_AE_RockWarm",
+        "MAT_AE_Soil",
+        "MAT_AE_Grass",
+        "MAT_AE_GrassLight",
+        "MAT_AE_GrassShade"
+      ],
+      "material_slots": 8,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 9474.339685,
+      "marked_as_asset": true,
+      "notes": "45m irregular grass-topped island; stepped cliff bands interrupted by six fracture ribs; tapered hanging underside; multi-shell editable mesh, not Boolean-unified"
+    },
+    {
+      "name": "AE_TRN_RockLedge_A",
+      "collection": "A_TERRAIN",
+      "category": "Terrain",
+      "triangles": 52,
+      "vertices": 28,
+      "polygons": 36,
+      "dimensions_m": [
+        6.3461,
+        2.95,
+        1.4
+      ],
+      "local_z_range_m": [
+        0.0,
+        1.4
+      ],
+      "origin": "ground contact at local Z=0",
+      "catalog_location_m": [
+        35.0,
+        -2.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_RockMid",
+        "MAT_AE_RockLight",
+        "MAT_AE_RockWarm"
+      ],
+      "material_slots": 3,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 13.818504,
+      "marked_as_asset": true,
+      "notes": "Irregular faceted module; overlaps designed to conceal joins"
+    },
+    {
+      "name": "AE_TRN_RockLedge_B",
+      "collection": "A_TERRAIN",
+      "category": "Terrain",
+      "triangles": 68,
+      "vertices": 36,
+      "polygons": 53,
+      "dimensions_m": [
+        3.737,
+        2.0115,
+        1.0
+      ],
+      "local_z_range_m": [
+        0.0,
+        1.0
+      ],
+      "origin": "ground contact at local Z=0",
+      "catalog_location_m": [
+        44.0,
+        -2.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_RockMid",
+        "MAT_AE_RockLight",
+        "MAT_AE_RockWarm"
+      ],
+      "material_slots": 3,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 3.8435,
+      "marked_as_asset": true,
+      "notes": "Irregular faceted module; overlaps designed to conceal joins"
+    },
+    {
+      "name": "AE_TRN_StoneSpire_A",
+      "collection": "A_TERRAIN",
+      "category": "Terrain",
+      "triangles": 60,
+      "vertices": 32,
+      "polygons": 46,
+      "dimensions_m": [
+        3.3841,
+        3.0681,
+        7.5
+      ],
+      "local_z_range_m": [
+        0.0,
+        7.5
+      ],
+      "origin": "ground contact at local Z=0",
+      "catalog_location_m": [
+        54.0,
+        -2.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": [
+        "MAT_AE_RockMid",
+        "MAT_AE_RockLight",
+        "MAT_AE_RockWarm"
+      ],
+      "material_slots": 3,
+      "modifiers": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "signed_shell_volume_m3": 39.2651,
+      "marked_as_asset": true,
+      "notes": "Irregular faceted module; overlaps designed to conceal joins"
+    }
+  ]
+}

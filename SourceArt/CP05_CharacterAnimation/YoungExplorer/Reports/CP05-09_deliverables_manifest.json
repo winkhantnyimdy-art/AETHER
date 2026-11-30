@@ -1,0 +1,454 @@
+﻿{
+    "protected_baseline_files_checked":  1168,
+    "modified_protected_files":  [
+                                     "Assets\\AETHER\\M02\\Editor\\M02ForestPolish.cs"
+                                 ],
+    "missing_protected_files":  [
+
+                                ],
+    "cp03_source_sha256":  "14C198401048B0FC929A4760FCEA041EB4C0E250268B9AE24843458F41D47993",
+    "cp03_source_unchanged":  true,
+    "deliverables_count":  88,
+    "deliverables":  [
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Export\\AETHER_CP05_YoungExplorer.fbx",
+                             "size_bytes":  2637932,
+                             "sha256":  "6E1E1B6D80D44EDF5DD8FD48B968EBB02EC69FF652DE0B82D7EE273460FCB2DE"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Logs\\CP05-02_build_armature.log",
+                             "size_bytes":  1202,
+                             "sha256":  "8FA495666EF6765B00E5EE43CC6597DEC25B482E927D5425AEFC2037427F4CCC"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Logs\\CP05-02_landmarks.log",
+                             "size_bytes":  6154,
+                             "sha256":  "86D1F455C604107CDB95BEC54A5AEF95A4C33E7D07545E992C1FF037191D543B"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Logs\\CP05-02_rig_validation.log",
+                             "size_bytes":  1832,
+                             "sha256":  "4031F98616111B7905CC595B0EFB6761F331236C39C2CA13B5617429340138EE"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Logs\\CP05-03_skill_rig_audit.log",
+                             "size_bytes":  922,
+                             "sha256":  "0DC841CE912C442798BA95FF956057E9F06F35703B231A3E75CBFC6B06AFECD8"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Logs\\CP05-03_skin.log",
+                             "size_bytes":  6820,
+                             "sha256":  "C74E0F5EE00ADEA712C108A74A4583CCEC7BA6734ABE82A8C61FC0BA708FDCF0"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Logs\\CP05-03_skin_validation.log",
+                             "size_bytes":  822,
+                             "sha256":  "18F6DDB3B426096DC35898017CA12090A341546997AEB37BD6ACD8B5CCDE419C"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Logs\\CP05-04_deformation_qa.log",
+                             "size_bytes":  1660,
+                             "sha256":  "34416ECAAFB72E5E201C136C933060CA320CEDB2938A24C58129081E08A3E3E9"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Logs\\CP05-05_build_animations.log",
+                             "size_bytes":  1574,
+                             "sha256":  "E3A7C19DDBBB7BCD0257343232C61A3FB26E286C92A8A758E24735946116BE21"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Logs\\CP05-06_animation_validation.log",
+                             "size_bytes":  4882,
+                             "sha256":  "44FD0C40D905798F5DA229FC4875F21BBD68F9DB3F21AE0A644D52A4245CF6F3"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Logs\\CP05-07_08_optimize_and_export.log",
+                             "size_bytes":  922,
+                             "sha256":  "DBF088EE12BE559B659E106FFA05BF54DCDF23B4BD219B6E997A82C07507B603"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Logs\\CP05-08_skill_fbx_audit.log",
+                             "size_bytes":  922,
+                             "sha256":  "822096DB15D03FEC9AC6396A2C464D1926FDC8B89CD2820D71840158CB5C3E5D"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Production\\AETHER_CP05_YoungExplorer_v001_Armature.blend",
+                             "size_bytes":  472217,
+                             "sha256":  "1E89F02B52FD16A2413326CD5EA4E5050DC1AAAAE5001F7AD91982FF0A2508D1"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Production\\AETHER_CP05_YoungExplorer_v002_Skinned.blend",
+                             "size_bytes":  572278,
+                             "sha256":  "49E55D281375CD1C4E64E35CC7D7F1D454C54A489FE653845F71960DFD3AE9C8"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Production\\AETHER_CP05_YoungExplorer_v003_Animated.blend",
+                             "size_bytes":  753700,
+                             "sha256":  "528616FB9CD924BDC1AE9E6910FAC55468B8F32661CEDD0D0CF52D4CD9ABBC29"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Production\\AETHER_CP05_YoungExplorer_v004_ExportReady.blend",
+                             "size_bytes":  895777,
+                             "sha256":  "F4A7B2AAE997E1E2A460DE1D30644247649E8FB241BEEA7194C0FEAE35A169B4"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Reports\\CP05-01_source_audit.json",
+                             "size_bytes":  38600,
+                             "sha256":  "D6AEE79F85D5FCA7381B184D48774BA9B88F2DAA8BC6BCEB030A55C8BA0A77C7"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Reports\\CP05-02_rig_validation.json",
+                             "size_bytes":  6913,
+                             "sha256":  "F90EDF6EDEBBEB2D561C30CE9D50DD4FFE6A8B96E715AA410233A7B0F757B0DF"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Reports\\CP05-03_skinning_plan.json",
+                             "size_bytes":  7752,
+                             "sha256":  "66AC25D50C4933190E1F52A7B4AEBE458961303800A6D5B3E629E1CC8288112A"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Reports\\CP05-03_skin_validation.json",
+                             "size_bytes":  10368,
+                             "sha256":  "90EE2C4F688C51887690D8B47A95E73251BFEF0C48AE02D887A6B558EC703E75"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Reports\\CP05-04_deformation_qa.json",
+                             "size_bytes":  3259,
+                             "sha256":  "9E61E96CB1A5A9B8478E632CC1C156D020C37EF2893113F63C5DADA9BF0F8514"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Reports\\CP05-05_action_inventory.json",
+                             "size_bytes":  2216,
+                             "sha256":  "F6BA919BE8C5C5BD9BF6B7CC02F7F3AA934D93B60B9542AA8139C8CD92FAFD84"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Reports\\CP05-06_animation_validation.json",
+                             "size_bytes":  10690,
+                             "sha256":  "4F4049BB88EEC3B8BCE19ED5D162B2F4553E927278AB9D89C1D9CEC16C46AD35"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Reports\\CP05-07_08_optimization_and_fbx.json",
+                             "size_bytes":  2126,
+                             "sha256":  "4FB41FB0BEAC943E2DE6FF7BC15E78D6452F33EEEFA493115B366856DDE4E731"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Reports\\preservation_before.json",
+                             "size_bytes":  259426,
+                             "sha256":  "E981237F6C8A032F9203BD16616CE113FB2588B3C1016037BFF124D273981962"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\AETHER_CP05_Animations_ContactSheet.png",
+                             "size_bytes":  3421220,
+                             "sha256":  "C00316D32607B221E0E71D0335045D84F95850A81DC60764FD960672CFBF4948"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\AETHER_CP05_DeformationQA_ContactSheet.png",
+                             "size_bytes":  1487547,
+                             "sha256":  "202FD2CB1198ECD397229DCF9FDC3D14BFA09156B248C4EDA2ECDBDC5B628DDE"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\AETHER_CP05_Turnaround_ContactSheet.png",
+                             "size_bytes":  1439556,
+                             "sha256":  "31E21E6C6E78AFA22F1939ED87FCB7B9FFD82D732F913A40EE7D6F1740850DD4"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\01_Baseline\\Baseline_Back.png",
+                             "size_bytes":  523087,
+                             "sha256":  "55D35B724746F0C56E76284EFD0940A1C2AC1FDFCB23984E7C79401E5AAD2FFF"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\01_Baseline\\Baseline_Front.png",
+                             "size_bytes":  542682,
+                             "sha256":  "DA72DD54299F222321523A495AA0B2EECF39FABCFEDDDC150431367331BA5F19"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\01_Baseline\\Baseline_Left.png",
+                             "size_bytes":  504913,
+                             "sha256":  "870A57DDCC0028328628FA27C3A22A1F580B8792BA89E35FE90CAFD917BF91BF"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\01_Baseline\\Baseline_RearThreeQuarter.png",
+                             "size_bytes":  518708,
+                             "sha256":  "86098813145956D2A42E84A906C34E24290272E686BA061336AE0241F4490807"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\01_Baseline\\Baseline_ThreeQuarter.png",
+                             "size_bytes":  538219,
+                             "sha256":  "09F89B944FD9BF6DD1AB353467596447C55F4790A26BD4EE5E0F0681BF303703"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\02_Armature\\RigOverlay_Front.png",
+                             "size_bytes":  424285,
+                             "sha256":  "343D98CC15DB7C39F0E13FFC800379E47622BACCE4D9D13F513333BE3BDFB316"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\02_Armature\\RigOverlay_Left.png",
+                             "size_bytes":  401242,
+                             "sha256":  "D669A3ABFF0202D501717FE27914E51D9444B798152CDC41DA90739A00DA2FEB"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\02_Armature\\RigOverlay_ThreeQuarter.png",
+                             "size_bytes":  420571,
+                             "sha256":  "59281651AA55F44B97FAB6E86BB856AAA1911485508F70CCAA68E4A92FE7862D"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\04_DeformationQA\\01_Shoulder_Elevation_Rotation.png",
+                             "size_bytes":  349039,
+                             "sha256":  "27130482C514F1175F49DB0D96E5DDF273C3AB317F0F05FBED42825D5D6D5918"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\04_DeformationQA\\02_Elbow_Bending.png",
+                             "size_bytes":  354080,
+                             "sha256":  "3B2C4EF394FF492BC7660005901D82B2A95E839223259CF708C955692D78D76A"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\04_DeformationQA\\03_Wrist_Rotation.png",
+                             "size_bytes":  356751,
+                             "sha256":  "0357590E4A584CAC98716F0DB4BCDA837F5E3D4339E103E0EC1EE107508C42E5"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\04_DeformationQA\\04_Torso_Bend_Twist.png",
+                             "size_bytes":  339909,
+                             "sha256":  "2211464C65367737E4EE5C727308A8764D063E63BFABB98ED60F6286E298D765"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\04_DeformationQA\\05_Hip_Movement_Stride.png",
+                             "size_bytes":  333402,
+                             "sha256":  "6DCFA522D75E7B1D8F7F0531ECE4D156E7FCBB65230A3F5AD9730822BCB96B28"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\04_DeformationQA\\06_Knee_Bending.png",
+                             "size_bytes":  334822,
+                             "sha256":  "29EBC35A7793FDD7407858871B7B0BBF00FBC9C2F530BB3FAF5FC676F9114CF6"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\04_DeformationQA\\07_Ankle_Rotation.png",
+                             "size_bytes":  333701,
+                             "sha256":  "28C735FB6D49F2C6E0B0A036FD14486394222BEDA04D20CABA8C623ABF37EE75"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\04_DeformationQA\\08_Head_Turn_Tilt.png",
+                             "size_bytes":  352934,
+                             "sha256":  "B0C7B75E209FF5D451B1702BB8F741D6DAF515181952033FA74CFEC90768C0E2"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\05_Animations\\YE_Fall_Loop_f01.png",
+                             "size_bytes":  277618,
+                             "sha256":  "464F050BD4C69EF4D25D5587DDCDC45B8C501E388D2DCAF7B1CF4ECE850DA95D"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\05_Animations\\YE_Fall_Loop_f06.png",
+                             "size_bytes":  276755,
+                             "sha256":  "F97138B697D0D80035EE5511B5914FA98B178EE4820EDF9D933C9B30936C7743"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\05_Animations\\YE_Fall_Loop_f11.png",
+                             "size_bytes":  276534,
+                             "sha256":  "AA785FCAA31E43C20932326C16D654F6EF72E98313F92FC0CD8B38DAA1CE0260"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\05_Animations\\YE_Fall_Loop_f16.png",
+                             "size_bytes":  277860,
+                             "sha256":  "43922C35A8F7753E2914ABBCD3718D886947A0B164A020C25E05A0398277ADDB"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\05_Animations\\YE_Idle_f01.png",
+                             "size_bytes":  277315,
+                             "sha256":  "23EA28EFBADB2C4BEFB85DF108C759F0CA3F90F1DC33493C7DC3F635AC09D572"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\05_Animations\\YE_Idle_f13.png",
+                             "size_bytes":  277409,
+                             "sha256":  "9B19D632B330A411E7B551FD9CB660F729B91BEE608896FA10E44DBE804F9E8E"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\05_Animations\\YE_Idle_f25.png",
+                             "size_bytes":  276718,
+                             "sha256":  "23322B732DB6637A66C4C350109A2494CC453F056D97BC648C0689111C3B393C"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\05_Animations\\YE_Idle_f37.png",
+                             "size_bytes":  277369,
+                             "sha256":  "AA93ED918FDBDE3DC18CDA27F38B7E7932481660E55E23CC905C4C412A5CA3B8"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\05_Animations\\YE_Jump_Airborne_f01.png",
+                             "size_bytes":  278709,
+                             "sha256":  "C3FA41FCD875392F9CE995D41BECAB562498E360E17394EC48FB8BEC9C8DE35F"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\05_Animations\\YE_Jump_Airborne_f05.png",
+                             "size_bytes":  278589,
+                             "sha256":  "55F24751DA38B83957585776BD6E4B1A186DBD2465079B7755836F396627423F"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\05_Animations\\YE_Jump_Airborne_f09.png",
+                             "size_bytes":  278709,
+                             "sha256":  "2D34BD7AB4EE0D0B668731EF61350A0D2A6B1B6B42CFDD5F4A4077B7EB051CE3"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\05_Animations\\YE_Jump_Airborne_f13.png",
+                             "size_bytes":  279279,
+                             "sha256":  "89C7B1689F74FBD50EFEB65F58C3C1574FA098D10FD1881798DC2BBA653C9435"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\05_Animations\\YE_Jump_Land_f01.png",
+                             "size_bytes":  275551,
+                             "sha256":  "1D779734BA2F25709800EA9532D9FA89A50F64CBE11384A51BF62F588E730BD4"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\05_Animations\\YE_Jump_Land_f04.png",
+                             "size_bytes":  257774,
+                             "sha256":  "FBAE703D266C2447C5F19652A0B64DBA0057E1CE3A5C11D5FCF2D077FA1586A5"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\05_Animations\\YE_Jump_Land_f08.png",
+                             "size_bytes":  268850,
+                             "sha256":  "D2127F8DA7C085C488F26AFF5ABD297EC154CAC767B7833D24034A011921C8DD"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\05_Animations\\YE_Jump_Land_f12.png",
+                             "size_bytes":  274572,
+                             "sha256":  "DEE41D401598FA75D0D82718AD25CC9C01477B4F864D9266C25D0D3C69C797D0"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\05_Animations\\YE_Jump_Start_f01.png",
+                             "size_bytes":  274572,
+                             "sha256":  "520CA39CC6B3A10ECC94FBDAECEFEB5FA0E9FACD3B2D73B0F38F8F44D5211B2C"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\05_Animations\\YE_Jump_Start_f04.png",
+                             "size_bytes":  269103,
+                             "sha256":  "B4CADE24A1EFDC69E8389775CE3359641EACA99A360A5B7CDB890B52E8285E89"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\05_Animations\\YE_Jump_Start_f07.png",
+                             "size_bytes":  273708,
+                             "sha256":  "EDF2F0DBF2FA3B99B9CA25ACE9654ACA79CC5E2C9245966A959A0D48F81932C3"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\05_Animations\\YE_Jump_Start_f10.png",
+                             "size_bytes":  278709,
+                             "sha256":  "EACF980E8A2FA0BF2D0801957F38247CBA97F1C7E3F58B9F5BCD1F662A8209C0"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\05_Animations\\YE_Run_f01.png",
+                             "size_bytes":  266377,
+                             "sha256":  "D1CA285A8E46C9E5F9EBECD24A629151E552484270E6F4A29908172884092FF4"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\05_Animations\\YE_Run_f05.png",
+                             "size_bytes":  255226,
+                             "sha256":  "A36D9943B9BF1ECD9FBF3728865ED987BC9944A277A08981C0B863973295A0AD"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\05_Animations\\YE_Run_f09.png",
+                             "size_bytes":  263896,
+                             "sha256":  "41C88647F4D109BC6B7EDBBEF008FCE093004786404817919FB84DE91D8B432A"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\05_Animations\\YE_Run_f13.png",
+                             "size_bytes":  253677,
+                             "sha256":  "99DFCFCBCDCE3B7A7F783D0B81D62083DC98CAC29909D4E2E857621E01C26FD4"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\05_Animations\\YE_Walk_f01.png",
+                             "size_bytes":  272613,
+                             "sha256":  "7ABB7AE8C3E293099708EB76DE94AFFBAD6D68DCA37D4886EAA7E3D71A132742"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\05_Animations\\YE_Walk_f07.png",
+                             "size_bytes":  272821,
+                             "sha256":  "84B89353ADC844A59CDE56C739DDD186E1B3283EADF6727A6C419C5966972608"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\05_Animations\\YE_Walk_f13.png",
+                             "size_bytes":  273007,
+                             "sha256":  "1B1015E90806E3A451885D7A530854FB507E1935785ADEFB132453DA48163794"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\05_Animations\\YE_Walk_f19.png",
+                             "size_bytes":  273605,
+                             "sha256":  "316A3661556E2904FD2A6C59A85D9771553EA387317B73A5F1EA7D059F5120D8"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Scripts\\cp05_01_audit_source.py",
+                             "size_bytes":  3029,
+                             "sha256":  "24E39C3FE514D0392F5BB7A432CFB90E59FECD5344784060524BDF81F29341BA"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Scripts\\cp05_01_baseline_renders.py",
+                             "size_bytes":  338,
+                             "sha256":  "177865D95E24775565DB848E867C831C76A3987843988D022F69860C8938F676"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Scripts\\cp05_02_build_armature.py",
+                             "size_bytes":  5212,
+                             "sha256":  "32064AAD1B41EE94A25DDC530BB9E88391A07A98CF77D6B4D18DB9A31982AAA6"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Scripts\\cp05_02_landmarks.py",
+                             "size_bytes":  3305,
+                             "sha256":  "EA87D12E36CD295EACB83F12E0067004DFDE406759921FE7C53B0487D97D1F9B"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Scripts\\cp05_03_skin.py",
+                             "size_bytes":  8299,
+                             "sha256":  "2F8CD71482D77FA4F0D3BCC52DEB8607C4C12BAFF7098515FBA63A60DB3CF92D"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Scripts\\cp05_03_validate_skin.py",
+                             "size_bytes":  2912,
+                             "sha256":  "FEDFF1855A5F170D9984A2BF2BA4E1D82AB5DF49F015F819D223CB7241FC301C"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Scripts\\cp05_04_deformation_qa.py",
+                             "size_bytes":  4855,
+                             "sha256":  "C0C02D04C423F5C17B6A34F15DDFE6963E249B41D41D4FCF38D8FFEA58ECD382"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Scripts\\cp05_05_build_animations.py",
+                             "size_bytes":  20357,
+                             "sha256":  "029FCFD24E3EE659A7129B5532B01F589AC07EA630D70453F4098AD50541F377"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Scripts\\cp05_06_validate_animations.py",
+                             "size_bytes":  6315,
+                             "sha256":  "1829C3A267756C5552E6D4B048FA2B030E36E8F8ACF77F7AE75324A3056E1E1B"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Scripts\\cp05_07_08_optimize_and_export.py",
+                             "size_bytes":  7962,
+                             "sha256":  "FD083C28B66BAC9054E4E53FE510FC033AAD591949CC168C5203D6F014BE49B7"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Scripts\\cp05_common.py",
+                             "size_bytes":  1217,
+                             "sha256":  "CA623F17DF67132FCBE4D63D1DEC7E25F643EA333D6203F22EF2E5CBAA10C47D"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Scripts\\cp05_render_rig_overlay.py",
+                             "size_bytes":  2172,
+                             "sha256":  "3B14CAE07C7378CB0434D0BE6248B47A3DEE7B5A93658607E9C41A8DF71303FF"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Scripts\\cp05_validate_rig.py",
+                             "size_bytes":  5625,
+                             "sha256":  "DA6A0314AD56555CC7732298F755C32BE93DEDD2DFA532EEB88B8966649C260A"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Scripts\\make_cp05_sheets.ps1",
+                             "size_bytes":  5442,
+                             "sha256":  "03FC5E86BD65189FC3A84A5995D42B2A46711E23548E5F5D8CB8F7F8E44C55DD"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Scripts\\__pycache__\\cp05_common.cpython-313.pyc",
+                             "size_bytes":  2550,
+                             "sha256":  "2ED3CDD769558E010594CB1F1EAEB20DE7CA18A86225BF798D025D0907878B2C"
+                         },
+                         {
+                             "relative_path":  "SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Source\\AETHER_CP03_01_YoungExplorer_v001_SOURCECOPY.blend",
+                             "size_bytes":  467578,
+                             "sha256":  "14C198401048B0FC929A4760FCEA041EB4C0E250268B9AE24843458F41D47993"
+                         }
+                     ]
+}

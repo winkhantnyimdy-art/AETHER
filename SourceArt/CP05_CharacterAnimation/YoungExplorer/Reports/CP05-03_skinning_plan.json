@@ -1,0 +1,464 @@
+{
+ "AE_CH_Boot_L_Shell": {
+  "mode": "smooth",
+  "note": "foot/toe/shin blend",
+  "groups": [
+   "Foot.L",
+   "LowerLeg.L",
+   "Toes.L"
+  ],
+  "verts": 472,
+  "modifiers": [
+   "ARMATURE",
+   "SUBSURF"
+  ]
+ },
+ "AE_CH_Boot_L_Sole": {
+  "mode": "smooth",
+  "note": "foot/toe/shin blend",
+  "groups": [
+   "Foot.L",
+   "Toes.L"
+  ],
+  "verts": 152,
+  "modifiers": [
+   "ARMATURE",
+   "SUBSURF"
+  ]
+ },
+ "AE_CH_Boot_L_StrapsBuckles": {
+  "mode": "island_rigid",
+  "note": "boot straps: 100% LowerLeg cuff",
+  "groups": [
+   "LowerLeg.L"
+  ],
+  "verts": 268,
+  "modifiers": [
+   "ARMATURE"
+  ]
+ },
+ "AE_CH_Boot_L_TealAccents": {
+  "mode": "smooth",
+  "note": "foot/toe/shin blend",
+  "groups": [
+   "Foot.L",
+   "LowerLeg.L",
+   "Toes.L"
+  ],
+  "verts": 172,
+  "modifiers": [
+   "ARMATURE",
+   "SUBSURF"
+  ]
+ },
+ "AE_CH_Boot_R_Shell": {
+  "mode": "smooth",
+  "note": "foot/toe/shin blend",
+  "groups": [
+   "Foot.R",
+   "LowerLeg.R",
+   "Toes.R"
+  ],
+  "verts": 472,
+  "modifiers": [
+   "ARMATURE",
+   "SUBSURF"
+  ]
+ },
+ "AE_CH_Boot_R_Sole": {
+  "mode": "smooth",
+  "note": "foot/toe/shin blend",
+  "groups": [
+   "Foot.R",
+   "Toes.R"
+  ],
+  "verts": 152,
+  "modifiers": [
+   "ARMATURE",
+   "SUBSURF"
+  ]
+ },
+ "AE_CH_Boot_R_StrapsBuckles": {
+  "mode": "island_rigid",
+  "note": "boot straps: 100% LowerLeg cuff",
+  "groups": [
+   "LowerLeg.R"
+  ],
+  "verts": 268,
+  "modifiers": [
+   "ARMATURE"
+  ]
+ },
+ "AE_CH_Boot_R_TealAccents": {
+  "mode": "smooth",
+  "note": "foot/toe/shin blend",
+  "groups": [
+   "Foot.R",
+   "LowerLeg.R",
+   "Toes.R"
+  ],
+  "verts": 172,
+  "modifiers": [
+   "ARMATURE",
+   "SUBSURF"
+  ]
+ },
+ "AE_CH_Charm_Red_And_Ring_Green": {
+  "mode": "island_rigid",
+  "note": "front charms/rings: island-rigid on chest/belt",
+  "groups": [
+   "Chest",
+   "Hips",
+   "Spine"
+  ],
+  "verts": 560,
+  "modifiers": [
+   "ARMATURE"
+  ]
+ },
+ "AE_CH_Eyes": {
+  "mode": "smooth",
+  "note": "rigid 100% on Head",
+  "groups": [
+   "Head"
+  ],
+  "verts": 636,
+  "modifiers": [
+   "ARMATURE"
+  ]
+ },
+ "AE_CH_Face_Head": {
+  "mode": "smooth",
+  "note": "rigid 100% on Head",
+  "groups": [
+   "Head"
+  ],
+  "verts": 478,
+  "modifiers": [
+   "ARMATURE",
+   "SUBSURF"
+  ]
+ },
+ "AE_CH_Face_Seams": {
+  "mode": "smooth",
+  "note": "rigid 100% on Head",
+  "groups": [
+   "Head"
+  ],
+  "verts": 240,
+  "modifiers": [
+   "ARMATURE"
+  ]
+ },
+ "AE_CH_Hand_L": {
+  "mode": "smooth",
+  "note": "rigid glove on Hand",
+  "groups": [
+   "Hand.L"
+  ],
+  "verts": 352,
+  "modifiers": [
+   "ARMATURE",
+   "SUBSURF"
+  ]
+ },
+ "AE_CH_Hand_R": {
+  "mode": "smooth",
+  "note": "rigid glove on Hand",
+  "groups": [
+   "Hand.R"
+  ],
+  "verts": 352,
+  "modifiers": [
+   "ARMATURE",
+   "SUBSURF"
+  ]
+ },
+ "AE_CH_Hood_Crease_Folds": {
+  "mode": "smooth",
+  "note": "unified chest/neck/head blend (lockstep above z=0.815)",
+  "groups": [
+   "Head"
+  ],
+  "verts": 288,
+  "modifiers": [
+   "ARMATURE",
+   "SUBSURF"
+  ]
+ },
+ "AE_CH_Hood_Rim_Fold": {
+  "mode": "smooth",
+  "note": "unified chest/neck/head blend (lockstep above z=0.815)",
+  "groups": [
+   "Head"
+  ],
+  "verts": 390,
+  "modifiers": [
+   "ARMATURE",
+   "SUBSURF"
+  ]
+ },
+ "AE_CH_Hood_Shell": {
+  "mode": "smooth",
+  "note": "unified chest/neck/head blend (lockstep above z=0.815)",
+  "groups": [
+   "Head",
+   "Neck"
+  ],
+  "verts": 1788,
+  "modifiers": [
+   "SOLIDIFY",
+   "ARMATURE",
+   "SUBSURF"
+  ]
+ },
+ "AE_CH_Inner_BlueGray_Layer": {
+  "mode": "smooth",
+  "note": "torso chain + shoulder/leg blend",
+  "groups": [
+   "Chest",
+   "Head",
+   "Hips",
+   "Neck",
+   "Spine"
+  ],
+  "verts": 81,
+  "modifiers": [
+   "SOLIDIFY",
+   "ARMATURE",
+   "SUBSURF"
+  ]
+ },
+ "AE_CH_Leather_Straps_Belt": {
+  "mode": "smooth",
+  "note": "torso chain + shoulder/leg blend",
+  "groups": [
+   "Chest",
+   "Head",
+   "Hips",
+   "Neck",
+   "Shoulder.L",
+   "Shoulder.R",
+   "Spine",
+   "UpperArm.L",
+   "UpperArm.R",
+   "UpperLeg.L"
+  ],
+  "verts": 720,
+  "modifiers": [
+   "ARMATURE"
+  ]
+ },
+ "AE_CH_Metal_Buckles": {
+  "mode": "island_rigid",
+  "note": "metal buckles: island-rigid on torso",
+  "groups": [
+   "Chest",
+   "Hips",
+   "Spine"
+  ],
+  "verts": 80,
+  "modifiers": [
+   "ARMATURE"
+  ]
+ },
+ "AE_CH_Pink_Geometric_Markings": {
+  "mode": "smooth",
+  "note": "torso chain + shoulder/leg blend",
+  "groups": [
+   "Chest",
+   "Hips",
+   "Spine",
+   "UpperLeg.R"
+  ],
+  "verts": 252,
+  "modifiers": [
+   "ARMATURE"
+  ]
+ },
+ "AE_CH_Pouch_Back": {
+  "mode": "smooth",
+  "note": "rigid back waist pouch on Hips",
+  "groups": [
+   "Hips"
+  ],
+  "verts": 178,
+  "modifiers": [
+   "ARMATURE",
+   "SUBSURF"
+  ]
+ },
+ "AE_CH_Pouch_Satchel_Left": {
+  "mode": "smooth",
+  "note": "rigid left hip satchel on Hips",
+  "groups": [
+   "Hips"
+  ],
+  "verts": 332,
+  "modifiers": [
+   "ARMATURE",
+   "SUBSURF"
+  ]
+ },
+ "AE_CH_Scarf_Layers": {
+  "mode": "smooth",
+  "note": "unified chest/neck/head blend (lockstep above z=0.815)",
+  "groups": [
+   "Chest",
+   "Head",
+   "Neck"
+  ],
+  "verts": 1800,
+  "modifiers": [
+   "ARMATURE",
+   "SUBSURF"
+  ]
+ },
+ "AE_CH_Sleeve_L": {
+  "mode": "smooth",
+  "note": "arm chain, bell cuff on forearm",
+  "groups": [
+   "Chest",
+   "LowerArm.L",
+   "Shoulder.L",
+   "UpperArm.L"
+  ],
+  "verts": 286,
+  "modifiers": [
+   "SOLIDIFY",
+   "ARMATURE",
+   "SUBSURF"
+  ]
+ },
+ "AE_CH_Sleeve_L_LeatherBands": {
+  "mode": "smooth",
+  "note": "follows sleeve surface",
+  "groups": [
+   "LowerArm.L",
+   "Shoulder.L",
+   "UpperArm.L"
+  ],
+  "verts": 408,
+  "modifiers": [
+   "ARMATURE"
+  ]
+ },
+ "AE_CH_Sleeve_Markings": {
+  "mode": "smooth",
+  "note": "on both sleeves",
+  "groups": [
+   "LowerArm.L",
+   "LowerArm.R",
+   "UpperArm.L",
+   "UpperArm.R"
+  ],
+  "verts": 48,
+  "modifiers": [
+   "ARMATURE"
+  ]
+ },
+ "AE_CH_Sleeve_R": {
+  "mode": "smooth",
+  "note": "arm chain, bell cuff on forearm",
+  "groups": [
+   "Chest",
+   "LowerArm.R",
+   "Shoulder.R",
+   "UpperArm.R"
+  ],
+  "verts": 286,
+  "modifiers": [
+   "SOLIDIFY",
+   "ARMATURE",
+   "SUBSURF"
+  ]
+ },
+ "AE_CH_Sleeve_R_LeatherBands": {
+  "mode": "smooth",
+  "note": "follows sleeve surface",
+  "groups": [
+   "LowerArm.R",
+   "Shoulder.R",
+   "UpperArm.R"
+  ],
+  "verts": 408,
+  "modifiers": [
+   "ARMATURE"
+  ]
+ },
+ "AE_CH_Trousers_Plum": {
+  "mode": "smooth",
+  "note": "leg chains, soft centre seam",
+  "groups": [
+   "Hips",
+   "LowerLeg.L",
+   "LowerLeg.R",
+   "UpperLeg.L",
+   "UpperLeg.R"
+  ],
+  "verts": 560,
+  "modifiers": [
+   "ARMATURE",
+   "SUBSURF"
+  ]
+ },
+ "AE_CH_Tunic_Coat": {
+  "mode": "smooth",
+  "note": "torso chain + shoulder/leg blend",
+  "groups": [
+   "Chest",
+   "Head",
+   "Hips",
+   "Neck",
+   "Shoulder.L",
+   "Shoulder.R",
+   "Spine",
+   "UpperArm.L",
+   "UpperArm.R",
+   "UpperLeg.L",
+   "UpperLeg.R"
+  ],
+  "verts": 704,
+  "modifiers": [
+   "SOLIDIFY",
+   "ARMATURE",
+   "SUBSURF"
+  ]
+ },
+ "AE_CH_Tunic_FrontRight_Lapel": {
+  "mode": "smooth",
+  "note": "torso chain + shoulder/leg blend",
+  "groups": [
+   "Chest",
+   "Hips",
+   "Neck",
+   "Shoulder.R",
+   "Spine",
+   "UpperArm.R",
+   "UpperLeg.R"
+  ],
+  "verts": 121,
+  "modifiers": [
+   "SOLIDIFY",
+   "ARMATURE",
+   "SUBSURF"
+  ]
+ },
+ "AE_CH_Tunic_Layered_Hem_Panels": {
+  "mode": "smooth",
+  "note": "skirt panels follow thighs smoothly",
+  "groups": [
+   "Hips",
+   "LowerLeg.L",
+   "LowerLeg.R",
+   "Spine",
+   "UpperLeg.L",
+   "UpperLeg.R"
+  ],
+  "verts": 980,
+  "modifiers": [
+   "BEVEL",
+   "ARMATURE"
+  ]
+ }
+}

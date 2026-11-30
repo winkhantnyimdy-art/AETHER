@@ -1,0 +1,23 @@
+{
+  "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP01_C\\production\\AETHER_CP01_C_AssetLibrary_v002.blend",
+  "bytes": 334368,
+  "sha256": "0ddc67122cbea7eec2d9f0634f64764c21bc58ffbc0d17f0788a1011425efcc1",
+  "saved_scenes": [
+    "AETHER_Sunset_Composition",
+    "AETHER_AssetLibrary"
+  ],
+  "all_41_source_objects_found_in_saved_file": true,
+  "reference_still_unchanged": true,
+  "evidence_files": [
+    "atmosphere_overview.png",
+    "exploration_overview.png",
+    "forest_detail_overview.png",
+    "forest_micro_detail.png",
+    "forest_overview.png",
+    "island_side_validation.png",
+    "natural_overview.png",
+    "sunset_composition.png",
+    "terrain_modules_overview.png",
+    "terrain_overview.png"
+  ]
+}

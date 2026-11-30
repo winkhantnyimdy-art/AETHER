@@ -1,0 +1,85 @@
+{
+ "poses": [
+  {
+   "pose": "01_Shoulder_Elevation_Rotation",
+   "camera": "CAM_01_Front",
+   "image": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\04_DeformationQA\\01_Shoulder_Elevation_Rotation.png",
+   "max_edge_stretch_ratio": 1.647,
+   "worst_mesh": "AE_CH_Leather_Straps_Belt",
+   "eyes_head_distance_m": 0.1855,
+   "eyes_attached": true,
+   "pass": true
+  },
+  {
+   "pose": "02_Elbow_Bending",
+   "camera": "CAM_05_ThreeQuarter",
+   "image": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\04_DeformationQA\\02_Elbow_Bending.png",
+   "max_edge_stretch_ratio": 1.847,
+   "worst_mesh": "AE_CH_Sleeve_L",
+   "eyes_head_distance_m": 0.1855,
+   "eyes_attached": true,
+   "pass": true
+  },
+  {
+   "pose": "03_Wrist_Rotation",
+   "camera": "CAM_01_Front",
+   "image": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\04_DeformationQA\\03_Wrist_Rotation.png",
+   "max_edge_stretch_ratio": 1.444,
+   "worst_mesh": "AE_CH_Sleeve_L",
+   "eyes_head_distance_m": 0.1855,
+   "eyes_attached": true,
+   "pass": true
+  },
+  {
+   "pose": "04_Torso_Bend_Twist",
+   "camera": "CAM_05_ThreeQuarter",
+   "image": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\04_DeformationQA\\04_Torso_Bend_Twist.png",
+   "max_edge_stretch_ratio": 1.402,
+   "worst_mesh": "AE_CH_Tunic_Coat",
+   "eyes_head_distance_m": 0.1855,
+   "eyes_attached": true,
+   "pass": true
+  },
+  {
+   "pose": "05_Hip_Movement_Stride",
+   "camera": "CAM_03_Left",
+   "image": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\04_DeformationQA\\05_Hip_Movement_Stride.png",
+   "max_edge_stretch_ratio": 2.029,
+   "worst_mesh": "AE_CH_Tunic_Layered_Hem_Panels",
+   "eyes_head_distance_m": 0.1855,
+   "eyes_attached": true,
+   "pass": true
+  },
+  {
+   "pose": "06_Knee_Bending",
+   "camera": "CAM_03_Left",
+   "image": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\04_DeformationQA\\06_Knee_Bending.png",
+   "max_edge_stretch_ratio": 1.189,
+   "worst_mesh": "AE_CH_Tunic_Coat",
+   "eyes_head_distance_m": 0.1855,
+   "eyes_attached": true,
+   "pass": true
+  },
+  {
+   "pose": "07_Ankle_Rotation",
+   "camera": "CAM_03_Left",
+   "image": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\04_DeformationQA\\07_Ankle_Rotation.png",
+   "max_edge_stretch_ratio": 1.808,
+   "worst_mesh": "AE_CH_Tunic_Layered_Hem_Panels",
+   "eyes_head_distance_m": 0.1855,
+   "eyes_attached": true,
+   "pass": true
+  },
+  {
+   "pose": "08_Head_Turn_Tilt",
+   "camera": "CAM_01_Front",
+   "image": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP05_CharacterAnimation\\YoungExplorer\\Review\\04_DeformationQA\\08_Head_Turn_Tilt.png",
+   "max_edge_stretch_ratio": 1.335,
+   "worst_mesh": "AE_CH_Leather_Straps_Belt",
+   "eyes_head_distance_m": 0.1855,
+   "eyes_attached": true,
+   "pass": true
+  }
+ ],
+ "pass": true
+}

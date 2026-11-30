@@ -1,0 +1,375 @@
+{
+  "checkpoint": "CP03-04",
+  "pack_name": "Ancient Ruins Asset Pack",
+  "status": "PASS",
+  "blender_version": "5.2.3 LTS",
+  "pack_blend_file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Ruins\\AETHER_CP03_04_RuinsPack_v001.blend",
+  "pack_blend_sha256": "c469481561ea857a305338dfd0c268f3fe94b8d18432f33ee14121ada6a4bb7b",
+  "pack_blend_bytes": 254910,
+  "individual_blend_files": [
+    {
+      "asset": "AE_RUIN_BrokenStoneArch",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Ruins\\AE_RUIN_BrokenStoneArch_v001.blend",
+      "sha256": "27f25afc4905b33a8a3886b4cf0a4a7d18697b6028f2c07a18e975f0ce2ea230",
+      "bytes": 153309
+    },
+    {
+      "asset": "AE_RUIN_MossyPillars",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Ruins\\AE_RUIN_MossyPillars_v001.blend",
+      "sha256": "434db68a655081bffd8f96cdc2c7262bacce8dfe4a8fa5dc0d8215d2f09e9864",
+      "bytes": 148962
+    },
+    {
+      "asset": "AE_RUIN_AncientShrine",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Ruins\\AE_RUIN_AncientShrine_v001.blend",
+      "sha256": "7caf9a03aad2dc064d5a00ba446edc50436d652bbf892768be95c5f2bd553ba5",
+      "bytes": 155050
+    },
+    {
+      "asset": "AE_RUIN_CarvedStoneMarkers",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Ruins\\AE_RUIN_CarvedStoneMarkers_v001.blend",
+      "sha256": "46ac7dd9b10994762abadbde5041caaaf46b395acd4dde43086768668c7bc692",
+      "bytes": 139462
+    },
+    {
+      "asset": "AE_RUIN_RuinedWallSections",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Ruins\\AE_RUIN_RuinedWallSections_v001.blend",
+      "sha256": "86b2b708987c7a050082f65a6bb5b430fa49e2d64f41b37141812292dcc56316",
+      "bytes": 142038
+    },
+    {
+      "asset": "AE_RUIN_StoneLanterns",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Ruins\\AE_RUIN_StoneLanterns_v001.blend",
+      "sha256": "b39a283e5ed817093529af5526c0ee7c221233853a4a7f388631f902c409f14f",
+      "bytes": 143725
+    }
+  ],
+  "fresh_process_reopened": true,
+  "asset_count": 6,
+  "total_triangles": 8436,
+  "total_vertices": 4532,
+  "shared_material_count": 11,
+  "materials": [
+    "AE_RUIN_Carving_AncientTeal",
+    "AE_RUIN_Carving_FadedRose",
+    "AE_RUIN_Carving_MutedOchre",
+    "AE_RUIN_Earth_ForestFloor",
+    "AE_RUIN_Lantern_SunsetGlow",
+    "AE_RUIN_Moss_ReclaimedGreen",
+    "AE_RUIN_Moss_WarmOlive",
+    "AE_RUIN_Stone_DeepBasalt",
+    "AE_RUIN_Stone_WarmLimestone",
+    "AE_RUIN_Stone_WeatheredAshlar",
+    "AE_RUIN_Vine_AncientRoot"
+  ],
+  "geometry_issues": [],
+  "protected_files": {
+    "files_checked": 141,
+    "changed": [],
+    "missing": [],
+    "status": "PASS"
+  },
+  "renders": [
+    {
+      "asset": "AE_RUIN_BrokenStoneArch",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Review\\Ruins\\AE_RUIN_BrokenStoneArch.png",
+      "sha256": "9ee6ab90b5eb68b5fbc4016d9dd3009de7e37259505b470c134f91eb3763d491",
+      "bytes": 1429352
+    },
+    {
+      "asset": "AE_RUIN_MossyPillars",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Review\\Ruins\\AE_RUIN_MossyPillars.png",
+      "sha256": "5a286eb8ace30798e96b2967966690f7bcba11ee36ec886e5e2be07700b7e7eb",
+      "bytes": 1384338
+    },
+    {
+      "asset": "AE_RUIN_AncientShrine",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Review\\Ruins\\AE_RUIN_AncientShrine.png",
+      "sha256": "409a22ccef56a38d37b741a134760890e23523d0766eabe99aa1e19a063f03a3",
+      "bytes": 1416109
+    },
+    {
+      "asset": "AE_RUIN_CarvedStoneMarkers",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Review\\Ruins\\AE_RUIN_CarvedStoneMarkers.png",
+      "sha256": "5bed2ff1e794e00cac8052bdfa66214bda7adfd8993db221aa2381d73efbf5ab",
+      "bytes": 1382712
+    },
+    {
+      "asset": "AE_RUIN_RuinedWallSections",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Review\\Ruins\\AE_RUIN_RuinedWallSections.png",
+      "sha256": "2e5412cf52d34821b25259ae0d60e6223b2199b0a5ae55aec5ca91cab3721b99",
+      "bytes": 1475604
+    },
+    {
+      "asset": "AE_RUIN_StoneLanterns",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Review\\Ruins\\AE_RUIN_StoneLanterns.png",
+      "sha256": "dc2e66eb46c7d118563d9a5b042d01e4f150fdaf171a7c22d15a54f4a0784e6e",
+      "bytes": 1366206
+    },
+    {
+      "asset": "Ensemble_Overview",
+      "file": "C:\\Users\\jpas\\Documents\\all in one\\AETHER\\SourceArt\\CP03_Opus_Expansion\\Review\\Ruins\\AE_RUIN_00_Ensemble_Overview.png",
+      "sha256": "cb0c65a9f548102f9e6b8332a13196c39fa61f8b7cf5eab6c5aa43fd1cd7d71e",
+      "bytes": 1365132
+    }
+  ],
+  "assets": [
+    {
+      "name": "AE_RUIN_BrokenStoneArch",
+      "base_triangles": 1612,
+      "triangles": 1612,
+      "vertices": 884,
+      "faces": 1020,
+      "modifiers": [],
+      "dimensions_m": [
+        4.8339,
+        1.4565,
+        4.5663
+      ],
+      "origin": [
+        -14.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.0,
+      "origin_to_ground_m": 0.0,
+      "materials": [
+        "AE_RUIN_Earth_ForestFloor",
+        "AE_RUIN_Stone_DeepBasalt",
+        "AE_RUIN_Stone_WeatheredAshlar",
+        "AE_RUIN_Stone_WarmLimestone",
+        "AE_RUIN_Carving_MutedOchre",
+        "AE_RUIN_Carving_AncientTeal",
+        "AE_RUIN_Moss_ReclaimedGreen",
+        "AE_RUIN_Moss_WarmOlive",
+        "AE_RUIN_Vine_AncientRoot"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 44,
+      "closed_components": 44,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_RUIN_MossyPillars",
+      "base_triangles": 1656,
+      "triangles": 1656,
+      "vertices": 872,
+      "faces": 954,
+      "modifiers": [],
+      "dimensions_m": [
+        3.545,
+        2.4155,
+        3.8008
+      ],
+      "origin": [
+        -7.5,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.0,
+      "origin_to_ground_m": 0.0,
+      "materials": [
+        "AE_RUIN_Earth_ForestFloor",
+        "AE_RUIN_Stone_DeepBasalt",
+        "AE_RUIN_Stone_WeatheredAshlar",
+        "AE_RUIN_Stone_WarmLimestone",
+        "AE_RUIN_Carving_MutedOchre",
+        "AE_RUIN_Moss_ReclaimedGreen",
+        "AE_RUIN_Moss_WarmOlive",
+        "AE_RUIN_Vine_AncientRoot"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 23,
+      "closed_components": 23,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_RUIN_AncientShrine",
+      "base_triangles": 1774,
+      "triangles": 1774,
+      "vertices": 951,
+      "faces": 1215,
+      "modifiers": [],
+      "dimensions_m": [
+        2.8608,
+        3.3496,
+        3.6723
+      ],
+      "origin": [
+        -1.5,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.0,
+      "origin_to_ground_m": 0.0,
+      "materials": [
+        "AE_RUIN_Stone_DeepBasalt",
+        "AE_RUIN_Stone_WeatheredAshlar",
+        "AE_RUIN_Stone_WarmLimestone",
+        "AE_RUIN_Carving_MutedOchre",
+        "AE_RUIN_Carving_AncientTeal",
+        "AE_RUIN_Lantern_SunsetGlow",
+        "AE_RUIN_Moss_ReclaimedGreen",
+        "AE_RUIN_Moss_WarmOlive"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 34,
+      "closed_components": 34,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_RUIN_CarvedStoneMarkers",
+      "base_triangles": 1098,
+      "triangles": 1098,
+      "vertices": 575,
+      "faces": 673,
+      "modifiers": [],
+      "dimensions_m": [
+        2.5257,
+        1.8474,
+        2.1703
+      ],
+      "origin": [
+        4.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.0,
+      "origin_to_ground_m": 0.0,
+      "materials": [
+        "AE_RUIN_Moss_ReclaimedGreen",
+        "AE_RUIN_Stone_DeepBasalt",
+        "AE_RUIN_Stone_WarmLimestone",
+        "AE_RUIN_Carving_FadedRose",
+        "AE_RUIN_Carving_MutedOchre",
+        "AE_RUIN_Carving_AncientTeal",
+        "AE_RUIN_Stone_WeatheredAshlar",
+        "AE_RUIN_Moss_WarmOlive"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 18,
+      "closed_components": 18,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_RUIN_RuinedWallSections",
+      "base_triangles": 1088,
+      "triangles": 1088,
+      "vertices": 596,
+      "faces": 678,
+      "modifiers": [],
+      "dimensions_m": [
+        4.8574,
+        2.0432,
+        2.8578
+      ],
+      "origin": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.0,
+      "origin_to_ground_m": 0.0,
+      "materials": [
+        "AE_RUIN_Stone_DeepBasalt",
+        "AE_RUIN_Stone_WeatheredAshlar",
+        "AE_RUIN_Stone_WarmLimestone",
+        "AE_RUIN_Carving_MutedOchre",
+        "AE_RUIN_Carving_AncientTeal",
+        "AE_RUIN_Moss_ReclaimedGreen",
+        "AE_RUIN_Moss_WarmOlive"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 28,
+      "closed_components": 28,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    {
+      "name": "AE_RUIN_StoneLanterns",
+      "base_triangles": 1208,
+      "triangles": 1208,
+      "vertices": 654,
+      "faces": 752,
+      "modifiers": [],
+      "dimensions_m": [
+        2.143,
+        1.7069,
+        2.0088
+      ],
+      "origin": [
+        16.0,
+        0.0,
+        0.0
+      ],
+      "min_z_world": 0.0,
+      "origin_to_ground_m": 0.0,
+      "materials": [
+        "AE_RUIN_Moss_ReclaimedGreen",
+        "AE_RUIN_Stone_DeepBasalt",
+        "AE_RUIN_Stone_WeatheredAshlar",
+        "AE_RUIN_Carving_MutedOchre",
+        "AE_RUIN_Lantern_SunsetGlow",
+        "AE_RUIN_Stone_WarmLimestone",
+        "AE_RUIN_Moss_WarmOlive"
+      ],
+      "empty_material_slots": 0,
+      "bad_material_index_faces": 0,
+      "nan_vertices": 0,
+      "degenerate_faces": 0,
+      "zero_normals": 0,
+      "non_manifold_edges": 0,
+      "loose_vertices": 0,
+      "components": 27,
+      "closed_components": 27,
+      "inverted_closed_components": 0,
+      "issues": [],
+      "warnings": [],
+      "status": "PASS"
+    }
+  ]
+}

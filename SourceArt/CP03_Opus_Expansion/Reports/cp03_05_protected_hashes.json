@@ -1,0 +1,982 @@
+﻿[
+    {
+        "path":  "CP01_B_SunsetIsland.blend",
+        "sha256":  "06627F7E433DABA3F9D2892CF32F2357217B809BC1A481EB77B6757E3D57AEB6"
+    },
+    {
+        "path":  "SourceArt/CP01_C/asset_inventory.csv",
+        "sha256":  "324F3FE8A636E2AA140E2F6449F8BB06B51B4DC570E76FB2B73EEF282DD49F55"
+    },
+    {
+        "path":  "SourceArt/CP01_C/asset_inventory.json",
+        "sha256":  "7EBCA50ACEFE1EE86BF6F3967F6A10D813749AF18829770AB333249D21B629A8"
+    },
+    {
+        "path":  "SourceArt/CP01_C/asset_inventory.md",
+        "sha256":  "FB6D28D1FFD6930189BFDEA338995F19FED0C2A4D219A34FD3243D62A1797C74"
+    },
+    {
+        "path":  "SourceArt/CP01_C/QUALITY_REPORT.md",
+        "sha256":  "9162B138B741F1791C201230A5389EF87E17FA45418502C0F44473B38F3C0830"
+    },
+    {
+        "path":  "SourceArt/CP01_C/README.md",
+        "sha256":  "37A2D3F20071730AAABE8BA195A9C29124EE653138D72CB2B977CBD34C66CE46"
+    },
+    {
+        "path":  "SourceArt/CP01_C/save_verification.json",
+        "sha256":  "3ED575CBAF6056ED3D129FE6F2770A8224C262B371EC336381AC2BBE8A1D59D8"
+    },
+    {
+        "path":  "SourceArt/CP01_C/evidence/atmosphere_overview.png",
+        "sha256":  "055C47F8899050557CF5DE1E46EE180275A03D25CDF80539E2D9A1712096470D"
+    },
+    {
+        "path":  "SourceArt/CP01_C/evidence/exploration_overview.png",
+        "sha256":  "22C19FB420AEAB01492438FB55B42B68EC01BBAB6E75CF55CD4F3F1D4DBE1C90"
+    },
+    {
+        "path":  "SourceArt/CP01_C/evidence/forest_detail_overview.png",
+        "sha256":  "FD6CD687D070A6C754026985129A6F42AFC627A8C74159944AC81536B9D6E381"
+    },
+    {
+        "path":  "SourceArt/CP01_C/evidence/forest_micro_detail.png",
+        "sha256":  "9DF451CB96068FD8852B1870BF3A4488804F9A2F9E0AD1CBD4B8B8D9C0B84E63"
+    },
+    {
+        "path":  "SourceArt/CP01_C/evidence/forest_overview.png",
+        "sha256":  "5DF974BD6B4FBEAF8CAED39108D7DC975402C9B2122DA1B7365EC4404AF0C6D7"
+    },
+    {
+        "path":  "SourceArt/CP01_C/evidence/island_side_validation.png",
+        "sha256":  "F193DB4A0E489F3EEA501D9427135DCCCA1A5822B7B32AD9B17D2049C4CC7B63"
+    },
+    {
+        "path":  "SourceArt/CP01_C/evidence/natural_overview.png",
+        "sha256":  "D9EEBD356242277572E2C7EEC8A18C33DE600FCDAB43142F7A4369AE73144E72"
+    },
+    {
+        "path":  "SourceArt/CP01_C/evidence/sunset_composition.png",
+        "sha256":  "29CB105B288A0DE9C158C286D2655AA03DD4530750EF981563FF9528FACCDA2B"
+    },
+    {
+        "path":  "SourceArt/CP01_C/evidence/terrain_modules_overview.png",
+        "sha256":  "4EA834A15DCF88D082DD19BCF0E3776FCB8B09AF819728F1AB1F9409FB8367EF"
+    },
+    {
+        "path":  "SourceArt/CP01_C/evidence/terrain_overview.png",
+        "sha256":  "CF64735BAC744B9B304CD952B898FD4F0B4563D0DCE7A06D768D9E4A032371CA"
+    },
+    {
+        "path":  "SourceArt/CP01_C/production/AETHER_CP01_C_AssetLibrary_v001.blend",
+        "sha256":  "D0510410BCB242D6FA8F9E2023D98C976D66D45BEFD0C8BE92386AC299B21229"
+    },
+    {
+        "path":  "SourceArt/CP01_C/production/AETHER_CP01_C_AssetLibrary_v002.blend",
+        "sha256":  "0DDC67122CBEA7EEC2D9F0634F64764C21BC58FFBC0D17F0788A1011425EFCC1"
+    },
+    {
+        "path":  "SourceArt/CP01_C/production/AETHER_CP01_C_working_001.blend",
+        "sha256":  "BA6A5224731EAD607F2C29065BE263CAE01DACBE1A77460F0AD725786E320F26"
+    },
+    {
+        "path":  "SourceArt/CP01_C/Review/AETHER_CP01_C_Visual_Review_ContactSheet.png",
+        "sha256":  "87C78990AE26F8AF8A44CCDA136D016E7EFEDEC5AF83D7F1CCC778DCE206D2C3"
+    },
+    {
+        "path":  "SourceArt/CP01_C/Review/atmosphere_overview.png",
+        "sha256":  "055C47F8899050557CF5DE1E46EE180275A03D25CDF80539E2D9A1712096470D"
+    },
+    {
+        "path":  "SourceArt/CP01_C/Review/exploration_overview.png",
+        "sha256":  "22C19FB420AEAB01492438FB55B42B68EC01BBAB6E75CF55CD4F3F1D4DBE1C90"
+    },
+    {
+        "path":  "SourceArt/CP01_C/Review/forest_detail_overview.png",
+        "sha256":  "FD6CD687D070A6C754026985129A6F42AFC627A8C74159944AC81536B9D6E381"
+    },
+    {
+        "path":  "SourceArt/CP01_C/Review/forest_micro_detail.png",
+        "sha256":  "9DF451CB96068FD8852B1870BF3A4488804F9A2F9E0AD1CBD4B8B8D9C0B84E63"
+    },
+    {
+        "path":  "SourceArt/CP01_C/Review/forest_overview.png",
+        "sha256":  "5DF974BD6B4FBEAF8CAED39108D7DC975402C9B2122DA1B7365EC4404AF0C6D7"
+    },
+    {
+        "path":  "SourceArt/CP01_C/Review/island_side_validation.png",
+        "sha256":  "F193DB4A0E489F3EEA501D9427135DCCCA1A5822B7B32AD9B17D2049C4CC7B63"
+    },
+    {
+        "path":  "SourceArt/CP01_C/Review/natural_overview.png",
+        "sha256":  "D9EEBD356242277572E2C7EEC8A18C33DE600FCDAB43142F7A4369AE73144E72"
+    },
+    {
+        "path":  "SourceArt/CP01_C/Review/README.md",
+        "sha256":  "779DD0872AF488BE7B507A9036D9A6C8DC23020F6F5CD4FB58DDB24577780E45"
+    },
+    {
+        "path":  "SourceArt/CP01_C/Review/review_manifest.json",
+        "sha256":  "5CBD7B9C9C10E0473E8CCFC1CA0C805C3FF83CE65C5B44CA3FE739B2A798E651"
+    },
+    {
+        "path":  "SourceArt/CP01_C/Review/sunset_composition.png",
+        "sha256":  "29CB105B288A0DE9C158C286D2655AA03DD4530750EF981563FF9528FACCDA2B"
+    },
+    {
+        "path":  "SourceArt/CP01_C/Review/terrain_modules_overview.png",
+        "sha256":  "4EA834A15DCF88D082DD19BCF0E3776FCB8B09AF819728F1AB1F9409FB8367EF"
+    },
+    {
+        "path":  "SourceArt/CP01_C/Review/terrain_overview.png",
+        "sha256":  "CF64735BAC744B9B304CD952B898FD4F0B4563D0DCE7A06D768D9E4A032371CA"
+    },
+    {
+        "path":  "SourceArt/CP01_C/Review/Details/cliff_rim_closeup.png",
+        "sha256":  "5B2A4234352165E4F8003DB61D808E928BBD9D1A5FC762A4F0CF2E1267566091"
+    },
+    {
+        "path":  "SourceArt/CP01_C/Review/Details/clouds_closeup.png",
+        "sha256":  "D30CF2E230B134D80EDEC4BBC1ABE1EDA66539EF344055849DCDCA773B767EA9"
+    },
+    {
+        "path":  "SourceArt/CP01_C/Review/Details/render_verification.json",
+        "sha256":  "2EF43B33FC3475CEE3B4441716A66763BB041AF5BE9B1B7145CEF08230CC8247"
+    },
+    {
+        "path":  "SourceArt/CP01_C/Review/Details/waterfall_closeup.png",
+        "sha256":  "6CFC0E3513042EEE9890336EDFF7D03A49ACE87ABA7B25CD74ED59BF75D9E0B0"
+    },
+    {
+        "path":  "SourceArt/CP01_C/Review/tools/make_contact_sheet.ps1",
+        "sha256":  "FA4E44F26B880690C1CA51856F8A44E45EBCDDE4D26401BF97CEB9596B011E8D"
+    },
+    {
+        "path":  "SourceArt/CP01_C/Review/tools/prepare_review.py",
+        "sha256":  "D8B5AA9D62F681A8DA2649F990C36C4F81DC43FD3F85D88242B2B657F06AAEAD"
+    },
+    {
+        "path":  "SourceArt/CP01_C/Review/tools/render_review_details.py",
+        "sha256":  "E3A8B5E1C8CAEC3037D3E6207AFCCAFDC868D737631886A38AB07EBD0C040613"
+    },
+    {
+        "path":  "SourceArt/CP01_C/Review/tools/verify_review.py",
+        "sha256":  "DEFC6C65F6A3EC275E827A0E6EC5724670F7220DAAFB19C44B73BB693708CBB2"
+    },
+    {
+        "path":  "SourceArt/CP01_C/scripts/audit_and_save.py",
+        "sha256":  "2CF03BEE2879EFC80E1F66F2A7BDD4EC7BB49B1161BBE7855581BF12BB290E88"
+    },
+    {
+        "path":  "SourceArt/CP01_C/scripts/build_library.py",
+        "sha256":  "D8973C08E6F6A0A788C472E9D3F766F0D2A41AB74C830CB8B6B1C8AD68393531"
+    },
+    {
+        "path":  "SourceArt/CP01_C/scripts/exploration_atmosphere.py",
+        "sha256":  "DE75B52A9ACF395A09398BB5661D36E472C3E699C4781E97F561A3B07A559AE9"
+    },
+    {
+        "path":  "SourceArt/CP01_C/scripts/final_art_pass.py",
+        "sha256":  "D69BC0C24C3C7B38F84C49B74825374E689875E89CE99781E4688CA3351E68A2"
+    },
+    {
+        "path":  "SourceArt/CP01_C/scripts/finish_geometry.py",
+        "sha256":  "8C1B45833749306BE7FB65BE0B07EFE3DE4660E9371411C49A78772F91C34234"
+    },
+    {
+        "path":  "SourceArt/CP01_C/scripts/forest_natural.py",
+        "sha256":  "47E391722C161FBF7022FA5F69145FBDFF2C63D14ECA7678E4A9C605737DD2E9"
+    },
+    {
+        "path":  "SourceArt/CP01_C/scripts/optimize_small_assets.py",
+        "sha256":  "D6BFABCDE1A5C6EDEA03A3CF81E9F5C1E4CE42D6A96FA16969F39E3AB743505E"
+    },
+    {
+        "path":  "SourceArt/CP01_C/scripts/presentation.py",
+        "sha256":  "580560FC29808F1FA3966163B2B063452C506BE775E3B075B708B60C72EBB9EC"
+    },
+    {
+        "path":  "SourceArt/CP01_C/scripts/refine_review.py",
+        "sha256":  "94702910454A1CB60581BEB26EEC33AC84F1047D2282A8F284F1C2B42811FD53"
+    },
+    {
+        "path":  "SourceArt/CP02_Character/CP02_A/blockout_manifest.json",
+        "sha256":  "D7D4E352DEB8321649AAF6B39072C1515A54806473998484E225C3AD43AD2C80"
+    },
+    {
+        "path":  "SourceArt/CP02_Character/CP02_A/preservation_after.json",
+        "sha256":  "E1B062B3F5285F664C6B211727191172ADE76AFAE08613D17525C2E189DA6508"
+    },
+    {
+        "path":  "SourceArt/CP02_Character/CP02_A/preservation_before.json",
+        "sha256":  "1180FC103066491A88F91E30132750928ED17C22F6659FC6DDF180F108F1BC84"
+    },
+    {
+        "path":  "SourceArt/CP02_Character/CP02_A/README.md",
+        "sha256":  "86B9DDA33DED4D368648A21F7E11B708E837DF1CE7B32DE50C938031975FDF98"
+    },
+    {
+        "path":  "SourceArt/CP02_Character/CP02_A/saved_file_verification.json",
+        "sha256":  "E72E6906D1E326A08E0A5A6D444A94678E21EC08EF2D47044E5215BB6FF4AF5D"
+    },
+    {
+        "path":  "SourceArt/CP02_Character/CP02_A/production/AETHER_CP02_A_Silhouette_working_001.blend",
+        "sha256":  "F675EA1C4F95BE2E02D0156C6E8B56ECB70B9F806BF3236638013E97DB4BF9A3"
+    },
+    {
+        "path":  "SourceArt/CP02_Character/CP02_A/production/AETHER_CP02_A_Silhouette_working_002.blend",
+        "sha256":  "07A189B7848210B35E098189ACA10F4B221E0B8A358FF65285CC3F010531C06B"
+    },
+    {
+        "path":  "SourceArt/CP02_Character/CP02_A/production/AETHER_CP02_A_YoungExplorer_Silhouette_v001.blend",
+        "sha256":  "C31C74ABF60B5DA2B98FECE75D6FDDC15F129E18C09DAED60ADEC34EA74341C1"
+    },
+    {
+        "path":  "SourceArt/CP02_Character/CP02_A/production/working_summary.json",
+        "sha256":  "8C77DF580F3970953B9FF92133044127F382C00A5ED598310CF3FB8A3D2AC61B"
+    },
+    {
+        "path":  "SourceArt/CP02_Character/CP02_A/Review/01_Front.png",
+        "sha256":  "81A824AA20127BA8D9D925B109F1F9624B9DF1382DE7FECA74A6CCE0B8F20CE9"
+    },
+    {
+        "path":  "SourceArt/CP02_Character/CP02_A/Review/02_Back.png",
+        "sha256":  "7C9C3DADB3A5028117E095AEF5270401FED47AD03C47FCFDC415719BC62E05EC"
+    },
+    {
+        "path":  "SourceArt/CP02_Character/CP02_A/Review/03_Left.png",
+        "sha256":  "7B9260076987DAB587F02E92E4EA411196C0217CB59AAA3FDDB8BCE9C2FC8511"
+    },
+    {
+        "path":  "SourceArt/CP02_Character/CP02_A/Review/04_Right.png",
+        "sha256":  "8CD07FB7EAA7D9B7204E93193E191EDFB2A2420C8326A63DD5E44F8BE99A3835"
+    },
+    {
+        "path":  "SourceArt/CP02_Character/CP02_A/Review/05_ThreeQuarter.png",
+        "sha256":  "1B6E11B5F7747FD7A979FB7E062105961DC13F5C688257B6CC74AE4C24C227F5"
+    },
+    {
+        "path":  "SourceArt/CP02_Character/CP02_A/Review/06_ReferenceAngle.png",
+        "sha256":  "9ECD015FE83654230B1A7FC4568398F22ED54BFBFAD8BD2C71A0EDEF7473E2CF"
+    },
+    {
+        "path":  "SourceArt/CP02_Character/CP02_A/Review/AETHER_CP02_A_Reference_Comparison.png",
+        "sha256":  "441B2C2413AC5FE2F1B7E54BCA2853660BB520BE253564658A9A1FE6286B3B86"
+    },
+    {
+        "path":  "SourceArt/CP02_Character/CP02_A/Review/AETHER_CP02_A_Silhouette_ContactSheet.png",
+        "sha256":  "DE098768A19FF007D11F54C8D5EBCFB16246F6CF3E1BF6FE6D83C8290884546A"
+    },
+    {
+        "path":  "SourceArt/CP02_Character/CP02_A/Review/preview_Front.png",
+        "sha256":  "E9B1EE33863257BEA8D76A8B6414BB54605B62752BC6657B850676A7157B78A9"
+    },
+    {
+        "path":  "SourceArt/CP02_Character/CP02_A/Review/preview_ThreeQuarter.png",
+        "sha256":  "F636258FA06E1BBE2C767C9872AA368305D85DB6F72A4A736852DAA3721A4542"
+    },
+    {
+        "path":  "SourceArt/CP02_Character/CP02_A/Review/refined_Front.png",
+        "sha256":  "51B5ECA17AD79B64D23E8AA48B3789ACB4B5296EE07A11E3FCD81B071A1A8D98"
+    },
+    {
+        "path":  "SourceArt/CP02_Character/CP02_A/Review/refined_ThreeQuarter.png",
+        "sha256":  "4C9934362B0C9CA91547090A0B9261043CCAF2A9967D7999FA9A0ED758EC0077"
+    },
+    {
+        "path":  "SourceArt/CP02_Character/CP02_A/scripts/build_blockout.py",
+        "sha256":  "5B8AD123871C9809A08F896CE50111F47E49D09C2750673646FB6B20563E2E18"
+    },
+    {
+        "path":  "SourceArt/CP02_Character/CP02_A/scripts/capture_review.py",
+        "sha256":  "53E7B664649D4A4DB3D151620002A75D9469627C6FC874FE371546BAF971ACF0"
+    },
+    {
+        "path":  "SourceArt/CP02_Character/CP02_A/scripts/make_review_sheets.ps1",
+        "sha256":  "7ADD144C41CF3B62A68FEFCD1D26A11C42D4A46EC8471A483010BECE8F68382C"
+    },
+    {
+        "path":  "SourceArt/CP02_Character/CP02_A/scripts/preserve_inputs.py",
+        "sha256":  "1CD57EB3F4573583A361535B1CDFD82F942CA2778441136E86ABE9369D127CC5"
+    },
+    {
+        "path":  "SourceArt/CP02_Character/CP02_A/scripts/refine_blockout.py",
+        "sha256":  "860F9F73DE5353206BE835B8C79BED9DAC51D7ABDA5FF25A17753B861CEDCF53"
+    },
+    {
+        "path":  "SourceArt/CP02_Character/CP02_A/scripts/verify_saved_blockout.py",
+        "sha256":  "D403485A48CC7172437DCF8967FC0AB015D8E12D25BD473041B37BE42BAA6CFA"
+    },
+    {
+        "path":  "SourceArt/CP02_Character/References/Aether Young Explorer Reference Sheet.png",
+        "sha256":  "2004E2939ED40CC866041CF8504C3DBAA22BD4A9315C2CAF923CD7FE62900432"
+    },
+    {
+        "path":  "SourceArt/CP02_Character/References/Young_Explorer_Reference.jpg",
+        "sha256":  "3ECE80AFCA5B92FD8126EBF848DB26AE97E43B16AA7F0B6720FB18286E4068CC"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Character/AETHER_CP03_01_YoungExplorer_v001.blend",
+        "sha256":  "14C198401048B0FC929A4760FCEA041EB4C0E250268B9AE24843458F41D47993"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Forest/AETHER_CP03_02_ForestPack_v001.blend",
+        "sha256":  "C71C8E9BE6FAE87F8164986059FEA546F634A0A334E40C17AB139FE85A2ACC35"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Forest/AE_FOR_AncientTwistedTree_v001.blend",
+        "sha256":  "9059714D426723E326DAB6902375E7A1FCAC7DEA844C7B8218CB17765E59D6D2"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Forest/AE_FOR_FallenMossyLog_v001.blend",
+        "sha256":  "86CCD815CD766A3832FD650DF11E5C0B78193954283824BFB9BB1805786965C3"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Forest/AE_FOR_FernBushCluster_v001.blend",
+        "sha256":  "733383E65BAAE9489A25E3C7AC3CC7627A9BBCA50C0AA9C9C32E28D91B356CC4"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Forest/AE_FOR_GiantRootCluster_v001.blend",
+        "sha256":  "EF7B885C5ADC5F298837BF9FFB02C5F998BA72C22B31A4F233FC46EB505E2B70"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Forest/AE_FOR_MushroomCluster_v001.blend",
+        "sha256":  "836088DC89F37348E99C9C2C183DBF6E8BE1832EE8FE460A29FC9E5B3DD9D0C3"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Forest/AE_FOR_WildflowerPatch_v001.blend",
+        "sha256":  "20B5277DA990F73347A74223F314E3BE1358B5AFAA2ABE2136DED2927AE58FCD"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Exploration/AETHER_CP03_03_ExplorationPack_v001.blend",
+        "sha256":  "9B097064CB1169C25136D1A74855511D0DAF0D5F6CFDF2EB6D1C48AF1CE66369"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Exploration/AE_EXP_ExplorerCampsite_v001.blend",
+        "sha256":  "C88E7D846644DAF1D15E89B25A34D83F4375C438E224199345DF30B6C86F2650"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Exploration/AE_EXP_RopeBridgeVariant_v001.blend",
+        "sha256":  "08862C7159285A20CFA72DF0681237C41005ED993FBA5620496E4716865273BD"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Exploration/AE_EXP_StoneSteps_v001.blend",
+        "sha256":  "AB205333878619F8E3E95FA8A3C49009924B31135D12BD35DF17FA151B959C22"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Exploration/AE_EXP_SupplyCrates_v001.blend",
+        "sha256":  "4445D2142F45627ADCEC5ECA31DCA327019701178590F6A3D2BFEE4CABDA1C6A"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Exploration/AE_EXP_WoodenLookoutPlatform_v001.blend",
+        "sha256":  "82B7011F648385DC139577D95E5F40727DADF926679B2465B65DB85A9D5AC048"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Exploration/AE_EXP_WoodenSignpost_v001.blend",
+        "sha256":  "4C2829FE6CDE08398CCF99FB89DB65905FA425E103D5EADE03865DFA48139F01"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Ruins/AETHER_CP03_04_RuinsPack_v001.blend",
+        "sha256":  "C469481561EA857A305338DFD0C268F3FE94B8D18432F33EE14121ADA6A4BB7B"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Ruins/AE_RUIN_AncientShrine_v001.blend",
+        "sha256":  "7CAF9A03AAD2DC064D5A00BA446EDC50436D652BBF892768BE95C5F2BD553BA5"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Ruins/AE_RUIN_BrokenStoneArch_v001.blend",
+        "sha256":  "27F25AFC4905B33A8A3886B4CF0A4A7D18697B6028F2C07A18E975F0CE2EA230"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Ruins/AE_RUIN_CarvedStoneMarkers_v001.blend",
+        "sha256":  "46AC7DD9B10994762ABADBDE5041CAAAF46B395ACD4DDE43086768668C7BC692"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Ruins/AE_RUIN_MossyPillars_v001.blend",
+        "sha256":  "434DB68A655081BFFD8F96CDC2C7262BACCE8DFE4A8FA5DC0D8215D2F09E9864"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Ruins/AE_RUIN_RuinedWallSections_v001.blend",
+        "sha256":  "86B2B708987C7A050082F65A6BB5B430FA49E2D64F41B37141812292DCC56316"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Ruins/AE_RUIN_StoneLanterns_v001.blend",
+        "sha256":  "B39A283E5ED817093529AF5526C0EE7C221233853A4A7F388631F902C409F14F"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Reports/baseline_hashes.json",
+        "sha256":  "09D3BA9976F8D2447A4BDECDECD0A04488A595B34D294BF7CDC93A971FC6A1F6"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Reports/CP03-00_Audit_Report.md",
+        "sha256":  "777C4471D8E591B16410CA3FD3F992A818F8C3E5363A116962B9FB3323AFAF95"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Reports/CP03-01_Character_Report.md",
+        "sha256":  "3A00D14E1F123A14FE2ECB74C0E267C74FD0E1BFB5FCD8914D06B9CFE635EF92"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Reports/CP03-01_Character_Validation.json",
+        "sha256":  "455E42EFEBA1F9E2963BFAFAD1F7C5F2E3FA06DCEF1D5FD2D57162813CAB15B1"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Reports/CP03-02_Forest_Report.md",
+        "sha256":  "D5B73BE743777A7AF11370C6767949B058BDF5118EB158C54AE0A598A03544F9"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Reports/CP03-02_Forest_Validation.json",
+        "sha256":  "C0282F01744EDFB06F20B881DC60D24BCE305EFD15AB3152CEB6A64DE06AE709"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Reports/CP03-03_Exploration_Report.md",
+        "sha256":  "26DF1BEAD9DCF85EE9C46795E2407ED4F5B9E7023A30E4E897D167300F1079C1"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Reports/CP03-03_Exploration_Validation.json",
+        "sha256":  "3798F63D3C52F9E357B745F307C4BE8BE41F27ED1C6F66D7EAB660DEC79BB857"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Reports/CP03-04_Ruins_Report.md",
+        "sha256":  "FAEBAB366BDFA1293A4178DD8232F9E333580A3D321B7B7619BD0DFB5732FE8F"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Reports/CP03-04_Ruins_Validation.json",
+        "sha256":  "B121D23D505A736E7AFF337BA0358961C14FDCB0AD335A847B3848607EDB91A1"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Reports/cp03_00_render_test.png",
+        "sha256":  "5AF46935AFF94441871D2E9786C7DBF3C9ECA069990252E4694CC5DF08BCEB94"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Reports/CP03_Final_Production_Report.md",
+        "sha256":  "3877252A78BF1CA761D1D7B544F2C35A2DC3A8B10CFA49A2D721A76FE8ACB0CE"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Review/AETHER_CP03_01_Character_Reference_Comparison.png",
+        "sha256":  "7BF7899DEECF926E6F845AA804C2ABDDD18DAF2A9C99B18704786AE6CEB5CA9D"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Review/AETHER_CP03_01_Character_Turnaround_ContactSheet.png",
+        "sha256":  "12234B0C0925F5FAE9DEB8601FE77FAF0A1AA948F13F1DA8378D3F0212586079"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Review/AETHER_CP03_02_Forest_ContactSheet.png",
+        "sha256":  "6B54BC0DA834669B57871A91C69917D9A590C903D4D0FACDA2F7BEAA6E602D07"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Review/AETHER_CP03_03_Exploration_ContactSheet.png",
+        "sha256":  "D4DDA1D38A7D3EF21FEFCDE4F24CEDBBA698209C2C0317BF4BC987B3B70756F8"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Review/AETHER_CP03_04_Ruins_ContactSheet.png",
+        "sha256":  "0E5459002A18CFEEF86EA3A677BE94DAF22E033E918C7D1B5642B8563C5FAF6D"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Review/Character/AE_CH_YoungExplorer_01_Front.png",
+        "sha256":  "E8741D23C62951C52AD9F5521CDBE6878DCA8026E7185471DD83065E6A1167BA"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Review/Character/AE_CH_YoungExplorer_02_Back.png",
+        "sha256":  "A620BACE06D6BD44EC586C64D00AA55868FB636C850B7C441B6147A8FF105647"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Review/Character/AE_CH_YoungExplorer_03_Left.png",
+        "sha256":  "BC26E52478699D339C375697672A68BA6B7AC9B11B447304DD5A677A68852436"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Review/Character/AE_CH_YoungExplorer_04_Right.png",
+        "sha256":  "8A6A9DDAB3037F4169C4DCD921A9B3B76375F6D7ADEDEBA343ADDC3621E80352"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Review/Character/AE_CH_YoungExplorer_05_ThreeQuarter.png",
+        "sha256":  "06199336FAA0CEE7AA957A2C2CBDBD69A5EE669533F5B1CF6F1CDF8425D35A1E"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Review/Character/AE_CH_YoungExplorer_06_ReferenceAngle.png",
+        "sha256":  "E3558902D364AD369E96288981C84A6F872C820C61808D8F834722E8CBF6A950"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Review/Character/AE_CH_YoungExplorer_07_RearThreeQuarter.png",
+        "sha256":  "6870878E8E51AD1F2DA34058B81FBCFDB2FB96DCB24C722F7D836F23048BC179"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Review/Exploration/AE_EXP_00_Ensemble_Overview.png",
+        "sha256":  "7DD79B6058730D2A31EEA3DB26E26BD7DC84E0F38B2E55AAFCCDA8F3383DC844"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Review/Exploration/AE_EXP_ExplorerCampsite.png",
+        "sha256":  "7CE430E9DDE8C02228188CEEDD8F2C7112B58F78010A2B2B4BB958ED37C87C1A"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Review/Exploration/AE_EXP_RopeBridgeVariant.png",
+        "sha256":  "3255B81444BF78851594C012F1C92ED0322B0B99ACDB8EDBB2FA288083EA3D32"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Review/Exploration/AE_EXP_StoneSteps.png",
+        "sha256":  "92C04539AF7CD558CF3F25D2237637101561CFD5D426C6419AF4853685F86E6D"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Review/Exploration/AE_EXP_SupplyCrates.png",
+        "sha256":  "D8397632FCFB61C3217DFF132E19776420711CAF86DA12A5C9A8FABAC5C1EDE5"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Review/Exploration/AE_EXP_WoodenLookoutPlatform.png",
+        "sha256":  "735A9BEA603D4443A1326602F9A526A46D5DC2A4C9023D8E77D9CBF606EAC953"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Review/Exploration/AE_EXP_WoodenSignpost.png",
+        "sha256":  "5B0B59A9A522A6A1C743BAD8AD9C88686C88519332E2DE828E9BB56D92A1E4E8"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Review/Forest/AE_FOR_00_Ensemble_Overview.png",
+        "sha256":  "87EF68CA83AD6F428311B551DC4A632B685E9FCDE26EA3E836CFE45F25171439"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Review/Forest/AE_FOR_AncientTwistedTree.png",
+        "sha256":  "24CAB350900AB8BE951E357A7E80F9FF8FA796D01A2B3426990268010E47A5D2"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Review/Forest/AE_FOR_FallenMossyLog.png",
+        "sha256":  "44DEC3E650AB4EFEDC67915B122634BCE0AD08D79259D7BEBE3FCD7C25B91BD8"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Review/Forest/AE_FOR_FernBushCluster.png",
+        "sha256":  "CA41F2BAFD00EC2BBD4459A2BA8D9A9BCEBF826235FA388CDDCC7B47C970DDDC"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Review/Forest/AE_FOR_GiantRootCluster.png",
+        "sha256":  "112217900ADA75A7582DC6BEA369FE0A12AAEC0B19334607FD4D2D62BF7FF1CE"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Review/Forest/AE_FOR_MushroomCluster.png",
+        "sha256":  "3B9E178391D0F1DF1E258E218CAEA199FFEA4BAF7B27A4F2D7A2FBC73FCE6490"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Review/Forest/AE_FOR_WildflowerPatch.png",
+        "sha256":  "15503BD0EA48378756AD90D4B9FDB434D7EED93E61D98BCA608CED474B0F3161"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Review/Ruins/AE_RUIN_00_Ensemble_Overview.png",
+        "sha256":  "CB0C65A9F548102F9E6B8332A13196C39FA61F8B7CF5EAB6C5AA43FD1CD7D71E"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Review/Ruins/AE_RUIN_AncientShrine.png",
+        "sha256":  "409A22CCEF56A38D37B741A134760890E23523D0766EABE99AA1E19A063F03A3"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Review/Ruins/AE_RUIN_BrokenStoneArch.png",
+        "sha256":  "9EE6AB90B5EB68B5FBC4016D9DD3009DE7E37259505B470C134F91EB3763D491"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Review/Ruins/AE_RUIN_CarvedStoneMarkers.png",
+        "sha256":  "5BED2FF1E794E00CAC8052BDFA66214BDA7ADFD8993DB221AA2381D73EFBF5AB"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Review/Ruins/AE_RUIN_MossyPillars.png",
+        "sha256":  "5A286EB8ACE30798E96B2967966690F7BCBA11EE36EC886E5E2BE07700B7E7EB"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Review/Ruins/AE_RUIN_RuinedWallSections.png",
+        "sha256":  "2E5412CF52D34821B25259AE0D60E6223B2199B0A5AE55AEC5CA91CAB3721B99"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Review/Ruins/AE_RUIN_StoneLanterns.png",
+        "sha256":  "DC2E66EB46C7D118563D9A5B042D01E4F150FDAF171A7C22D15A54F4A0784E6E"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Scripts/ae_common.py",
+        "sha256":  "B65E026A3E27D9F9FF76CB055B3EA3C6B6C9374A94E8418BBA1E379D1540C8CA"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Scripts/cp03_01_build_character.py",
+        "sha256":  "5232A01E2B5A6642B60DB272C84A6D17BB55A6E8CF926471B6173EC6ACBDF853"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Scripts/cp03_01_verify_and_render.py",
+        "sha256":  "7A6F248A51F2B06AA5317852FF6DB68CBFAE37767A811C91905391A5782EE703"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Scripts/cp03_02_build_forest.py",
+        "sha256":  "31308FC7E0A2A577F8E5B3A3AC778487C39D3417AD89C29E4A3DA952709772A1"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Scripts/cp03_02_verify_and_render.py",
+        "sha256":  "18A249951527397B67816DC8941E32EDE91B3A983C54554E6D51562CC26952FB"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Scripts/cp03_03_build_exploration.py",
+        "sha256":  "4C2CC5FDCF0431BCF872E455C32978FD3F71747B2D0766F6466990F0CFCE2742"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Scripts/cp03_03_verify_and_render.py",
+        "sha256":  "9C1276F11D6CF83696474F19C510B74BA9448CE9838A3AEF4E8CBAE2D4AE4F41"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Scripts/cp03_04_build_ruins.py",
+        "sha256":  "27E151D2A3C8C762553F48D1D24D2E748A0AE87214BDA762EFDAF809E849E417"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Scripts/cp03_04_verify_and_render.py",
+        "sha256":  "93B969811F7840EE54E6E82DAEC40FF005592DB4A42E6558C1DC3A336BE757B5"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Scripts/make_cp03_01_sheets.ps1",
+        "sha256":  "D679DEB05829AA5B51280872D53065C5B772BC256C94550432706E069D75DF2F"
+    },
+    {
+        "path":  "SourceArt/CP03_Opus_Expansion/Scripts/make_pack_sheet.ps1",
+        "sha256":  "A3F44DD82AA89C357DAD68266869C5F92B72BAFD200A276658CA87F78FB82911"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Production/AE_CRE_EmberFox_v001.blend",
+        "sha256":  "24A413C0EA57578E8A4EDA1423B302A17FA5465C19F3040A63BD539F42970BBD"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Production/AE_CRE_EmberFox_v001.blend1",
+        "sha256":  "F0582B2C307FA21B87C615E4304F254D3DDE88D2EDA39D8E7E63832BD61E3D3A"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Production/AE_CRE_MoonMoth_v001.blend",
+        "sha256":  "654F05C6D41934E1496A99E351E8FA4734F6F0F0B1E1CFA331FF4F3FC819EA70"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Production/AE_CRE_MoonMoth_v001.blend1",
+        "sha256":  "CDE24494E48034B4C741E070B179C2FBE841E9759F0036F86C20A147CA6E914F"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Production/AE_CRE_MossbackTurtle_v001.blend",
+        "sha256":  "53451A065699C2D96DEF137EEE8B09C31799FA8587904B86EA6E0469C08CD907"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Production/AE_CRE_MossbackTurtle_v001.blend1",
+        "sha256":  "0FE4609968999FD1464F92409BD02A0748B47DEEADD3ABACC0FA305C9BAF6DAA"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Production/AE_CRE_MossDeer_v001.blend",
+        "sha256":  "BFF58231E4E1A9F12A1C73E8F39CEEA0E048D37A16965E1B8B23406940D9B1F0"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Production/AE_CRE_MossDeer_v001.blend1",
+        "sha256":  "1B2E07D351822B908A7181C0F9F9E2F3715AB1E1C90CA35B456FE8E48FAC0ED7"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Production/AE_CRE_Puffling_v001.blend",
+        "sha256":  "76F7FB70D9E6A89AEE348075D6B390D278B8AF03DEC1793B217AEEADE1581886"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Production/AE_CRE_Puffling_v001.blend1",
+        "sha256":  "1722C6DDE49C25142075137E25279352CF806694C8D3E4C12EF9B902586E75C4"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Production/AE_CRE_SkyJelly_v001.blend",
+        "sha256":  "D3CE652E5AC4B5A70966ADBEBCF50247FDAB1D43DD0564A9A1C47C19D5B127C5"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Production/AE_CRE_SkyJelly_v001.blend1",
+        "sha256":  "F3B12AFB0AFC1FCEAF2DC802525FFA1E31E32EA6BF4C57DA894F94FC0E2A4C75"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/References/AETHER_CP04_Creature_Reference.png",
+        "sha256":  "9C3295C4B20B042E87668A3AAE205A20A3590EB3CDF0F030AE5D1E243DF5A389"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Reports/baseline_hashes.json",
+        "sha256":  "9588634E8C654689C04A4AA5675A23A21814FEE1B82A4B16E5CFFE910206CA27"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Reports/CP04-00_Audit_Report.md",
+        "sha256":  "51E16BDE473B70429B20849F01C96918177DF9659946B5752E6A745690C38D25"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Reports/CP04-01_MossDeer_Validation.json",
+        "sha256":  "E3D8B9FE408B58ED9695897AF993280FA58EDEF03ADC1145B1CE1FC8F70DBA76"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Reports/CP04-02_Puffling_Validation.json",
+        "sha256":  "9857F803A21E6818E6ED3D064D7203ECF0790BE95354B5C90296ACE529CAFFA1"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Reports/CP04-03_EmberFox_Validation.json",
+        "sha256":  "BF4615FCF6990553097AC5E82E8F6A663E9E64C84F78648C7B916058E8D47327"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Reports/CP04-04_MossbackTurtle_Validation.json",
+        "sha256":  "4391F18E358E314079E065DE329990A0A07C2562904431D950525EC06F5C6B3E"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Reports/CP04-05_MoonMoth_Validation.json",
+        "sha256":  "2115D75C7C7616A7F69DCE292378B2CF61C34D3350A123760E1D34A90181A882"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Reports/CP04-06_SkyJelly_Validation.json",
+        "sha256":  "E4FC2F9159AEF9424A54941FBE0EAA7460C24FADAB3688D9043DF306555F2C08"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Reports/CP04-07_Final_Validation.json",
+        "sha256":  "32FB452A2B89C505B4520577ACD142C7D606202841005C633B60E03BAA852217"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Reports/CP04_Final_Creature_Report.md",
+        "sha256":  "C94ADB3BC807BDBB9BD7F63F7A98EFB9848D341918DCD9BE6BB95F5EFA1EE349"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AETHER_CP04_01_MossDeer_Turnaround.png",
+        "sha256":  "5E039419216E2F25918A7B7EDA0B9DB5AD94C5275F0A0328436E4A8794154584"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AETHER_CP04_02_Puffling_Turnaround.png",
+        "sha256":  "38824ADB86C3F1ED0F34E3418A1F6E49114F1128070A85B2EC280006D08FA072"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AETHER_CP04_03_EmberFox_Turnaround.png",
+        "sha256":  "83BDEADBD373D7398D3912D669C75C3B89A93D3F7FEA07ABF47C672F8FE00BAE"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AETHER_CP04_04_MossbackTurtle_Turnaround.png",
+        "sha256":  "949B927ACF5491E123946F3C4591CF6ABA403DF490B22EDBE84A053977660C44"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AETHER_CP04_05_MoonMoth_Turnaround.png",
+        "sha256":  "FBCE1B918A2DFCB45518959CE7AF8116713195A4CF89F677D85333940A84181B"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AETHER_CP04_06_SkyJelly_Turnaround.png",
+        "sha256":  "C97C5FE493D5DCF0CA506052B44CD55F33806693D9DE56968459437DE00769FD"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AETHER_CP04_AllCreatures_Gallery.png",
+        "sha256":  "6C66BD18C8495586A9BE64912371D8EC3745DB476B02A3E03DB26779B27F5A19"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_EmberFox/AE_CRE_EmberFox_01_Front.png",
+        "sha256":  "A03B45CFFDCAE413B06223F64AFB7FE7D5D6A3322E5489AA1067E1E4BEEB8CBE"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_EmberFox/AE_CRE_EmberFox_02_ThreeQuarterFront.png",
+        "sha256":  "D1D2A07C39F8524BF253F2EEFE382EA5B0E3EEB9248F666B79D7682FC37635FA"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_EmberFox/AE_CRE_EmberFox_03_Side.png",
+        "sha256":  "C98F2211BD7228D8B30D528CEE64E3AE22823AB118931FA1AA685F72221793B7"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_EmberFox/AE_CRE_EmberFox_04_ThreeQuarterBack.png",
+        "sha256":  "1BC19479FA1096D8AE8B70E7DA7D3AF023B2C02DE9B89EC415B52B671C22F2C9"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_EmberFox/AE_CRE_EmberFox_05_Back.png",
+        "sha256":  "B9C6ACA75B213FA7C827F0A8A7CE35AE566E5F62A01CB560747DB649A4285E0F"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_EmberFox/AE_CRE_EmberFox_06_HeroAngle.png",
+        "sha256":  "5A9866F6C868AA46C8B87FF26B2B653704034C455554769CCCB1A0C0D52C4FC1"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_MoonMoth/AE_CRE_MoonMoth_01_Front.png",
+        "sha256":  "4FCB39A643E8F74066FD44B2BD79C2C56E7FC8B2CA472149E75D4CE8BEDBBA24"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_MoonMoth/AE_CRE_MoonMoth_02_ThreeQuarterFront.png",
+        "sha256":  "5DEE4A7AAC46DD21E6CCCA6CC7A4E13E3E1F7359FA5D8FAE5DE62381340220C0"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_MoonMoth/AE_CRE_MoonMoth_03_Side.png",
+        "sha256":  "BAAA93261C5C7FA48469F8214397B25D0C03546595960961D676CDC601FCD02B"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_MoonMoth/AE_CRE_MoonMoth_04_ThreeQuarterBack.png",
+        "sha256":  "9E1216A652975A856FBE416BDB4DDC08DF92D39C1275A8FDCABAC4362185FE45"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_MoonMoth/AE_CRE_MoonMoth_05_Back.png",
+        "sha256":  "EDFB9ABC0576AD6F08A1B8FAE144B5F72D7496111F5829EA1F7225041BA72316"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_MoonMoth/AE_CRE_MoonMoth_06_HeroAngle.png",
+        "sha256":  "3851187A430D60E243736D252EB8FF89564E8056FBA54E78CE4855545A2891C0"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_MossbackTurtle/AE_CRE_MossbackTurtle_01_Front.png",
+        "sha256":  "E1A647EC92DA5DE24301146F090780CB065043B843366786A55877F92CA20AF5"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_MossbackTurtle/AE_CRE_MossbackTurtle_02_ThreeQuarterFront.png",
+        "sha256":  "C219DB63111CDCEA4751B600D4D589B79A4552742C6BF0E0AD130373878C71DB"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_MossbackTurtle/AE_CRE_MossbackTurtle_03_Side.png",
+        "sha256":  "64986FF6AC9C75C2192C572A85AB019DD6C5FED0151417D7DD41B954DDF3CB98"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_MossbackTurtle/AE_CRE_MossbackTurtle_04_ThreeQuarterBack.png",
+        "sha256":  "8E9A6E7955BB5841682196169AE391F5D40C049DCEEA433CBC449E650CE66216"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_MossbackTurtle/AE_CRE_MossbackTurtle_05_Back.png",
+        "sha256":  "17E24A4DAAE04CB81398EA9A62C65FFDAEA6194DBEAFEF2E5B8FE49F43FEB824"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_MossbackTurtle/AE_CRE_MossbackTurtle_06_HeroAngle.png",
+        "sha256":  "117433830E769558C1C08EEB78FEF63AC26F79544BE609D68D3E6C9B98737180"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_MossDeer/AE_CRE_MossDeer_01_Front.png",
+        "sha256":  "534871AF74DBE9891D8788CF9C252C918FB839AFB299B79D6255C21111C168D3"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_MossDeer/AE_CRE_MossDeer_02_ThreeQuarterFront.png",
+        "sha256":  "12637328A65346298F489B65AA2A20720756DC9CAFF9A32A75422F22D6E266FD"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_MossDeer/AE_CRE_MossDeer_03_Side.png",
+        "sha256":  "DF64950E4FC3984AF1AE68572FEAAF465C93488A3DF9C30D07DF31CB3572FC74"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_MossDeer/AE_CRE_MossDeer_04_ThreeQuarterBack.png",
+        "sha256":  "2AAE6A0464A04F84A9770B2C160D0FE26D4E22E235B6CF312FBDCCEE08A02373"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_MossDeer/AE_CRE_MossDeer_05_Back.png",
+        "sha256":  "B1ACC37DA06E573478FF54C23D32A35D79A5668073FA5087427A04B5088397BF"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_MossDeer/AE_CRE_MossDeer_06_HeroAngle.png",
+        "sha256":  "2FE04C4E2DE236845F877B4D39B5803C64B78642C8E172E98FDCF4470A8088DD"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_Puffling/AE_CRE_Puffling_01_Front.png",
+        "sha256":  "39B3181CF12CBBB119CB2ABC5F0A4BD262ED4878DC71A1FD3EAD9756D4B01BEB"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_Puffling/AE_CRE_Puffling_02_ThreeQuarterFront.png",
+        "sha256":  "463787653E2CE842C45DB59426DA9EAFCF413799C77AAF55ECBE17723273488C"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_Puffling/AE_CRE_Puffling_03_Side.png",
+        "sha256":  "B5EDC12BACC144E3A61EA527872DD994DAD81EA854A8C02AA3D6EAD74C87E429"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_Puffling/AE_CRE_Puffling_04_ThreeQuarterBack.png",
+        "sha256":  "7C3A512C6F590833CAA266C4C0EC512D6DF641F3CAAF4FBCEE04C371BD7522B2"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_Puffling/AE_CRE_Puffling_05_Back.png",
+        "sha256":  "EE322B2497AF5C20E68E824AB1D4B1C16CD0A917611C47B2AB85EB147AE8F212"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_Puffling/AE_CRE_Puffling_06_HeroAngle.png",
+        "sha256":  "DBB10F89090CED7CC8CF1EB01549E047639949590D2206A43823ABEEC16D76BA"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_SkyJelly/AE_CRE_SkyJelly_01_Front.png",
+        "sha256":  "9922D62024DEFD2BDF04647B94F7478B531518E4E7035C3886494C064E4B6707"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_SkyJelly/AE_CRE_SkyJelly_02_ThreeQuarterFront.png",
+        "sha256":  "8668D8E619EA9BB376FCF864EF692488679255DB0BE15B6FA27F7565FE1E4BD9"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_SkyJelly/AE_CRE_SkyJelly_03_Side.png",
+        "sha256":  "D2E7BB09C2D1DCADAB8CE3660E04699FF9ABA95935AB40E133E813E00249DCFA"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_SkyJelly/AE_CRE_SkyJelly_04_ThreeQuarterBack.png",
+        "sha256":  "59E566430BF89002DCE48838D6EA5A16E822EF936B0237D66F5D18F647173C0F"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_SkyJelly/AE_CRE_SkyJelly_05_Back.png",
+        "sha256":  "5192AE9A8FAF27C8D8D764B280C8AE22DFBBBC3B9B7D5538E6446C69EAD9F7F4"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/AE_CRE_SkyJelly/AE_CRE_SkyJelly_06_HeroAngle.png",
+        "sha256":  "AB2B6A2E830520B7C52E03181C0ED5BD7EF936A481D092FB50797C20AA863F5A"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/ref_crops/Hero_01_MossDeer.png",
+        "sha256":  "FAEF41B150BF53255DEFD8807886CEB4E898D1B3F682548BBA9C1FF4686539BB"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/ref_crops/Hero_02_Puffling.png",
+        "sha256":  "8604A198AB44493B41CA03EB5075BC9940A40FF48E49CB55F9AD5AC4EEA24523"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/ref_crops/Hero_03_EmberFox.png",
+        "sha256":  "592D0DBCEE913FC507823700D0DFDF37E7F192E2C1B85B1C7563321288AA7D63"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/ref_crops/Hero_04_MossbackTurtle.png",
+        "sha256":  "5CB70E5CA58BC7C8DDCAD65CC8939E6CB35B30DCDB8FC142FC19326E5AD65CA2"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/ref_crops/Hero_05_MoonMoth.png",
+        "sha256":  "C30B195A3F9EFA63B5DBCCEC5AC905C8F6A59BF14D4F347A88A229ED72D40E83"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/ref_crops/Hero_06_SkyJelly.png",
+        "sha256":  "795583D93D392E1F85D0BEA78EE211A4EC6526A36CCB3B9867D6B87087C8B323"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/ref_crops/Ref_01_MossDeer.png",
+        "sha256":  "756AED1FD3B9E353E9EC111FB9D6071F13DF40F7C6812D23FFDCAA07311101C9"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/ref_crops/Ref_02_Puffling.png",
+        "sha256":  "1F6A8EE7915A29BC674E7555FB4F291C4108E7BA9FF0F46D06E9CFF83E73300F"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/ref_crops/Ref_03_EmberFox.png",
+        "sha256":  "5967E6C76900DAC214BA001BB6C6DE6FB96975D2EED2368CA6B89C7E88015A76"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/ref_crops/Ref_04_MossbackTurtle.png",
+        "sha256":  "8D3B9849307CE661CB3937B0FE494C9C13DEB6F77D9EC102B27302FD30B95E39"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/ref_crops/Ref_05_MoonMoth.png",
+        "sha256":  "72E9D4BB61DB2BEAF311FC63E45E7DA964F19EB332A518A61221110D6DE5D605"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Review/ref_crops/Ref_06_SkyJelly.png",
+        "sha256":  "37D2E9E4AE5CA942B3FAEDBBF6D6EB91CBD03338DF5E149969FAE0ECDDBF1DBD"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Scripts/ae_cre_common.py",
+        "sha256":  "8F84EACDE73BF6EB09B2FBE04737D34AC2386B277A7BDF7B9F104C774480A76D"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Scripts/cp04_01_build_moss_deer.py",
+        "sha256":  "E3270B0A905FE8BB624BB5344FE69CC3B5DE342758D418A32CC81E6219392149"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Scripts/cp04_02_build_puffling.py",
+        "sha256":  "0ACCBED300E716C76FC49A769E4A6424DF28063CDD559EC26120706437F90A3F"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Scripts/cp04_03_build_ember_fox.py",
+        "sha256":  "22DC2B029DFA4BEC53E59BE94CC9280AC1F1FF8A47210EA6909E4C5754F75A30"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Scripts/cp04_04_build_mossback_turtle.py",
+        "sha256":  "B94E80164B4B396C38A2F903B810BDBDD5B88DBA1BB242A931EFA7FABFB44A03"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Scripts/cp04_05_build_moon_moth.py",
+        "sha256":  "619288AF2A3145DCEE8BCB25E63411FBAB920976669E0E852904E9218557B5F3"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Scripts/cp04_06_build_sky_jelly.py",
+        "sha256":  "147C21EC58FE940DAFAC4553FFD1CCC4D9ED72BBEAE7216469573DE32F469A7E"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Scripts/cp04_07_final_audit.py",
+        "sha256":  "87B3A881EA3C3769F0D449640A355D71439D7404C00DCDA0760B4F34DEFD0F98"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Scripts/make_cp04_gallery.ps1",
+        "sha256":  "E5FB7C622FF014A691AABCBF4352A22C5BA442EE7D76662A050ABF5E7799FB6B"
+    },
+    {
+        "path":  "SourceArt/CP04_Creatures/Scripts/make_creature_sheet.ps1",
+        "sha256":  "DAF40519875A985121457C07B43997576B4E3EFA8984ABB5969A087D1FF6BAA5"
+    }
+]

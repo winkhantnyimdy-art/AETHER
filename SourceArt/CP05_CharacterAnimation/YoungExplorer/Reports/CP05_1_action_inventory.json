@@ -1,0 +1,90 @@
+{
+ "revision": "CP05.1",
+ "fps": 24,
+ "actions": [
+  {
+   "name": "YE_Idle",
+   "frame_start": 1,
+   "frame_end": 48,
+   "baked_end_keyframe": 49,
+   "duration_frames": 48,
+   "fps": 24,
+   "duration_seconds": 2.0,
+   "looping": true,
+   "fake_user": true,
+   "description": "CP05.1 Polished: subtle breathing, contrapposto weight shift, satchel-clearing arm lag"
+  },
+  {
+   "name": "YE_Walk",
+   "frame_start": 1,
+   "frame_end": 24,
+   "baked_end_keyframe": 25,
+   "duration_frames": 24,
+   "fps": 24,
+   "duration_seconds": 1.0,
+   "looping": true,
+   "fake_user": true,
+   "description": "CP05.1 Polished: 3-link phase-lagged arm pendulum, contrapposto torso, zero satchel clipping"
+  },
+  {
+   "name": "YE_Run",
+   "frame_start": 1,
+   "frame_end": 16,
+   "baked_end_keyframe": 17,
+   "duration_frames": 16,
+   "fps": 24,
+   "duration_seconds": 0.667,
+   "looping": true,
+   "fake_user": true,
+   "description": "CP05.1 Polished: stronger coherent torso wave, snappy knee drive & heel kick, crisp flight phase"
+  },
+  {
+   "name": "YE_Jump_Start",
+   "frame_start": 1,
+   "frame_end": 10,
+   "baked_end_keyframe": 10,
+   "duration_frames": 10,
+   "fps": 24,
+   "duration_seconds": 0.417,
+   "looping": false,
+   "fake_user": true,
+   "description": "CP05.1 Polished: athletic anticipation crouch with forward gaze + explosive launch to Airborne"
+  },
+  {
+   "name": "YE_Jump_Airborne",
+   "frame_start": 1,
+   "frame_end": 16,
+   "baked_end_keyframe": 17,
+   "duration_frames": 16,
+   "fps": 24,
+   "duration_seconds": 0.667,
+   "looping": true,
+   "fake_user": true,
+   "description": "CP05.1 Polished: ascending apex soar \u2014 upward gaze, forward-reaching arms, high asymmetric knee tuck"
+  },
+  {
+   "name": "YE_Fall_Loop",
+   "frame_start": 1,
+   "frame_end": 20,
+   "baked_end_keyframe": 21,
+   "duration_frames": 20,
+   "fps": 24,
+   "duration_seconds": 0.833,
+   "looping": true,
+   "fake_user": true,
+   "description": "CP05.1 Polished: parachute descent \u2014 downward spotting gaze, wide swept-back wing arms, air-pedal legs"
+  },
+  {
+   "name": "YE_Jump_Land",
+   "frame_start": 1,
+   "frame_end": 12,
+   "baked_end_keyframe": 12,
+   "duration_frames": 12,
+   "fps": 24,
+   "duration_seconds": 0.5,
+   "looping": false,
+   "fake_user": true,
+   "description": "CP05.1 Polished: grounded leg/hip impact cushion with counter-stabilized head gaze & smooth settle"
+  }
+ ]
+}

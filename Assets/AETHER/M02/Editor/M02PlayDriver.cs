@@ -1,0 +1,226 @@
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using Aether.M01;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.LowLevel;
+using UnityEngine.SceneManagement;
+
+namespace Aether.M02.Editor
+{
+    /// <summary>Opt-in live-editor observation driver. Never active during ordinary play.
+    /// Input goes through real Input System devices/actions; navigation never moves the transform.
+    /// Explicit teleport is reserved for isolated collision probes, not route traversal.</summary>
+    [InitializeOnLoad]
+    public static class M02PlayDriver
+    {
+        private const string ActiveKey="AETHER.M02.DriverActive";
+        private const string SceneKey="AETHER.M02.DriverScene";
+        private static readonly string Root=Path.GetFullPath("Logs/M02");
+        [Serializable] public sealed class Command
+        {
+            public string op,keys,tag,file; public float seconds,x,y,z,dx,dy,yaw;
+        }
+        [Serializable] public sealed class Batch {public Command[] commands;}
+        private static readonly Queue<Command> Queue=new Queue<Command>();
+        private static readonly List<InputDevice> Disabled=new List<InputDevice>();
+        private static Keyboard keyboard;
+        private static Mouse mouse;
+        private static Command running;
+        private static double end,idleSince;
+        private static int lastFrame=-1,frames,jumps,landings,overlaps;
+        private static float maxSpeed,minY=float.PositiveInfinity,maxY=float.NegativeInfinity;
+        private static bool wasGrounded;
+        private static double sampleStart;
+        private static M01PlayerController player;
+        private static M01OrbitCamera orbit;
+        private static M01Input input;
+        private static string keysHeld="";
+
+        static M02PlayDriver()
+        {
+            EditorApplication.update+=Update;
+            EditorApplication.playModeStateChanged+=StateChanged;
+            AssemblyReloadEvents.beforeAssemblyReload+=Cleanup;
+            EditorApplication.quitting+=Cleanup;
+        }
+        public static void RunSession()=>Start(M02SceneBuilder.ScenePath);
+        public static void RunM01Session()=>Start("Assets/AETHER/M01/Scenes/M01_PlayableIsland.unity");
+        private static void Start(string path)
+        {
+            if(EditorApplication.isPlaying) throw new InvalidOperationException("Stop play before starting a driver session.");
+            Directory.CreateDirectory(Root+"/inbox");Directory.CreateDirectory(Root+"/processed");Directory.CreateDirectory(Root+"/shots");
+            SessionState.SetString(SceneKey,path);SessionState.SetBool(ActiveKey,true);
+            EditorSceneManager.OpenScene(path,OpenSceneMode.Single);
+            EditorApplication.delayCall+=()=>{Focus();EditorApplication.EnterPlaymode();};
+        }
+        private static void StateChanged(PlayModeStateChange state)
+        {
+            if(state==PlayModeStateChange.ExitingPlayMode) Cleanup();
+            if(state==PlayModeStateChange.EnteredEditMode && SessionState.GetBool(ActiveKey,false))
+            {
+                SessionState.SetBool(ActiveKey,false);
+                Log("Driver stopped in edit mode; scene was not saved from play.");
+                string next=SessionState.GetString("AETHER.M02.NextScene","");
+                SessionState.SetString("AETHER.M02.NextScene","");
+                if(!string.IsNullOrEmpty(next))EditorApplication.delayCall+=()=>Start(next);
+            }
+        }
+        private static void Focus()
+        {
+            EditorApplication.ExecuteMenuItem("Window/General/Game");
+            var type=typeof(UnityEditor.Editor).Assembly.GetType("UnityEditor.GameView");
+            if(type!=null) EditorWindow.GetWindow(type).Focus();
+        }
+        private static void Setup()
+        {
+            if(SceneManager.GetActiveScene().path!=SessionState.GetString(SceneKey,"")) throw new InvalidOperationException("Wrong driver scene.");
+            player=UnityEngine.Object.FindFirstObjectByType<M01PlayerController>();
+            orbit=UnityEngine.Object.FindFirstObjectByType<M01OrbitCamera>();
+            input=UnityEngine.Object.FindFirstObjectByType<M01Input>();
+            if(player==null||orbit==null||input==null) throw new InvalidOperationException("Missing live gameplay components.");
+            foreach(var device in InputSystem.devices.ToArray())
+                if((device is Keyboard || device is Mouse) && device.enabled){Disabled.Add(device);InputSystem.DisableDevice(device);}
+            keyboard=InputSystem.AddDevice<Keyboard>("M02ObservationKeyboard");
+            mouse=InputSystem.AddDevice<Mouse>("M02ObservationMouse");
+            Focus();Cursor.lockState=CursorLockMode.Locked;Cursor.visible=false;
+            sampleStart=Time.realtimeSinceStartupAsDouble;idleSince=sampleStart;wasGrounded=player.Grounded;
+            Log("LIVE START scene="+SceneManager.GetActiveScene().path+" focus="+Application.isFocused);
+        }
+        private static void Update()
+        {
+            if(!SessionState.GetBool(ActiveKey,false)||!EditorApplication.isPlaying||EditorApplication.isCompiling) return;
+            try
+            {
+                if(keyboard==null){if(Time.frameCount<10)return;Setup();}
+                if(lastFrame==Time.frameCount)return;lastFrame=Time.frameCount;
+                frames++;maxSpeed=Mathf.Max(maxSpeed,player.HorizontalSpeed);
+                minY=Mathf.Min(minY,player.transform.position.y);maxY=Mathf.Max(maxY,player.transform.position.y);
+                if(wasGrounded&&!player.Grounded&&player.VerticalSpeed>1)jumps++;
+                if(!wasGrounded&&player.Grounded)landings++;
+                wasGrounded=player.Grounded;
+                if(Physics.CheckSphere(orbit.transform.position,.25f,Physics.DefaultRaycastLayers,QueryTriggerInteraction.Ignore))overlaps++;
+                double now=Time.realtimeSinceStartupAsDouble;
+                if(running!=null)
+                {
+                    if(running.op=="goto")
+                    {
+                        Vector3 delta=new Vector3(running.x-player.transform.position.x,0,running.z-player.transform.position.z);
+                        if(delta.magnitude<.22f){Log("WAYPOINT reached "+running.tag+" "+player.transform.position.ToString("F3"));SetKeys("");running=null;end=now+.3;return;}
+                        if(now>=end){Log("WAYPOINT TIMEOUT "+running.tag+" "+player.transform.position.ToString("F3"));SetKeys("");running=null;end=now+.3;return;}
+                        Vector3 f=orbit.transform.forward;f.y=0;f.Normalize();Vector3 r=orbit.transform.right;r.y=0;r.Normalize();
+                        float fw=Vector3.Dot(delta.normalized,f),right=Vector3.Dot(delta.normalized,r);
+                        var keys=new List<string>();
+                        if(fw>.28f)keys.Add("w");if(fw<-.28f)keys.Add("s");
+                        if(right>.28f)keys.Add("d");if(right<-.28f)keys.Add("a");
+                        SetKeys(string.Join("+",keys));return;
+                    }
+                    if(now<end)return;
+                    SetKeys("");running=null;end=now+.3;return;
+                }
+                if(now<end)return;
+                if(Queue.Count==0)
+                {
+                    var files=Directory.GetFiles(Root+"/inbox","*.json");Array.Sort(files,StringComparer.Ordinal);
+                    foreach(string path in files)
+                    {
+                        var batch=JsonUtility.FromJson<Batch>(File.ReadAllText(path));
+                        if(batch?.commands==null)throw new InvalidDataException("Expected commands array: "+path);
+                        foreach(var command in batch.commands)Queue.Enqueue(command);
+                        File.Move(path,Root+"/processed/"+DateTime.UtcNow.ToString("HHmmssfff")+"-"+Path.GetFileName(path));
+                    }
+                    if(Queue.Count==0){if(now-idleSince>900){Log("Idle timeout");Cleanup();SessionState.SetBool(ActiveKey,false);}return;}
+                }
+                idleSince=now;Execute(Queue.Dequeue(),now);
+            }
+            catch(Exception ex){Log("DRIVER ERROR "+ex);Cleanup();SessionState.SetBool(ActiveKey,false);}
+        }
+        private static void Execute(Command c,double now)
+        {
+            Log("COMMAND "+JsonUtility.ToJson(c));
+            switch(c.op)
+            {
+                case "hold":SetKeys(c.keys??"");running=c;end=now+Math.Max(.02,c.seconds);break;
+                case "wait":running=c;end=now+Math.Max(.1,c.seconds);break;
+                case "goto":running=c;end=now+(c.seconds>0?c.seconds:20);break;
+                case "focus":Focus();Cursor.lockState=CursorLockMode.Locked;Cursor.visible=false;end=now+.5;break;
+                case "look":InputSystem.QueueStateEvent(mouse,new MouseState{delta=new Vector2(c.dx,c.dy)});end=now+.4;break;
+                case "zoom":InputSystem.QueueStateEvent(mouse,new MouseState{scroll=new Vector2(0,c.dy)});end=now+.6;break;
+                case "sample":Sample(c.tag);break;
+                case "screenshot":
+                    string name=Path.GetFileName(c.file);
+                    if(string.IsNullOrEmpty(name)||File.Exists(Root+"/shots/"+name))throw new IOException("Screenshot name missing or already exists.");
+                    ScreenCapture.CaptureScreenshot(Root+"/shots/"+name);end=now+1;break;
+                case "teleport":
+                    SetKeys("");var cc=player.GetComponent<CharacterController>();cc.enabled=false;
+                    player.transform.SetPositionAndRotation(new Vector3(c.x,c.y,c.z),Quaternion.Euler(0,c.yaw,0));
+                    cc.enabled=true;Physics.SyncTransforms();orbit.SnapToTarget();end=now+.4;
+                    Log("ISOLATED PROBE teleport (not route evidence)");break;
+                case "respawn":player.Respawn();end=now+.5;break;
+                case "audit":Audit();break;
+                case "switchM01":SessionState.SetString("AETHER.M02.NextScene","Assets/AETHER/M01/Scenes/M01_PlayableIsland.unity");Cleanup();EditorApplication.ExitPlaymode();break;
+                case "switchM02":SessionState.SetString("AETHER.M02.NextScene",M02SceneBuilder.ScenePath);Cleanup();EditorApplication.ExitPlaymode();break;
+                case "exit":Cleanup();EditorApplication.ExitPlaymode();break;
+                default:throw new InvalidDataException("Unknown driver op: "+c.op);
+            }
+        }
+        private static void SetKeys(string text)
+        {
+            if(text==keysHeld)return;keysHeld=text;
+            var keys=new List<Key>();
+            foreach(string word in text.Split('+'))
+            {
+                switch(word.ToLowerInvariant())
+                {
+                    case "w":keys.Add(Key.W);break;case "s":keys.Add(Key.S);break;case "a":keys.Add(Key.A);break;case "d":keys.Add(Key.D);break;
+                    case "space":keys.Add(Key.Space);break;case "shift":keys.Add(Key.LeftShift);break;case "r":keys.Add(Key.R);break;case "escape":keys.Add(Key.Escape);break;
+                    case "":break;default:throw new InvalidDataException("Unknown key: "+word);
+                }
+            }
+            InputSystem.QueueStateEvent(keyboard,new KeyboardState(keys.ToArray()));
+        }
+        private static void Sample(string tag)
+        {
+            var route=UnityEngine.Object.FindFirstObjectByType<M02Route>();var oldRoute=UnityEngine.Object.FindFirstObjectByType<M01Route>();
+            double elapsed=Time.realtimeSinceStartupAsDouble-sampleStart;
+            Log($"SAMPLE {tag} pos={player.transform.position:F3} grounded={player.Grounded} speed={player.HorizontalSpeed:F3} vertical={player.VerticalSpeed:F3} active={input.GameplayActive} camera={orbit.ActualDistance:F3}/{orbit.RequestedDistance:F3} yaw={orbit.transform.eulerAngles.y:F1} goal={(route!=null?route.ReachedDestination:oldRoute!=null&&oldRoute.ReachedDestination)} pending={(route!=null?string.Join("|",route.PendingDiscoveries):"n/a")} renderedTris={UnityStats.triangles} draws={UnityStats.drawCalls} observedFPS={frames/Math.Max(.001,elapsed):F1} intervalMaxSpeed={maxSpeed:F3} minY={minY:F3} maxY={maxY:F3} takeoffs={jumps} landings={landings} cameraOverlapFrames={overlaps}");
+            sampleStart=Time.realtimeSinceStartupAsDouble;frames=jumps=landings=overlaps=0;maxSpeed=0;minY=float.PositiveInfinity;maxY=float.NegativeInfinity;
+        }
+        private static void Audit()
+        {
+            var lines=new List<string>();long triangles=0;int missing=0;
+            foreach(var filter in UnityEngine.Object.FindObjectsByType<MeshFilter>(FindObjectsSortMode.None))
+            {
+                if(filter.sharedMesh!=null)for(int i=0;i<filter.sharedMesh.subMeshCount;i++)triangles+=(long)filter.sharedMesh.GetIndexCount(i)/3;
+                var r=filter.GetComponent<Renderer>();if(r==null)continue;
+                if(r.sharedMaterials.Any(m=>m==null||m.shader==null||m.shader.name.Contains("Error")))missing++;
+            }
+            lines.Add($"Scene triangles (all instances, all submeshes)={triangles}; missing/error material renderers={missing}");
+            foreach(var collider in UnityEngine.Object.FindObjectsByType<Collider>(FindObjectsSortMode.None))
+                if(!collider.isTrigger)lines.Add($"COLLIDER {collider.GetType().Name} {collider.transform.root.name} bounds={collider.bounds}");
+            for(float z=3;z>=-13;z-=.25f)
+            {
+                var hits=Physics.RaycastAll(new Vector3(.5f,20,z),Vector3.down,60,Physics.DefaultRaycastLayers,QueryTriggerInteraction.Ignore);
+                Array.Sort(hits,(a,b)=>a.distance.CompareTo(b.distance));
+                lines.Add($"PATH x=.5 z={z:F2}: "+string.Join("; ",hits.Select(h=>$"{h.collider.transform.root.name} y={h.point.y:F3} n={h.normal:F2}")));
+            }
+            string path=Root+"/scene-audit-"+DateTime.UtcNow.ToString("HHmmss")+".txt";File.WriteAllLines(path,lines);Log("AUDIT "+path+" "+lines[0]);
+        }
+        private static void Cleanup()
+        {
+            if(keyboard!=null){InputSystem.QueueStateEvent(keyboard,new KeyboardState());InputSystem.RemoveDevice(keyboard);keyboard=null;}
+            if(mouse!=null){InputSystem.RemoveDevice(mouse);mouse=null;}
+            foreach(var device in Disabled)if(device.added)InputSystem.EnableDevice(device);
+            Disabled.Clear();keysHeld="";running=null;Queue.Clear();
+        }
+        private static void Log(string text)
+        {
+            Directory.CreateDirectory(Root);
+            File.AppendAllText(Root+"/play-observations.log",DateTime.UtcNow.ToString("O")+" "+text+Environment.NewLine);
+        }
+    }
+}
