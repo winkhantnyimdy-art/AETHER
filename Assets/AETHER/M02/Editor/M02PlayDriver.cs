@@ -42,6 +42,7 @@ namespace Aether.M02.Editor
         private static M01PlayerController player;
         private static M01OrbitCamera orbit;
         private static M01Input input;
+        private static Aether.M03.M03ExplorerAnimator characterBridge;
         private static string keysHeld="";
 
         static M02PlayDriver()
@@ -59,6 +60,13 @@ namespace Aether.M02.Editor
         public static void RunM025Session()
         {
             SessionState.SetString(RootKey,Path.GetFullPath("Logs/CP04/driver"));
+            SessionState.SetBool(QuitKey,true);
+            Start(M025ScenePath);
+        }
+        /// <summary>CP05 verification probe: same M025 scene, artifacts under Logs/CP05/driver.</summary>
+        public static void RunM025SessionCP05()
+        {
+            SessionState.SetString(RootKey,Path.GetFullPath("Logs/CP05/driver"));
             SessionState.SetBool(QuitKey,true);
             Start(M025ScenePath);
         }
@@ -99,6 +107,7 @@ namespace Aether.M02.Editor
             player=UnityEngine.Object.FindFirstObjectByType<M01PlayerController>();
             orbit=UnityEngine.Object.FindFirstObjectByType<M01OrbitCamera>();
             input=UnityEngine.Object.FindFirstObjectByType<M01Input>();
+            characterBridge=UnityEngine.Object.FindFirstObjectByType<Aether.M03.M03ExplorerAnimator>();
             if(player==null||orbit==null||input==null) throw new InvalidOperationException("Missing live gameplay components.");
             foreach(var device in InputSystem.devices.ToArray())
                 if((device is Keyboard || device is Mouse) && device.enabled){Disabled.Add(device);InputSystem.DisableDevice(device);}
@@ -205,7 +214,7 @@ namespace Aether.M02.Editor
         {
             var route=UnityEngine.Object.FindFirstObjectByType<M02Route>();var oldRoute=UnityEngine.Object.FindFirstObjectByType<M01Route>();
             double elapsed=Time.realtimeSinceStartupAsDouble-sampleStart;
-            Log($"SAMPLE {tag} pos={player.transform.position:F3} grounded={player.Grounded} speed={player.HorizontalSpeed:F3} vertical={player.VerticalSpeed:F3} active={input.GameplayActive} camera={orbit.ActualDistance:F3}/{orbit.RequestedDistance:F3} yaw={orbit.transform.eulerAngles.y:F1} goal={(route!=null?route.ReachedDestination:oldRoute!=null&&oldRoute.ReachedDestination)} pending={(route!=null?string.Join("|",route.PendingDiscoveries):"n/a")} renderedTris={UnityStats.triangles} vertices={UnityStats.vertices} draws={UnityStats.drawCalls} setPass={UnityStats.setPassCalls} batchedDraws={UnityStats.staticBatchedDrawCalls + UnityStats.dynamicBatchedDrawCalls + UnityStats.instancedBatchedDrawCalls} observedFPS={frames/Math.Max(.001,elapsed):F1} intervalMaxSpeed={maxSpeed:F3} minY={minY:F3} maxY={maxY:F3} takeoffs={jumps} landings={landings} cameraOverlapFrames={overlaps}");
+            Log($"SAMPLE {tag} pos={player.transform.position:F3} grounded={player.Grounded} speed={player.HorizontalSpeed:F3} vertical={player.VerticalSpeed:F3} active={input.GameplayActive} camera={orbit.ActualDistance:F3}/{orbit.RequestedDistance:F3} yaw={orbit.transform.eulerAngles.y:F1} goal={(route!=null?route.ReachedDestination:oldRoute!=null&&oldRoute.ReachedDestination)} pending={(route!=null?string.Join("|",route.PendingDiscoveries):"n/a")} renderedTris={UnityStats.triangles} vertices={UnityStats.vertices} draws={UnityStats.drawCalls} setPass={UnityStats.setPassCalls} batchedDraws={UnityStats.staticBatchedDrawCalls + UnityStats.dynamicBatchedDrawCalls + UnityStats.instancedBatchedDrawCalls} animator={(characterBridge!=null?characterBridge.DescribeState():"none")} observedFPS={frames/Math.Max(.001,elapsed):F1} intervalMaxSpeed={maxSpeed:F3} minY={minY:F3} maxY={maxY:F3} takeoffs={jumps} landings={landings} cameraOverlapFrames={overlaps}");
             sampleStart=Time.realtimeSinceStartupAsDouble;frames=jumps=landings=overlaps=0;maxSpeed=0;minY=float.PositiveInfinity;maxY=float.NegativeInfinity;
         }
         private static void Audit()
