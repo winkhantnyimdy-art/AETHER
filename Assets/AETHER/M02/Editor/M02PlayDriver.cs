@@ -20,7 +20,10 @@ namespace Aether.M02.Editor
     {
         private const string ActiveKey="AETHER.M02.DriverActive";
         private const string SceneKey="AETHER.M02.DriverScene";
-        private static readonly string Root=Path.GetFullPath("Logs/M02");
+        private const string QuitKey="AETHER.M02.QuitAfterPlay";
+        private const string RootKey="AETHER.M02.DriverRoot";
+        // Session-root is held in SessionState so it survives the play-mode domain reload.
+        private static string Root=>SessionState.GetString(RootKey,Path.GetFullPath("Logs/M02"));
         [Serializable] public sealed class Command
         {
             public string op,keys,tag,file; public float seconds,x,y,z,dx,dy,yaw;
@@ -50,6 +53,15 @@ namespace Aether.M02.Editor
         }
         public static void RunSession()=>Start(M02SceneBuilder.ScenePath);
         public static void RunM01Session()=>Start("Assets/AETHER/M01/Scenes/M01_PlayableIsland.unity");
+        public const string M025ScenePath="Assets/AETHER/M02/Scenes/M02_ForestSanctuary_M025.unity";
+        /// <summary>CP04 unattended windowed probe on M025: artifacts go to Logs/CP04/driver,
+        /// the scene is never saved, and the editor quits when the batch ends.</summary>
+        public static void RunM025Session()
+        {
+            SessionState.SetString(RootKey,Path.GetFullPath("Logs/CP04/driver"));
+            SessionState.SetBool(QuitKey,true);
+            Start(M025ScenePath);
+        }
         private static void Start(string path)
         {
             if(EditorApplication.isPlaying) throw new InvalidOperationException("Stop play before starting a driver session.");
@@ -68,6 +80,11 @@ namespace Aether.M02.Editor
                 string next=SessionState.GetString("AETHER.M02.NextScene","");
                 SessionState.SetString("AETHER.M02.NextScene","");
                 if(!string.IsNullOrEmpty(next))EditorApplication.delayCall+=()=>Start(next);
+            }
+            if(state==PlayModeStateChange.EnteredEditMode && SessionState.GetBool(QuitKey,false))
+            {
+                SessionState.SetBool(QuitKey,false);
+                EditorApplication.Exit(0);
             }
         }
         private static void Focus()
@@ -165,6 +182,7 @@ namespace Aether.M02.Editor
                 case "switchM01":SessionState.SetString("AETHER.M02.NextScene","Assets/AETHER/M01/Scenes/M01_PlayableIsland.unity");Cleanup();EditorApplication.ExitPlaymode();break;
                 case "switchM02":SessionState.SetString("AETHER.M02.NextScene",M02SceneBuilder.ScenePath);Cleanup();EditorApplication.ExitPlaymode();break;
                 case "exit":Cleanup();EditorApplication.ExitPlaymode();break;
+                case "shutdown":Log("SHUTDOWN requested");SessionState.SetBool(QuitKey,true);Cleanup();EditorApplication.ExitPlaymode();break;
                 default:throw new InvalidDataException("Unknown driver op: "+c.op);
             }
         }
@@ -187,7 +205,7 @@ namespace Aether.M02.Editor
         {
             var route=UnityEngine.Object.FindFirstObjectByType<M02Route>();var oldRoute=UnityEngine.Object.FindFirstObjectByType<M01Route>();
             double elapsed=Time.realtimeSinceStartupAsDouble-sampleStart;
-            Log($"SAMPLE {tag} pos={player.transform.position:F3} grounded={player.Grounded} speed={player.HorizontalSpeed:F3} vertical={player.VerticalSpeed:F3} active={input.GameplayActive} camera={orbit.ActualDistance:F3}/{orbit.RequestedDistance:F3} yaw={orbit.transform.eulerAngles.y:F1} goal={(route!=null?route.ReachedDestination:oldRoute!=null&&oldRoute.ReachedDestination)} pending={(route!=null?string.Join("|",route.PendingDiscoveries):"n/a")} renderedTris={UnityStats.triangles} draws={UnityStats.drawCalls} observedFPS={frames/Math.Max(.001,elapsed):F1} intervalMaxSpeed={maxSpeed:F3} minY={minY:F3} maxY={maxY:F3} takeoffs={jumps} landings={landings} cameraOverlapFrames={overlaps}");
+            Log($"SAMPLE {tag} pos={player.transform.position:F3} grounded={player.Grounded} speed={player.HorizontalSpeed:F3} vertical={player.VerticalSpeed:F3} active={input.GameplayActive} camera={orbit.ActualDistance:F3}/{orbit.RequestedDistance:F3} yaw={orbit.transform.eulerAngles.y:F1} goal={(route!=null?route.ReachedDestination:oldRoute!=null&&oldRoute.ReachedDestination)} pending={(route!=null?string.Join("|",route.PendingDiscoveries):"n/a")} renderedTris={UnityStats.triangles} vertices={UnityStats.vertices} draws={UnityStats.drawCalls} setPass={UnityStats.setPassCalls} batchedDraws={UnityStats.staticBatchedDrawCalls + UnityStats.dynamicBatchedDrawCalls + UnityStats.instancedBatchedDrawCalls} observedFPS={frames/Math.Max(.001,elapsed):F1} intervalMaxSpeed={maxSpeed:F3} minY={minY:F3} maxY={maxY:F3} takeoffs={jumps} landings={landings} cameraOverlapFrames={overlaps}");
             sampleStart=Time.realtimeSinceStartupAsDouble;frames=jumps=landings=overlaps=0;maxSpeed=0;minY=float.PositiveInfinity;maxY=float.NegativeInfinity;
         }
         private static void Audit()
