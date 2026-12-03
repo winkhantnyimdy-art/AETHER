@@ -29,6 +29,7 @@ namespace Aether.M03
         [SerializeField] private AudioClip shrineClip;
 
         [Header("Mix (linear 0..1)")]
+        [SerializeField, Range(0f, 1f)] private float masterVolume = 1f;
         [SerializeField, Range(0f, 1f)] private float ambienceVolume = 0.30f;
         [SerializeField, Range(0f, 1f)] private float footstepVolume = 0.42f;
         [SerializeField, Range(0f, 1f)] private float jumpVolume = 0.50f;
@@ -60,6 +61,19 @@ namespace Aether.M03
 
         /// <summary>True while the listener is muted by the M key.</summary>
         public bool Muted { get; private set; }
+        /// <summary>
+        /// Global listener gain (0..1). The pause menu slider writes this; muting is a temporary
+        /// override that does not overwrite the player's chosen level.
+        /// </summary>
+        public float MasterVolume
+        {
+            get => masterVolume;
+            set
+            {
+                masterVolume = Mathf.Clamp01(value);
+                ApplyMasterVolume();
+            }
+        }
         public bool AmbientPlaying => ambientSource != null && ambientSource.isPlaying;
         public int FootstepCount { get; private set; }
         public int TakeoffCount { get; private set; }
@@ -82,6 +96,7 @@ namespace Aether.M03
             if (ambienceClip != null) ambientSource.clip = ambienceClip;
             wasGrounded = player != null && player.Grounded;
             previousVerticalSpeed = player != null ? player.VerticalSpeed : 0f;
+            ApplyMasterVolume();
         }
 
         private void OnEnable()
@@ -118,11 +133,8 @@ namespace Aether.M03
             }
             // AudioListener.volume is global and outlives play mode in the editor: never
             // leave the project muted after a session ends mid-toggle.
-            if (Muted)
-            {
-                Muted = false;
-                AudioListener.volume = 1f;
-            }
+            if (Muted) Muted = false;
+            AudioListener.volume = masterVolume;
         }
 
         private void Update()
@@ -224,10 +236,15 @@ namespace Aether.M03
         private void ToggleMute()
         {
             Muted = !Muted;
-            AudioListener.volume = Muted ? 0f : 1f;
+            ApplyMasterVolume();
             toastUntil = Time.unscaledTime + ToastSeconds;
             if (muteText != null) muteText.text = Muted ? "Audio muted  ·  M" : "Audio on  ·  M";
-            Debug.Log($"M03 audio mute={Muted}", this);
+            Debug.Log($"M03 audio mute={Muted} masterVolume={masterVolume:F2}", this);
+        }
+
+        private void ApplyMasterVolume()
+        {
+            AudioListener.volume = Muted ? 0f : Mathf.Clamp01(masterVolume);
         }
 
         private void UpdateToast()

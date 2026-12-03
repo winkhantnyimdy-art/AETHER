@@ -25,6 +25,12 @@ namespace Aether.M01
         private Camera view;
         public float ActualDistance { get; private set; }
         public float RequestedDistance => followDistance;
+        /// <summary>Degrees per pointer count; the pause menu slider drives this at runtime.</summary>
+        public float MouseSensitivity
+        {
+            get => mouseSensitivity;
+            set => mouseSensitivity = Mathf.Clamp(value, 0.02f, 0.5f);
+        }
 
         private void Awake() => view = GetComponent<Camera>();
 

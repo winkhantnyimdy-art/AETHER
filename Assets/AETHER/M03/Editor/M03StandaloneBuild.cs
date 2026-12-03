@@ -1,0 +1,59 @@
+using System;
+using System.Collections.Generic;
+using System.IO;
+using UnityEditor;
+using UnityEditor.Build.Reporting;
+using UnityEngine;
+
+namespace Aether.M03.Editor
+{
+    /// <summary>
+    /// CP08 Windows x64 Standalone gate. Builds exactly the enabled scene list (M025 first) and
+    /// fails the batch run with a non-zero exit code when the BuildReport is not Succeeded.
+    /// Batch entry: <c>-executeMethod Aether.M03.Editor.M03StandaloneBuild.BuildCP08</c>.
+    /// </summary>
+    public static class M03StandaloneBuild
+    {
+        private const string OutputPath = "Builds/AETHER_CP08/AETHER.exe";
+        private const string RequiredFirstScene = "Assets/AETHER/M02/Scenes/M02_ForestSanctuary_M025.unity";
+
+        [MenuItem("AETHER/M03/Build Windows x64 (CP08 gate)")]
+        public static void BuildMenu() => Build();
+
+        /// <summary>Batch-mode entry used by the checkpoint command line.</summary>
+        public static void BuildCP08() => Build();
+
+        private static void Build()
+        {
+            var scenes = new List<string>();
+            foreach (EditorBuildSettingsScene scene in EditorBuildSettings.scenes)
+                if (scene.enabled) scenes.Add(scene.path);
+
+            if (scenes.Count == 0)
+                throw new InvalidOperationException("No enabled scenes in EditorBuildSettings.");
+            if (scenes[0] != RequiredFirstScene)
+                throw new InvalidOperationException("Build index 0 must be " + RequiredFirstScene +
+                                                    "; found " + scenes[0]);
+
+            string output = Path.GetFullPath(OutputPath);
+            Directory.CreateDirectory(Path.GetDirectoryName(output));
+
+            var options = new BuildPlayerOptions
+            {
+                scenes = scenes.ToArray(),
+                locationPathName = output,
+                target = BuildTarget.StandaloneWindows64,
+                options = BuildOptions.None,
+            };
+
+            BuildReport report = BuildPipeline.BuildPlayer(options);
+            BuildSummary summary = report.summary;
+            Debug.Log($"CP08 BUILD result={summary.result} errors={summary.totalErrors} " +
+                      $"warnings={summary.totalWarnings} size={summary.totalSize} " +
+                      $"time={summary.totalTime} output={OutputPath} scenes={string.Join(",", scenes)}");
+
+            if (summary.result != BuildResult.Succeeded)
+                throw new Exception($"CP08 Windows build failed with {summary.totalErrors} error(s).");
+        }
+    }
+}

@@ -84,6 +84,13 @@ namespace Aether.M02.Editor
             SessionState.SetBool(QuitKey,true);
             Start(M025ScenePath);
         }
+        /// <summary>CP08 verification probe: title / pause / completion flow under Logs/CP08/driver.</summary>
+        public static void RunM025SessionCP08()
+        {
+            SessionState.SetString(RootKey,Path.GetFullPath("Logs/CP08/driver"));
+            SessionState.SetBool(QuitKey,true);
+            Start(M025ScenePath);
+        }
         private static void Start(string path)
         {
             if(EditorApplication.isPlaying) throw new InvalidOperationException("Stop play before starting a driver session.");
@@ -221,6 +228,12 @@ namespace Aether.M02.Editor
                     case "space":keys.Add(Key.Space);break;case "shift":keys.Add(Key.LeftShift);break;case "r":keys.Add(Key.R);break;case "escape":keys.Add(Key.Escape);break;
                     case "tab":keys.Add(Key.Tab);break;
                     case "m":keys.Add(Key.M);break;
+                    case "p":keys.Add(Key.P);break;
+                    case "enter":keys.Add(Key.Enter);break;
+                    case "up":keys.Add(Key.UpArrow);break;
+                    case "down":keys.Add(Key.DownArrow);break;
+                    case "left":keys.Add(Key.LeftArrow);break;
+                    case "right":keys.Add(Key.RightArrow);break;
                     case "":break;default:throw new InvalidDataException("Unknown key: "+word);
                 }
             }
@@ -230,7 +243,7 @@ namespace Aether.M02.Editor
         {
             var route=UnityEngine.Object.FindFirstObjectByType<M02Route>();var oldRoute=UnityEngine.Object.FindFirstObjectByType<M01Route>();
             double elapsed=Time.realtimeSinceStartupAsDouble-sampleStart;
-            Log($"SAMPLE {tag} pos={player.transform.position:F3} grounded={player.Grounded} speed={player.HorizontalSpeed:F3} vertical={player.VerticalSpeed:F3} active={input.GameplayActive} camera={orbit.ActualDistance:F3}/{orbit.RequestedDistance:F3} yaw={orbit.transform.eulerAngles.y:F1} goal={(route!=null?route.ReachedDestination:oldRoute!=null&&oldRoute.ReachedDestination)} found={(route!=null?route.DiscoveredCount+" / "+route.TotalDiscoveries:"n/a")} pending={(route!=null?string.Join("|",route.PendingDiscoveries):"n/a")} audio={DescribeAudio()} renderedTris={UnityStats.triangles} vertices={UnityStats.vertices} draws={UnityStats.drawCalls} setPass={UnityStats.setPassCalls} batchedDraws={UnityStats.staticBatchedDrawCalls + UnityStats.dynamicBatchedDrawCalls + UnityStats.instancedBatchedDrawCalls} animator={(characterBridge!=null?characterBridge.DescribeState():"none")} observedFPS={frames/Math.Max(.001,elapsed):F1} intervalMaxSpeed={maxSpeed:F3} minY={minY:F3} maxY={maxY:F3} takeoffs={jumps} landings={landings} cameraOverlapFrames={overlaps}");
+            Log($"SAMPLE {tag} pos={player.transform.position:F3} grounded={player.Grounded} speed={player.HorizontalSpeed:F3} vertical={player.VerticalSpeed:F3} active={input.GameplayActive} camera={orbit.ActualDistance:F3}/{orbit.RequestedDistance:F3} yaw={orbit.transform.eulerAngles.y:F1} goal={(route!=null?route.ReachedDestination:oldRoute!=null&&oldRoute.ReachedDestination)} found={(route!=null?route.DiscoveredCount+" / "+route.TotalDiscoveries:"n/a")} pending={(route!=null?string.Join("|",route.PendingDiscoveries):"n/a")} audio={DescribeAudio()} flow={DescribeFlow()} renderedTris={UnityStats.triangles} vertices={UnityStats.vertices} draws={UnityStats.drawCalls} setPass={UnityStats.setPassCalls} batchedDraws={UnityStats.staticBatchedDrawCalls + UnityStats.dynamicBatchedDrawCalls + UnityStats.instancedBatchedDrawCalls} animator={(characterBridge!=null?characterBridge.DescribeState():"none")} observedFPS={frames/Math.Max(.001,elapsed):F1} intervalMaxSpeed={maxSpeed:F3} minY={minY:F3} maxY={maxY:F3} takeoffs={jumps} landings={landings} cameraOverlapFrames={overlaps}");
             sampleStart=Time.realtimeSinceStartupAsDouble;frames=jumps=landings=overlaps=0;maxSpeed=0;minY=float.PositiveInfinity;maxY=float.NegativeInfinity;
         }
         private static string DescribeAudio()
@@ -242,6 +255,12 @@ namespace Aether.M02.Editor
                 foreach(var source in manager.GetComponentsInChildren<AudioSource>(true))
                     if(source.isPlaying){playing++;names.Add(source.clip!=null?source.clip.name:"?");}
             return $"listener={(listener!=null&&listener.enabled)} manager={(manager!=null)} muted={(manager!=null&&manager.Muted)} ambient={(manager!=null&&manager.AmbientPlaying)} playing={playing}[{string.Join(",",names)}] master={AudioListener.volume:F2} steps={(manager!=null?manager.FootstepCount:0)} takeoffs={(manager!=null?manager.TakeoffCount:0)} landings={(manager!=null?manager.LandingCount:0)} chimes={(manager!=null?manager.DiscoveryChimeCount:0)} shrine={(manager!=null?manager.ShrineChordCount:0)}";
+        }
+        private static string DescribeFlow()
+        {
+            var flow=UnityEngine.Object.FindFirstObjectByType<Aether.M03.M03GameFlowUI>();
+            if(flow==null)return "none";
+            return $"title={(flow.TitleVisible?1:0)} paused={(flow.PausedVisible?1:0)} complete={(flow.CompletionVisible?1:0)} timeScale={Time.timeScale:F2} cursorLocked={(Cursor.lockState==CursorLockMode.Locked?1:0)} volume={flow.Volume01:F2} sensitivity={flow.Sensitivity01:F2} camSensitivity={(orbit!=null?orbit.MouseSensitivity:0f):F3} found={flow.DiscoveriesFound}/{flow.DiscoveriesTotal}";
         }
         private static void Audit()
         {

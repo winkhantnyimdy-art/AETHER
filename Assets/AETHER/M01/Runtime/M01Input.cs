@@ -13,6 +13,12 @@ namespace Aether.M01
         private InputAction releaseCursor, captureCursor, reset, zoom;
 
         public bool GameplayActive => Application.isFocused && Cursor.lockState == CursorLockMode.Locked;
+        /// <summary>
+        /// False while a full-screen overlay (title, pause, completion) owns the pointer; auto
+        /// capture on click is then suppressed so a UI click cannot re-lock the cursor behind it.
+        /// </summary>
+        public bool AllowAutoCapture { get; set; } = true;
+        public bool CursorCaptured => Cursor.lockState == CursorLockMode.Locked;
         public Vector2 Move => GameplayActive ? move.ReadValue<Vector2>() : Vector2.zero;
         public Vector2 Look => GameplayActive ? look.ReadValue<Vector2>() : Vector2.zero;
         public bool JumpPressed => GameplayActive && jump.WasPressedThisFrame();
@@ -54,6 +60,11 @@ namespace Aether.M01
 
         private void Update()
         {
+            if (!AllowAutoCapture)
+            {
+                if (Cursor.lockState == CursorLockMode.Locked) SetCursor(false);
+                return;
+            }
             if (releaseCursor.WasPressedThisFrame()) SetCursor(false);
             else if (Application.isFocused && captureCursor.WasPressedThisFrame()) SetCursor(true);
         }
