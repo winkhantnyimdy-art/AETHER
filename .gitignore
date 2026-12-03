@@ -24,5 +24,6 @@ Thumbs.db
 .idea/
 .vscode/
 
-# Checkpoint 06 rollback backup (local only, including its generated .meta)
+# Checkpoint rollback backups (local only, including generated .meta files)
 M025.preCP06.unity*
+M025.preCP07.unity*
