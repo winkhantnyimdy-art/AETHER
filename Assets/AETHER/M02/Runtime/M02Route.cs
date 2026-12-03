@@ -19,20 +19,38 @@ namespace Aether.M02
         [SerializeField] private string sceneTitle = "AETHER  /  M02 — Sunset Isle";
         [SerializeField, TextArea] private string routeInstruction = "Follow the gold markers across the rope bridge to the ancient shrine.";
         private readonly List<string> pendingDiscoveries = new List<string>();
+        private readonly List<string> discoveredLabels = new List<string>();
         private GUIStyle titleStyle, bodyStyle, statusStyle;
+        [SerializeField] private bool legacyDebugOverlay;
         public bool ReachedDestination { get; private set; }
         public IReadOnlyList<string> PendingDiscoveries => pendingDiscoveries;
+        /// <summary>CP06: labels already unlocked this run, in unlock order.</summary>
+        public IReadOnlyList<string> DiscoveredLabels => discoveredLabels;
+        public int TotalDiscoveries { get; private set; }
+        public int DiscoveredCount => TotalDiscoveries - pendingDiscoveries.Count;
+        /// <summary>CP06: fired once per discovery, with the discovery label.</summary>
+        public event System.Action<string> OnDiscoveryUnlocked;
+        /// <summary>CP06: fired once when the destination trigger first completes.</summary>
+        public event System.Action OnDestinationReached;
+        /// <summary>CP06: fired after each discovery with (found, total).</summary>
+        public event System.Action<int, int> OnProgressChanged;
 
         private void OnEnable()
         {
             if (player != null) player.Respawned += ResetRoute;
             pendingDiscoveries.Clear();
-            if (discoveryRoot == null) return;
+            discoveredLabels.Clear();
+            if (discoveryRoot == null)
+            {
+                TotalDiscoveries = 0;
+                return;
+            }
             foreach (Transform child in discoveryRoot)
             {
                 int split = child.name.IndexOf("::");
                 if (split > 0) pendingDiscoveries.Add(child.name.Substring(split + 2));
             }
+            TotalDiscoveries = pendingDiscoveries.Count;
         }
 
         private void OnDisable()
@@ -50,6 +68,7 @@ namespace Aether.M02
             {
                 ReachedDestination = true;
                 Debug.Log($"M02 destination reached at {player.transform.position:F2}.", this);
+                OnDestinationReached?.Invoke();
             }
 
             if (discoveryRoot == null || pendingDiscoveries.Count == 0) return;
@@ -62,12 +81,17 @@ namespace Aether.M02
                 if (box == null || !box.bounds.Contains(chest)) continue;
                 string label = pendingDiscoveries[i];
                 pendingDiscoveries.RemoveAt(i);
+                discoveredLabels.Add(label);
                 Debug.Log($"M02 discovery: {label}", this);
+                OnDiscoveryUnlocked?.Invoke(label);
+                OnProgressChanged?.Invoke(DiscoveredCount, TotalDiscoveries);
             }
         }
 
         private void OnGUI()
         {
+            // CP06: the stylized M03ExplorationHUD replaces this overlay; keep it as opt-in debug.
+            if (!legacyDebugOverlay) return;
             if (player == null || input == null || orbitCamera == null) return;
             if (titleStyle == null)
             {
