@@ -91,6 +91,13 @@ namespace Aether.M02.Editor
             SessionState.SetBool(QuitKey,true);
             Start(M025ScenePath);
         }
+        /// <summary>CP09 verification probe: ambient wildlife modes under Logs/CP09/driver.</summary>
+        public static void RunM025SessionCP09()
+        {
+            SessionState.SetString(RootKey,Path.GetFullPath("Logs/CP09/driver"));
+            SessionState.SetBool(QuitKey,true);
+            Start(M025ScenePath);
+        }
         private static void Start(string path)
         {
             if(EditorApplication.isPlaying) throw new InvalidOperationException("Stop play before starting a driver session.");
@@ -243,7 +250,7 @@ namespace Aether.M02.Editor
         {
             var route=UnityEngine.Object.FindFirstObjectByType<M02Route>();var oldRoute=UnityEngine.Object.FindFirstObjectByType<M01Route>();
             double elapsed=Time.realtimeSinceStartupAsDouble-sampleStart;
-            Log($"SAMPLE {tag} pos={player.transform.position:F3} grounded={player.Grounded} speed={player.HorizontalSpeed:F3} vertical={player.VerticalSpeed:F3} active={input.GameplayActive} camera={orbit.ActualDistance:F3}/{orbit.RequestedDistance:F3} yaw={orbit.transform.eulerAngles.y:F1} goal={(route!=null?route.ReachedDestination:oldRoute!=null&&oldRoute.ReachedDestination)} found={(route!=null?route.DiscoveredCount+" / "+route.TotalDiscoveries:"n/a")} pending={(route!=null?string.Join("|",route.PendingDiscoveries):"n/a")} audio={DescribeAudio()} flow={DescribeFlow()} renderedTris={UnityStats.triangles} vertices={UnityStats.vertices} draws={UnityStats.drawCalls} setPass={UnityStats.setPassCalls} batchedDraws={UnityStats.staticBatchedDrawCalls + UnityStats.dynamicBatchedDrawCalls + UnityStats.instancedBatchedDrawCalls} animator={(characterBridge!=null?characterBridge.DescribeState():"none")} observedFPS={frames/Math.Max(.001,elapsed):F1} intervalMaxSpeed={maxSpeed:F3} minY={minY:F3} maxY={maxY:F3} takeoffs={jumps} landings={landings} cameraOverlapFrames={overlaps}");
+            Log($"SAMPLE {tag} pos={player.transform.position:F3} grounded={player.Grounded} speed={player.HorizontalSpeed:F3} vertical={player.VerticalSpeed:F3} active={input.GameplayActive} camera={orbit.ActualDistance:F3}/{orbit.RequestedDistance:F3} yaw={orbit.transform.eulerAngles.y:F1} goal={(route!=null?route.ReachedDestination:oldRoute!=null&&oldRoute.ReachedDestination)} found={(route!=null?route.DiscoveredCount+" / "+route.TotalDiscoveries:"n/a")} pending={(route!=null?string.Join("|",route.PendingDiscoveries):"n/a")} audio={DescribeAudio()} flow={DescribeFlow()} wildlife={DescribeWildlife()} renderedTris={UnityStats.triangles} vertices={UnityStats.vertices} draws={UnityStats.drawCalls} setPass={UnityStats.setPassCalls} batchedDraws={UnityStats.staticBatchedDrawCalls + UnityStats.dynamicBatchedDrawCalls + UnityStats.instancedBatchedDrawCalls} animator={(characterBridge!=null?characterBridge.DescribeState():"none")} observedFPS={frames/Math.Max(.001,elapsed):F1} intervalMaxSpeed={maxSpeed:F3} minY={minY:F3} maxY={maxY:F3} takeoffs={jumps} landings={landings} cameraOverlapFrames={overlaps}");
             sampleStart=Time.realtimeSinceStartupAsDouble;frames=jumps=landings=overlaps=0;maxSpeed=0;minY=float.PositiveInfinity;maxY=float.NegativeInfinity;
         }
         private static string DescribeAudio()
@@ -261,6 +268,25 @@ namespace Aether.M02.Editor
             var flow=UnityEngine.Object.FindFirstObjectByType<Aether.M03.M03GameFlowUI>();
             if(flow==null)return "none";
             return $"title={(flow.TitleVisible?1:0)} paused={(flow.PausedVisible?1:0)} complete={(flow.CompletionVisible?1:0)} timeScale={Time.timeScale:F2} cursorLocked={(Cursor.lockState==CursorLockMode.Locked?1:0)} volume={flow.Volume01:F2} sensitivity={flow.Sensitivity01:F2} camSensitivity={(orbit!=null?orbit.MouseSensitivity:0f):F3} found={flow.DiscoveriesFound}/{flow.DiscoveriesTotal}";
+        }
+        private static string DescribeWildlife()
+        {
+            var all=UnityEngine.Object.FindObjectsByType<Aether.M03.M03CreatureAmbient>(FindObjectsSortMode.None);
+            if(all==null||all.Length==0)return "none";
+            int jelly=0,moth=0,fox=0,grounded=0;float foxDist=float.PositiveInfinity;
+            foreach(var c in all)
+            {
+                if(c==null)continue;
+                switch(c.Mode)
+                {
+                    case Aether.M03.M03CreatureMode.EtherFloat:jelly++;break;
+                    case Aether.M03.M03CreatureMode.FlutterOrbit:moth++;break;
+                    case Aether.M03.M03CreatureMode.MeadowPatrol:fox++;foxDist=Mathf.Min(foxDist,c.DistanceToPlayer);break;
+                }
+                if(c.isActiveAndEnabled)grounded++;
+            }
+            string states=string.Join("; ",all.Where(c=>c!=null).Select(c=>c.DescribeState()));
+            return $"count={all.Length} jelly={jelly} moth={moth} fox={fox} foxPlayerDist={(float.IsInfinity(foxDist)?"inf":foxDist.ToString("F2"))} active={grounded} states=[{states}]";
         }
         private static void Audit()
         {
