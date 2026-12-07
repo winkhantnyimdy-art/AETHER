@@ -36,9 +36,11 @@ namespace Aether.M03
 
         [Header("Title")]
         [SerializeField] private Button beginButton;
+        [SerializeField] private Button newJourneyButton;
 
         [Header("Pause")]
         [SerializeField] private Button resumeButton;
+        [SerializeField] private Button resetProgressButton;
         [SerializeField] private Button restartButton;
         [SerializeField] private Button quitButton;
         [SerializeField] private Slider volumeSlider;
@@ -70,6 +72,13 @@ namespace Aether.M03
         private float completionAt;
         private int found, total;
 
+        /// <summary>
+        /// CP13: New Journey / Reset Progress clears the save and reloads into gameplay instead
+        /// of dropping the player back on the title card. Static because the reload replaces
+        /// every scene component; it is consumed (and reset) by the next Start.
+        /// </summary>
+        public static bool SkipTitleOnce { get; set; }
+
         /// <summary>The title card is on screen (pointer and time are free).</summary>
         public bool TitleVisible => screen == FlowScreen.Title;
         public bool PausedVisible => screen == FlowScreen.Paused;
@@ -89,12 +98,14 @@ namespace Aether.M03
             if (orbitCamera == null) orbitCamera = FindFirstObjectByType<M01OrbitCamera>();
             if (audioManager == null) audioManager = FindFirstObjectByType<M03AudioManager>();
 
-            titleRows = Rows(beginButton);
-            pauseRows = Rows(resumeButton, volumeSlider, sensitivitySlider, restartButton, quitButton);
+            titleRows = Rows(beginButton, newJourneyButton);
+            pauseRows = Rows(resumeButton, volumeSlider, sensitivitySlider, resetProgressButton, restartButton, quitButton);
             completeRows = Rows(continueButton, completionRestartButton);
 
             if (beginButton != null) beginButton.onClick.AddListener(BeginExploration);
+            if (newJourneyButton != null) newJourneyButton.onClick.AddListener(NewJourney);
             if (resumeButton != null) resumeButton.onClick.AddListener(ResumeGame);
+            if (resetProgressButton != null) resetProgressButton.onClick.AddListener(ResetProgressAndReload);
             if (restartButton != null) restartButton.onClick.AddListener(RestartJourney);
             if (quitButton != null) quitButton.onClick.AddListener(QuitGame);
             if (continueButton != null) continueButton.onClick.AddListener(ContinueExploring);
@@ -128,7 +139,14 @@ namespace Aether.M03
 
         private void Start()
         {
-            SetScreen(skipTitleOnStart ? FlowScreen.Playing : FlowScreen.Title);
+            // CP13: a save that already awakened the shrine must not pop the completion card
+            // again on load.
+            completionShown = M03SanctuarySave.ShrineAwakened;
+            RefreshTitleLabels();
+
+            bool skipTitle = skipTitleOnStart || SkipTitleOnce;
+            SkipTitleOnce = false;
+            SetScreen(skipTitle ? FlowScreen.Playing : FlowScreen.Title);
         }
 
         private void OnDisable()
@@ -180,7 +198,10 @@ namespace Aether.M03
                     if (activate) BeginExploration();
                     break;
                 case FlowScreen.Playing:
-                    if (pausePressed) PauseGame();
+                    // CP13: while an inscription card is up, Escape belongs to the card. The
+                    // closed-frame check covers the frame where the card closed before this ran.
+                    if (pausePressed && !M03ExplorationHUD.AnyLoreOpen
+                        && M03ExplorationHUD.LoreClosedFrame != Time.frameCount) PauseGame();
                     break;
                 case FlowScreen.Paused:
                     if (pausePressed) ResumeGame();
@@ -381,6 +402,24 @@ namespace Aether.M03
             SetScreen(FlowScreen.Playing);
         }
 
+        /// <summary>
+        /// CP13: erase all saved progress (shards, inscriptions, landmarks, shrine) and reload
+        /// straight into a fresh run. Wired to the Title's "New Journey" and Pause's
+        /// "Reset Progress" buttons; the probe calls it directly too.
+        /// </summary>
+        public void ResetProgressAndReload()
+        {
+            M03SanctuarySave.ResetProgress();
+            Debug.Log("M03 progress reset; reloading a fresh journey.", this);
+            NewJourney();
+        }
+
+        public void NewJourney()
+        {
+            SkipTitleOnce = true;
+            RestartJourney();
+        }
+
         public void RestartJourney()
         {
             Time.timeScale = 1f;
@@ -483,6 +522,15 @@ namespace Aether.M03
                 completionDiscoveries.text = $"Discoveries  {found} / {Mathf.Max(0, total)}";
         }
 
+        /// <summary>CP13: "Continue" reads as a resume when a save exists; otherwise "Begin Journey".</summary>
+        private void RefreshTitleLabels()
+        {
+            if (beginButton == null) return;
+            Text label = beginButton.GetComponentInChildren<Text>(true);
+            if (label != null)
+                label.text = M03SanctuarySave.HasAnyProgress ? "Continue" : "Begin Journey";
+        }
+
         // ---------------------------------------------------------------- helpers
 
         private static Selectable[] Rows(params Selectable[] rows)
@@ -508,7 +556,9 @@ namespace Aether.M03
         public bool HasCompleteWiring =>
             route != null && input != null && orbitCamera != null && audioManager != null &&
             hudGroup != null && titleGroup != null && pauseGroup != null && completionGroup != null &&
-            beginButton != null && resumeButton != null && restartButton != null && quitButton != null &&
+            beginButton != null && newJourneyButton != null &&
+            resumeButton != null && resetProgressButton != null &&
+            restartButton != null && quitButton != null &&
             volumeSlider != null && sensitivitySlider != null &&
             volumeValueText != null && sensitivityValueText != null &&
             completionDiscoveries != null &&

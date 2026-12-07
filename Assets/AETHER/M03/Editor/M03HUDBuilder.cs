@@ -99,6 +99,24 @@ namespace Aether.M03.Editor
             Text counterLabel = NewText("Label", counter, "Discoveries  0 / 0", 22, Gold, TextAnchor.MiddleLeft);
             Stretch((RectTransform)counterLabel.transform, 46f, 14f, 0f, 0f);
 
+            // --- Top-left shard counter (CP13) ------------------------------------
+            RectTransform shard = NewRect("Shard Counter", canvasTransform);
+            Anchor(shard, new Vector2(0f, 1f), new Vector2(0f, 1f), new Vector2(40f, -96f), new Vector2(312f, 50f));
+            Image shardBacking = shard.gameObject.AddComponent<Image>();
+            shardBacking.color = BadgeBacking;
+            shardBacking.raycastTarget = false;
+            CanvasGroup shardGroup = AddGroup(shard, 0f);
+
+            RectTransform shardDiamond = NewRect("Accent", shard);
+            Anchor(shardDiamond, new Vector2(0f, 0.5f), new Vector2(0.5f, 0.5f), new Vector2(24f, 0f), new Vector2(10f, 10f));
+            Image shardDiamondImage = shardDiamond.gameObject.AddComponent<Image>();
+            shardDiamondImage.color = Teal;
+            shardDiamondImage.raycastTarget = false;
+            shardDiamond.localEulerAngles = new Vector3(0f, 0f, 45f);
+
+            Text shardLabel = NewText("Label", shard, "Shards  0 / 7", 21, Ivory, TextAnchor.MiddleLeft);
+            Stretch((RectTransform)shardLabel.transform, 46f, 14f, 0f, 0f);
+
             // --- Center-top discovery banner --------------------------------------
             RectTransform banner = NewRect("Banner", canvasTransform);
             Anchor(banner, new Vector2(0.5f, 1f), new Vector2(0.5f, 1f), new Vector2(0f, -44f), new Vector2(780f, 132f));
@@ -123,9 +141,50 @@ namespace Aether.M03.Editor
             CanvasGroup controlsGroup = AddGroup(controls, 0f);
 
             Text controlsLabel = NewText("Label", controls,
-                "WASD  Move   ·   Shift  Run   ·   Space  Jump   ·   Mouse  Look   ·   Tab  Discoveries",
+                "WASD  Move   ·   Shift  Run   ·   Space  Jump   ·   Mouse  Look   ·   Tab  Discoveries   ·   E  Read",
                 18, HintColor, TextAnchor.MiddleCenter);
             Stretch((RectTransform)controlsLabel.transform, 0f, 0f, 0f, 0f);
+
+            // --- Lore prompt (CP13) -----------------------------------------------
+            RectTransform prompt = NewRect("Lore Prompt", canvasTransform);
+            Anchor(prompt, new Vector2(0.5f, 0f), new Vector2(0.5f, 0f), new Vector2(0f, 82f), new Vector2(620f, 46f));
+            Image promptBacking = prompt.gameObject.AddComponent<Image>();
+            promptBacking.color = BadgeBacking;
+            promptBacking.raycastTarget = false;
+            CanvasGroup promptGroup = AddGroup(prompt, 0f);
+
+            Text promptLabel = NewText("Label", prompt, "[E] Read Inscription", 23, Gold, TextAnchor.MiddleCenter);
+            Stretch((RectTransform)promptLabel.transform, 16f, 16f, 0f, 0f);
+
+            // --- Inscription card (CP13) ------------------------------------------
+            RectTransform lore = NewRect("Lore Card", canvasTransform);
+            Anchor(lore, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(880f, 500f));
+            Image loreBacking = lore.gameObject.AddComponent<Image>();
+            loreBacking.color = new Color(0.031f, 0.060f, 0.062f, 0.94f);
+            loreBacking.raycastTarget = false;
+            CanvasGroup loreGroup = AddGroup(lore, 0f);
+
+            RectTransform loreRule = NewRect("Accent Rule", lore);
+            Anchor(loreRule, new Vector2(0.5f, 1f), new Vector2(0.5f, 1f), new Vector2(0f, -26f), new Vector2(220f, 3f));
+            Image loreRuleImage = loreRule.gameObject.AddComponent<Image>();
+            loreRuleImage.color = Gold;
+            loreRuleImage.raycastTarget = false;
+
+            Text loreTitleLabel = NewText("Title", lore, "Inscription", 40, Gold, TextAnchor.MiddleCenter);
+            loreTitleLabel.fontStyle = FontStyle.Bold;
+            Anchor((RectTransform)loreTitleLabel.transform, new Vector2(0.5f, 1f), new Vector2(0.5f, 1f),
+                new Vector2(0f, -92f), new Vector2(800f, 64f));
+
+            Text loreBodyLabel = NewText("Body", lore, string.Empty, 23, Ivory, TextAnchor.UpperLeft);
+            loreBodyLabel.lineSpacing = 1.16f;
+            Anchor((RectTransform)loreBodyLabel.transform, new Vector2(0.5f, 1f), new Vector2(0.5f, 1f),
+                new Vector2(0f, -166f), new Vector2(740f, 260f));
+            loreBodyLabel.horizontalOverflow = HorizontalWrapMode.Wrap;
+            loreBodyLabel.verticalOverflow = VerticalWrapMode.Overflow;
+
+            Text loreHint = NewText("Close Hint", lore, "E  /  Esc   Close", 16, HintColor, TextAnchor.MiddleCenter);
+            Anchor((RectTransform)loreHint.transform, new Vector2(0.5f, 0f), new Vector2(0.5f, 0f),
+                new Vector2(0f, 28f), new Vector2(400f, 26f));
 
             // --- Wire the runtime component ---------------------------------------
             var hud = root.AddComponent<M03ExplorationHUD>();
@@ -135,6 +194,14 @@ namespace Aether.M03.Editor
             Assign(so, "counterGroup", counterGroup);
             Assign(so, "counterRect", counter);
             Assign(so, "counterText", counterLabel);
+            Assign(so, "shardGroup", shardGroup);
+            Assign(so, "shardRect", shard);
+            Assign(so, "shardText", shardLabel);
+            Assign(so, "promptGroup", promptGroup);
+            Assign(so, "promptText", promptLabel);
+            Assign(so, "loreGroup", loreGroup);
+            Assign(so, "loreTitle", loreTitleLabel);
+            Assign(so, "loreBody", loreBodyLabel);
             Assign(so, "bannerGroup", bannerGroup);
             Assign(so, "bannerRect", banner);
             Assign(so, "bannerTitle", bannerTitle);

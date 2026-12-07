@@ -1,3 +1,4 @@
+using Aether.M03;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -65,7 +66,11 @@ namespace Aether.M01
                 if (Cursor.lockState == CursorLockMode.Locked) SetCursor(false);
                 return;
             }
-            if (releaseCursor.WasPressedThisFrame()) SetCursor(false);
+            // CP13: Esc dismisses an open inscription card; it must not also release the
+            // cursor, or reading a stone would drop the player out of gameplay. The closed-frame
+            // check covers the frame where the HUD already consumed the press.
+            if (releaseCursor.WasPressedThisFrame() && !M03ExplorationHUD.AnyLoreOpen
+                && M03ExplorationHUD.LoreClosedFrame != Time.frameCount) SetCursor(false);
             else if (Application.isFocused && captureCursor.WasPressedThisFrame()) SetCursor(true);
         }
 

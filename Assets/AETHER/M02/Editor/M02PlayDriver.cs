@@ -120,6 +120,13 @@ namespace Aether.M02.Editor
             SessionState.SetBool(QuitKey,true);
             Start(M025ScenePath);
         }
+        /// <summary>CP13 verification probe: shards, lore stones and save persistence under Logs/CP13/driver.</summary>
+        public static void RunM025SessionCP13()
+        {
+            SessionState.SetString(RootKey,Path.GetFullPath("Logs/CP13/driver"));
+            SessionState.SetBool(QuitKey,true);
+            Start(M025ScenePath);
+        }
         private static void Start(string path)
         {
             if(EditorApplication.isPlaying) throw new InvalidOperationException("Stop play before starting a driver session.");
@@ -163,6 +170,12 @@ namespace Aether.M02.Editor
                 if((device is Keyboard || device is Mouse) && device.enabled){Disabled.Add(device);InputSystem.DisableDevice(device);}
             keyboard=InputSystem.AddDevice<Keyboard>("M02ObservationKeyboard");
             mouse=InputSystem.AddDevice<Mouse>("M02ObservationMouse");
+            // Scripts that read Keyboard.current / Mouse.current directly (M03 flow and the lore
+            // stones) must see the synthetic devices, not the disabled physical ones.
+            keyboard.MakeCurrent();mouse.MakeCurrent();
+            Log("INPUT keyboard="+(keyboard!=null?keyboard.name:"null")
+                +" current="+(Keyboard.current!=null?Keyboard.current.name:"null")
+                +" mouseCurrent="+(Mouse.current!=null?Mouse.current.name:"null"));
             Focus();Cursor.lockState=CursorLockMode.Locked;Cursor.visible=false;
             // Probe-only: remove any editor/display frame cap so the FPS sample measures the
             // scene's real cost rather than a 60 Hz refresh lock.
@@ -183,6 +196,10 @@ namespace Aether.M02.Editor
             try
             {
                 if(keyboard==null){if(Time.frameCount<10)return;Setup();}
+                // A UI-driven reload (Pause → Reset Progress) swaps the scene without going through
+                // the reload op, so the cached gameplay references die with the old scene. Rebind
+                // before touching them, or the probe itself throws into the driver error path.
+                if(player==null||orbit==null||input==null){Rebind();if(player==null||orbit==null||input==null)return;}
                 if(lastFrame==Time.frameCount)return;lastFrame=Time.frameCount;
                 frames++;maxSpeed=Mathf.Max(maxSpeed,player.HorizontalSpeed);
                 // Per-frame peak render load between samples: a single frame's triangle spike is
@@ -253,6 +270,47 @@ namespace Aether.M02.Editor
                     cc.enabled=true;Physics.SyncTransforms();orbit.SnapToTarget();end=now+.4;
                     Log("ISOLATED PROBE teleport (not route evidence)");break;
                 case "respawn":player.Respawn();end=now+.5;break;
+                // CP13 progression probes -------------------------------------------------
+                case "shard":
+                {
+                    var shards=UnityEngine.Object.FindObjectsByType<Aether.M03.M03LightShard>(FindObjectsSortMode.None);
+                    Array.Sort(shards,(a,b)=>a.ShardId.CompareTo(b.ShardId));
+                    int index=Mathf.RoundToInt(c.x);
+                    if(index<0||index>=shards.Length)throw new InvalidDataException("Shard index out of range: "+index+" count="+shards.Length);
+                    var shard=shards[index];
+                    if(shard.Collected){Log("SHARD "+index+" already collected; skipped");running=null;end=now+.4;break;}
+                    MoveProbe("SHARD "+index+" @"+shard.WorldPosition.ToString("F2"),
+                        shard.WorldPosition+Vector3.down*.3f);
+                    end=now+.8;break;
+                }
+                case "lore":
+                {
+                    var stones=UnityEngine.Object.FindObjectsByType<Aether.M03.M03LoreStone>(FindObjectsSortMode.None);
+                    Array.Sort(stones,(a,b)=>a.LoreId.CompareTo(b.LoreId));
+                    int index=Mathf.RoundToInt(c.x);
+                    if(index<0||index>=stones.Length)throw new InvalidDataException("Lore index out of range: "+index+" count="+stones.Length);
+                    var stone=stones[index];
+                    Vector3 stand=stone.WorldPosition+new Vector3(0f,0.7f,-1.2f);
+                    MoveProbe("LORE "+index+" '"+stone.InscriptionTitle+"' @"+stone.WorldPosition.ToString("F2"),stand);
+                    end=now+.8;break;
+                }
+                case "save":
+                    Log("SAVE "+Aether.M03.M03SanctuarySave.Describe()
+                        +" file="+Aether.M03.M03SanctuarySave.SavePath
+                        +" exists="+File.Exists(Aether.M03.M03SanctuarySave.SavePath)
+                        +" bytes="+(File.Exists(Aether.M03.M03SanctuarySave.SavePath)?new FileInfo(Aether.M03.M03SanctuarySave.SavePath).Length:0)
+                        +" content="+(File.Exists(Aether.M03.M03SanctuarySave.SavePath)?File.ReadAllText(Aether.M03.M03SanctuarySave.SavePath).Replace("\n"," ").Replace("\r"," "):"none"));
+                    end=now+.5;break;
+                case "resetprogress":
+                    Aether.M03.M03SanctuarySave.ResetProgress();
+                    Log("RESETPROGRESS "+(Aether.M03.M03SanctuarySave.Describe()));
+                    end=now+.5;break;
+                case "reload":
+                    SetKeys("");running=null;
+                    Aether.M03.M03GameFlowUI.SkipTitleOnce=c.x>=0.5f;
+                    SceneManager.sceneLoaded+=HandleReloadedScene;
+                    SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+                    end=now+1.2;break;
                 case "audit":Audit();break;
                 case "sceneview":SetSceneViews(c.x>=0.5f);end=now+.4;break;
                 case "distance":orbit.SetOrbitDistance(c.x);end=now+.6;break;
@@ -270,6 +328,31 @@ namespace Aether.M02.Editor
                 default:throw new InvalidDataException("Unknown driver op: "+c.op);
             }
         }
+        private static void MoveProbe(string label,Vector3 position)
+        {
+            // Only the progression probes reposition the player: shard pickup and lore prompts are
+            // distance based, so standing on the item is the deterministic way to exercise them.
+            SetKeys("");
+            var cc=player.GetComponent<CharacterController>();cc.enabled=false;
+            player.transform.SetPositionAndRotation(position,Quaternion.identity);
+            cc.enabled=true;Physics.SyncTransforms();orbit.SnapToTarget();
+            Log("PROBE TELEPORT "+label+" -> "+player.transform.position.ToString("F3"));
+        }
+        private static void Rebind()
+        {
+            player=UnityEngine.Object.FindFirstObjectByType<M01PlayerController>();
+            orbit=UnityEngine.Object.FindFirstObjectByType<M01OrbitCamera>();
+            input=UnityEngine.Object.FindFirstObjectByType<M01Input>();
+            characterBridge=UnityEngine.Object.FindFirstObjectByType<Aether.M03.M03ExplorerAnimator>();
+        }
+        private static void HandleReloadedScene(Scene scene,LoadSceneMode mode)
+        {
+            SceneManager.sceneLoaded-=HandleReloadedScene;
+            Rebind();
+            Cursor.lockState=CursorLockMode.Locked;Cursor.visible=false;
+            Log("RELOAD rebind player="+(player!=null)+" orbit="+(orbit!=null)+" input="+(input!=null)
+                +" save="+Aether.M03.M03SanctuarySave.Describe());
+        }
         private static void SetKeys(string text)
         {
             if(text==keysHeld)return;keysHeld=text;
@@ -283,6 +366,7 @@ namespace Aether.M02.Editor
                     case "tab":keys.Add(Key.Tab);break;
                     case "m":keys.Add(Key.M);break;
                     case "p":keys.Add(Key.P);break;
+                    case "e":keys.Add(Key.E);break;
                     case "enter":keys.Add(Key.Enter);break;
                     case "up":keys.Add(Key.UpArrow);break;
                     case "down":keys.Add(Key.DownArrow);break;
@@ -297,9 +381,28 @@ namespace Aether.M02.Editor
         {
             var route=UnityEngine.Object.FindFirstObjectByType<M02Route>();var oldRoute=UnityEngine.Object.FindFirstObjectByType<M01Route>();
             double elapsed=Time.realtimeSinceStartupAsDouble-sampleStart;
-            Log($"SAMPLE {tag} pos={player.transform.position:F3} grounded={player.Grounded} speed={player.HorizontalSpeed:F3} vertical={player.VerticalSpeed:F3} active={input.GameplayActive} camera={orbit.ActualDistance:F3}/{orbit.RequestedDistance:F3} yaw={orbit.transform.eulerAngles.y:F1} goal={(route!=null?route.ReachedDestination:oldRoute!=null&&oldRoute.ReachedDestination)} found={(route!=null?route.DiscoveredCount+" / "+route.TotalDiscoveries:"n/a")} pending={(route!=null?string.Join("|",route.PendingDiscoveries):"n/a")} audio={DescribeAudio()} flow={DescribeFlow()} wildlife={DescribeWildlife()} renderedTris={UnityStats.triangles} vertices={UnityStats.vertices} draws={UnityStats.drawCalls} setPass={UnityStats.setPassCalls} batchedDraws={UnityStats.staticBatchedDrawCalls + UnityStats.dynamicBatchedDrawCalls + UnityStats.instancedBatchedDrawCalls} animator={(characterBridge!=null?characterBridge.DescribeState():"none")} observedFPS={frames/Math.Max(.001,elapsed):F1} intervalMaxSpeed={maxSpeed:F3} minY={minY:F3} maxY={maxY:F3} takeoffs={jumps} landings={landings} cameraOverlapFrames={overlaps} foliage={orbit.FoliageHiddenCount}/{orbit.FoliageCandidateCount} hideRadius={orbit.FoliageHideRadius:F2} peakTris={peakTris} peakDraws={peakDraws} peakSetPass={peakSetPass} peakBatched={peakBatched}");
+            Log($"SAMPLE {tag} pos={player.transform.position:F3} grounded={player.Grounded} speed={player.HorizontalSpeed:F3} vertical={player.VerticalSpeed:F3} active={input.GameplayActive} camera={orbit.ActualDistance:F3}/{orbit.RequestedDistance:F3} yaw={orbit.transform.eulerAngles.y:F1} goal={(route!=null?route.ReachedDestination:oldRoute!=null&&oldRoute.ReachedDestination)} found={(route!=null?route.DiscoveredCount+" / "+route.TotalDiscoveries:"n/a")} pending={(route!=null?string.Join("|",route.PendingDiscoveries):"n/a")} progression={DescribeProgression()} audio={DescribeAudio()} flow={DescribeFlow()} wildlife={DescribeWildlife()} renderedTris={UnityStats.triangles} vertices={UnityStats.vertices} draws={UnityStats.drawCalls} setPass={UnityStats.setPassCalls} batchedDraws={UnityStats.staticBatchedDrawCalls + UnityStats.dynamicBatchedDrawCalls + UnityStats.instancedBatchedDrawCalls} animator={(characterBridge!=null?characterBridge.DescribeState():"none")} observedFPS={frames/Math.Max(.001,elapsed):F1} intervalMaxSpeed={maxSpeed:F3} minY={minY:F3} maxY={maxY:F3} takeoffs={jumps} landings={landings} cameraOverlapFrames={overlaps} foliage={orbit.FoliageHiddenCount}/{orbit.FoliageCandidateCount} hideRadius={orbit.FoliageHideRadius:F2} peakTris={peakTris} peakDraws={peakDraws} peakSetPass={peakSetPass} peakBatched={peakBatched}");
             sampleStart=Time.realtimeSinceStartupAsDouble;frames=jumps=landings=overlaps=0;maxSpeed=0;minY=float.PositiveInfinity;maxY=float.NegativeInfinity;
             peakTris=peakDraws=peakSetPass=peakBatched=0;
+        }
+        private static string DescribeProgression()
+        {
+            var hud=UnityEngine.Object.FindFirstObjectByType<Aether.M03.M03ExplorationHUD>();
+            var shards=UnityEngine.Object.FindObjectsByType<Aether.M03.M03LightShard>(FindObjectsSortMode.None);
+            int collected=0;
+            foreach(var shard in shards)if(shard!=null&&shard.Collected)collected++;
+            var stones=UnityEngine.Object.FindObjectsByType<Aether.M03.M03LoreStone>(FindObjectsSortMode.None);
+            int readStones=0;
+            foreach(var stone in stones)if(stone!=null&&stone.HasBeenRead)readStones++;
+            return $"shards={Aether.M03.M03SanctuarySave.CollectedShardCount}/7 sceneCollected={collected}/{shards.Length}"
+                +$" lore={Aether.M03.M03SanctuarySave.ReadLoreCount}/3 sceneRead={readStones}/{stones.Length}"
+                +$" camp={(Aether.M03.M03SanctuarySave.CampDiscovered?1:0)}"
+                +$" lookout={(Aether.M03.M03SanctuarySave.LookoutDiscovered?1:0)}"
+                +$" gorge={(Aether.M03.M03SanctuarySave.GorgeDiscovered?1:0)}"
+                +$" shrine={(Aether.M03.M03SanctuarySave.ShrineAwakened?1:0)}"
+                +$" hasSave={(Aether.M03.M03SanctuarySave.HasAnyProgress?1:0)}"
+                +$" file={(File.Exists(Aether.M03.M03SanctuarySave.SavePath)?1:0)}"
+                +$" hudShards={(hud!=null?hud.ShardCount:-1)} hudLore={(hud!=null&&hud.LoreOpen?1:0)}";
         }
         private static string DescribeAudio()
         {
@@ -309,7 +412,7 @@ namespace Aether.M02.Editor
             if(manager!=null)
                 foreach(var source in manager.GetComponentsInChildren<AudioSource>(true))
                     if(source.isPlaying){playing++;names.Add(source.clip!=null?source.clip.name:"?");}
-            return $"listener={(listener!=null&&listener.enabled)} manager={(manager!=null)} muted={(manager!=null&&manager.Muted)} ambient={(manager!=null&&manager.AmbientPlaying)} playing={playing}[{string.Join(",",names)}] master={AudioListener.volume:F2} steps={(manager!=null?manager.FootstepCount:0)} takeoffs={(manager!=null?manager.TakeoffCount:0)} landings={(manager!=null?manager.LandingCount:0)} chimes={(manager!=null?manager.DiscoveryChimeCount:0)} shrine={(manager!=null?manager.ShrineChordCount:0)}";
+            return $"listener={(listener!=null&&listener.enabled)} manager={(manager!=null)} muted={(manager!=null&&manager.Muted)} ambient={(manager!=null&&manager.AmbientPlaying)} playing={playing}[{string.Join(",",names)}] master={AudioListener.volume:F2} steps={(manager!=null?manager.FootstepCount:0)} takeoffs={(manager!=null?manager.TakeoffCount:0)} landings={(manager!=null?manager.LandingCount:0)} chimes={(manager!=null?manager.DiscoveryChimeCount:0)} shardChimes={(manager!=null?manager.ShardChimeCount:0)} shrine={(manager!=null?manager.ShrineChordCount:0)}";
         }
         private static string DescribeFlow()
         {

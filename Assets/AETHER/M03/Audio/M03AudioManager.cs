@@ -80,6 +80,7 @@ namespace Aether.M03
         public int LandingCount { get; private set; }
         public int DiscoveryChimeCount { get; private set; }
         public int ShrineChordCount { get; private set; }
+        public int ShardChimeCount { get; private set; }
 
         private void Awake()
         {
@@ -231,6 +232,19 @@ namespace Aether.M03
         {
             ShrineChordCount++;
             Play(eventSource, shrineClip, eventVolume, 1f);
+        }
+
+        /// <summary>CP13: brighter, shorter chime used when a Light Shard is collected.</summary>
+        public void PlayShardChime()
+        {
+            ShardChimeCount++;
+            Play(eventSource, discoveryClip, eventVolume * 0.8f, 1.28f);
+        }
+
+        /// <summary>CP13: quiet chord that recalls an already-awakened shrine on load.</summary>
+        public void PlayShrineRecall()
+        {
+            Play(eventSource, shrineClip, eventVolume * 0.45f, 0.86f);
         }
 
         private void ToggleMute()

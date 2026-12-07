@@ -60,6 +60,18 @@ namespace Aether.M02
 
         private void ResetRoute() => ReachedDestination = false;
 
+        /// <summary>CP13: replay a saved discovery without firing the unlock stinger again.</summary>
+        public void RestoreDiscovery(string label)
+        {
+            if (string.IsNullOrEmpty(label)) return;
+            if (!pendingDiscoveries.Remove(label)) return;
+            if (!discoveredLabels.Contains(label)) discoveredLabels.Add(label);
+            OnProgressChanged?.Invoke(DiscoveredCount, TotalDiscoveries);
+        }
+
+        /// <summary>CP13: keep a loaded save from re-triggering the shrine completion card.</summary>
+        public void RestoreDestinationReached() => ReachedDestination = true;
+
         private void LateUpdate()
         {
             if (player == null) return;

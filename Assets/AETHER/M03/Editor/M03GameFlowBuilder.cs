@@ -151,17 +151,17 @@ namespace Aether.M03.Editor
             Transform canvasTransform = root.transform;
 
             CanvasGroup titleGroup, pauseGroup, completionGroup;
-            Button beginButton;
-            Button resumeButton, restartButton, quitButton;
+            Button beginButton, newJourneyButton;
+            Button resumeButton, resetProgressButton, restartButton, quitButton;
             Slider volumeSlider, sensitivitySlider;
             Text volumeValue, sensitivityValue;
             Text completionDiscoveries;
             Button continueButton, completionRestartButton;
 
-            BuildTitle(canvasTransform, out titleGroup, out beginButton);
+            BuildTitle(canvasTransform, out titleGroup, out beginButton, out newJourneyButton);
             BuildPause(canvasTransform, out pauseGroup, out resumeButton,
                 out volumeSlider, out volumeValue, out sensitivitySlider, out sensitivityValue,
-                out restartButton, out quitButton);
+                out resetProgressButton, out restartButton, out quitButton);
             BuildCompletion(canvasTransform, out completionGroup, out completionDiscoveries,
                 out continueButton, out completionRestartButton);
 
@@ -176,7 +176,9 @@ namespace Aether.M03.Editor
             Assign(so, "pauseGroup", pauseGroup);
             Assign(so, "completionGroup", completionGroup);
             Assign(so, "beginButton", beginButton);
+            Assign(so, "newJourneyButton", newJourneyButton);
             Assign(so, "resumeButton", resumeButton);
+            Assign(so, "resetProgressButton", resetProgressButton);
             Assign(so, "restartButton", restartButton);
             Assign(so, "quitButton", quitButton);
             Assign(so, "volumeSlider", volumeSlider);
@@ -195,7 +197,8 @@ namespace Aether.M03.Editor
             return flow;
         }
 
-        private static void BuildTitle(Transform parent, out CanvasGroup group, out Button beginButton)
+        private static void BuildTitle(Transform parent, out CanvasGroup group, out Button beginButton,
+            out Button newJourneyButton)
         {
             RectTransform title = FullScreen("Title Overlay", parent);
             Image dim = title.gameObject.AddComponent<Image>();
@@ -221,19 +224,25 @@ namespace Aether.M03.Editor
                 19, MutedText, TextAnchor.MiddleCenter);
             Anchor((RectTransform)tagline.transform, Center, Center, new Vector2(0f, -44f), new Vector2(1000f, 40f));
 
-            beginButton = NewButton("Begin Exploration", title, "Begin Exploration",
+            beginButton = NewButton("Begin Exploration", title, "Begin Journey",
                 new Vector2(0f, -190f), new Vector2(408f, 84f), Teal, Ivory, 28);
             NewButtonAccent(beginButton, Gold);
 
-            Text hint = NewText("Begin Hint", title, "Enter  ·  Space  ·  Click to begin",
+            // CP13: the reset entry. Primary "Continue"/"Begin Journey" never destroys a save;
+            // starting over is always an explicit second action.
+            newJourneyButton = NewButton("New Journey", title, "New Journey",
+                new Vector2(0f, -278f), new Vector2(340f, 54f),
+                new Color(0.13f, 0.12f, 0.105f, 0.95f), MutedText, 22);
+
+            Text hint = NewText("Begin Hint", title, "Enter  ·  Space  ·  Click to begin   ·   New Journey clears all progress",
                 16, MutedText, TextAnchor.MiddleCenter);
-            Anchor((RectTransform)hint.transform, Center, Center, new Vector2(0f, -266f), new Vector2(600f, 30f));
+            Anchor((RectTransform)hint.transform, Center, Center, new Vector2(0f, -344f), new Vector2(900f, 30f));
         }
 
         private static void BuildPause(Transform parent, out CanvasGroup group,
             out Button resumeButton, out Slider volumeSlider, out Text volumeValue,
             out Slider sensitivitySlider, out Text sensitivityValue,
-            out Button restartButton, out Button quitButton)
+            out Button resetProgressButton, out Button restartButton, out Button quitButton)
         {
             RectTransform pause = FullScreen("Pause Overlay", parent);
             Image dim = pause.gameObject.AddComponent<Image>();
@@ -268,14 +277,17 @@ namespace Aether.M03.Editor
             sensitivitySlider = NewSliderRow(card, "Camera Sensitivity", "Camera Sensitivity", "100%", -34f,
                 out sensitivityValue);
 
+            resetProgressButton = NewButton("Reset Progress", card, "Reset Progress",
+                new Vector2(0f, -118f), new Vector2(420f, 58f),
+                new Color(0.16f, 0.115f, 0.095f, 0.95f), new Color(0.95f, 0.76f, 0.60f, 1f), 22);
             restartButton = NewButton("Restart Journey", card, "Restart Journey",
-                new Vector2(0f, -118f), new Vector2(420f, 58f), new Color(0.13f, 0.12f, 0.105f, 0.95f), Gold, 23);
+                new Vector2(0f, -182f), new Vector2(420f, 58f), new Color(0.13f, 0.12f, 0.105f, 0.95f), Gold, 23);
             quitButton = NewButton("Quit", card, "Quit to Desktop",
-                new Vector2(0f, -196f), new Vector2(420f, 58f), new Color(0.13f, 0.12f, 0.105f, 0.95f), MutedText, 23);
+                new Vector2(0f, -252f), new Vector2(420f, 58f), new Color(0.13f, 0.12f, 0.105f, 0.95f), MutedText, 23);
 
             Text hint = NewText("Pause Hint", card, "Esc  Resume   ·   P  Pause   ·   Up / Down  Select",
                 15, MutedText, TextAnchor.MiddleCenter);
-            Anchor((RectTransform)hint.transform, Center, Center, new Vector2(0f, -268f), new Vector2(640f, 26f));
+            Anchor((RectTransform)hint.transform, Center, Center, new Vector2(0f, -312f), new Vector2(640f, 26f));
         }
 
         private static void BuildCompletion(Transform parent, out CanvasGroup group,
