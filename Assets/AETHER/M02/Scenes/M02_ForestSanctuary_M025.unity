@@ -14435,7 +14435,7 @@ MonoBehaviour:
   input: {fileID: 984933055}
   focusOffset: {x: 0, y: 1.3119771, z: 0}
   followDistance: 6
-  distanceLimits: {x: 2.5, y: 9}
+  distanceLimits: {x: 1.2, y: 9}
   pitchLimits: {x: -20, y: 70}
   mouseSensitivity: 0.12
   scrollSensitivity: 0.012

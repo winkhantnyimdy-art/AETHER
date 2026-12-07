@@ -105,6 +105,13 @@ namespace Aether.M02.Editor
             SessionState.SetBool(QuitKey,true);
             Start(M025ScenePath);
         }
+        /// <summary>CP11 verification probe: near-camera foliage occlusion + close-up wildlife under Logs/CP11/driver.</summary>
+        public static void RunM025SessionCP11()
+        {
+            SessionState.SetString(RootKey,Path.GetFullPath("Logs/CP11/driver"));
+            SessionState.SetBool(QuitKey,true);
+            Start(M025ScenePath);
+        }
         private static void Start(string path)
         {
             if(EditorApplication.isPlaying) throw new InvalidOperationException("Stop play before starting a driver session.");
@@ -149,8 +156,14 @@ namespace Aether.M02.Editor
             keyboard=InputSystem.AddDevice<Keyboard>("M02ObservationKeyboard");
             mouse=InputSystem.AddDevice<Mouse>("M02ObservationMouse");
             Focus();Cursor.lockState=CursorLockMode.Locked;Cursor.visible=false;
+            // Probe-only: remove any editor/display frame cap so the FPS sample measures the
+            // scene's real cost rather than a 60 Hz refresh lock.
+            QualitySettings.vSyncCount=0;Application.targetFrameRate=1000;
+            Application.runInBackground=true;
             sampleStart=Time.realtimeSinceStartupAsDouble;idleSince=sampleStart;wasGrounded=player.Grounded;
-            Log("LIVE START scene="+SceneManager.GetActiveScene().path+" focus="+Application.isFocused);
+            Log("LIVE START scene="+SceneManager.GetActiveScene().path+" focus="+Application.isFocused
+                +" vSync="+QualitySettings.vSyncCount+" targetFps="+Application.targetFrameRate
+                +" screen="+Screen.width+"x"+Screen.height);
         }
         private static void Update()
         {
@@ -257,7 +270,7 @@ namespace Aether.M02.Editor
         {
             var route=UnityEngine.Object.FindFirstObjectByType<M02Route>();var oldRoute=UnityEngine.Object.FindFirstObjectByType<M01Route>();
             double elapsed=Time.realtimeSinceStartupAsDouble-sampleStart;
-            Log($"SAMPLE {tag} pos={player.transform.position:F3} grounded={player.Grounded} speed={player.HorizontalSpeed:F3} vertical={player.VerticalSpeed:F3} active={input.GameplayActive} camera={orbit.ActualDistance:F3}/{orbit.RequestedDistance:F3} yaw={orbit.transform.eulerAngles.y:F1} goal={(route!=null?route.ReachedDestination:oldRoute!=null&&oldRoute.ReachedDestination)} found={(route!=null?route.DiscoveredCount+" / "+route.TotalDiscoveries:"n/a")} pending={(route!=null?string.Join("|",route.PendingDiscoveries):"n/a")} audio={DescribeAudio()} flow={DescribeFlow()} wildlife={DescribeWildlife()} renderedTris={UnityStats.triangles} vertices={UnityStats.vertices} draws={UnityStats.drawCalls} setPass={UnityStats.setPassCalls} batchedDraws={UnityStats.staticBatchedDrawCalls + UnityStats.dynamicBatchedDrawCalls + UnityStats.instancedBatchedDrawCalls} animator={(characterBridge!=null?characterBridge.DescribeState():"none")} observedFPS={frames/Math.Max(.001,elapsed):F1} intervalMaxSpeed={maxSpeed:F3} minY={minY:F3} maxY={maxY:F3} takeoffs={jumps} landings={landings} cameraOverlapFrames={overlaps}");
+            Log($"SAMPLE {tag} pos={player.transform.position:F3} grounded={player.Grounded} speed={player.HorizontalSpeed:F3} vertical={player.VerticalSpeed:F3} active={input.GameplayActive} camera={orbit.ActualDistance:F3}/{orbit.RequestedDistance:F3} yaw={orbit.transform.eulerAngles.y:F1} goal={(route!=null?route.ReachedDestination:oldRoute!=null&&oldRoute.ReachedDestination)} found={(route!=null?route.DiscoveredCount+" / "+route.TotalDiscoveries:"n/a")} pending={(route!=null?string.Join("|",route.PendingDiscoveries):"n/a")} audio={DescribeAudio()} flow={DescribeFlow()} wildlife={DescribeWildlife()} renderedTris={UnityStats.triangles} vertices={UnityStats.vertices} draws={UnityStats.drawCalls} setPass={UnityStats.setPassCalls} batchedDraws={UnityStats.staticBatchedDrawCalls + UnityStats.dynamicBatchedDrawCalls + UnityStats.instancedBatchedDrawCalls} animator={(characterBridge!=null?characterBridge.DescribeState():"none")} observedFPS={frames/Math.Max(.001,elapsed):F1} intervalMaxSpeed={maxSpeed:F3} minY={minY:F3} maxY={maxY:F3} takeoffs={jumps} landings={landings} cameraOverlapFrames={overlaps} foliage={orbit.FoliageHiddenCount}/{orbit.FoliageCandidateCount}");
             sampleStart=Time.realtimeSinceStartupAsDouble;frames=jumps=landings=overlaps=0;maxSpeed=0;minY=float.PositiveInfinity;maxY=float.NegativeInfinity;
         }
         private static string DescribeAudio()

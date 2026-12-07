@@ -8,22 +8,32 @@ using UnityEngine;
 namespace Aether.M03.Editor
 {
     /// <summary>
-    /// CP08 Windows x64 Standalone gate. Builds exactly the enabled scene list (M025 first) and
+    /// Windows x64 Standalone gate. Builds exactly the enabled scene list (M025 first) and
     /// fails the batch run with a non-zero exit code when the BuildReport is not Succeeded.
-    /// Batch entry: <c>-executeMethod Aether.M03.Editor.M03StandaloneBuild.BuildCP08</c>.
+    /// Batch entries:
+    ///   -executeMethod Aether.M03.Editor.M03StandaloneBuild.BuildCP08
+    ///   -executeMethod Aether.M03.Editor.M03StandaloneBuild.BuildCP11
     /// </summary>
     public static class M03StandaloneBuild
     {
-        private const string OutputPath = "Builds/AETHER_CP08/AETHER.exe";
+        private const string CP08OutputPath = "Builds/AETHER_CP08/AETHER.exe";
+        private const string CP11OutputPath = "Builds/AETHER_CP11/AETHER.exe";
         private const string RequiredFirstScene = "Assets/AETHER/M02/Scenes/M02_ForestSanctuary_M025.unity";
 
         [MenuItem("AETHER/M03/Build Windows x64 (CP08 gate)")]
-        public static void BuildMenu() => Build();
+        public static void BuildMenu() => Build(CP08OutputPath);
 
-        /// <summary>Batch-mode entry used by the checkpoint command line.</summary>
-        public static void BuildCP08() => Build();
+        /// <summary>CP11 gate: camera foliage polish standalone.</summary>
+        [MenuItem("AETHER/M03/Build Windows x64 (CP11 gate)")]
+        public static void BuildCP11Menu() => BuildCP11();
 
-        private static void Build()
+        /// <summary>Batch-mode entry used by the CP08 checkpoint command line.</summary>
+        public static void BuildCP08() => Build(CP08OutputPath);
+
+        /// <summary>Batch-mode entry used by the CP11 checkpoint command line.</summary>
+        public static void BuildCP11() => Build(CP11OutputPath);
+
+        private static void Build(string outputPath)
         {
             var scenes = new List<string>();
             foreach (EditorBuildSettingsScene scene in EditorBuildSettings.scenes)
@@ -35,7 +45,7 @@ namespace Aether.M03.Editor
                 throw new InvalidOperationException("Build index 0 must be " + RequiredFirstScene +
                                                     "; found " + scenes[0]);
 
-            string output = Path.GetFullPath(OutputPath);
+            string output = Path.GetFullPath(outputPath);
             Directory.CreateDirectory(Path.GetDirectoryName(output));
 
             var options = new BuildPlayerOptions
@@ -48,12 +58,12 @@ namespace Aether.M03.Editor
 
             BuildReport report = BuildPipeline.BuildPlayer(options);
             BuildSummary summary = report.summary;
-            Debug.Log($"CP08 BUILD result={summary.result} errors={summary.totalErrors} " +
+            Debug.Log($"BUILD result={summary.result} errors={summary.totalErrors} " +
                       $"warnings={summary.totalWarnings} size={summary.totalSize} " +
-                      $"time={summary.totalTime} output={OutputPath} scenes={string.Join(",", scenes)}");
+                      $"time={summary.totalTime} output={outputPath} scenes={string.Join(",", scenes)}");
 
             if (summary.result != BuildResult.Succeeded)
-                throw new Exception($"CP08 Windows build failed with {summary.totalErrors} error(s).");
+                throw new Exception($"Windows build failed with {summary.totalErrors} error(s).");
         }
     }
 }
