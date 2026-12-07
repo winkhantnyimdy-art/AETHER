@@ -127,6 +127,13 @@ namespace Aether.M02.Editor
             SessionState.SetBool(QuitKey,true);
             Start(M025ScenePath);
         }
+        /// <summary>CP14 verification probe: 100% Sanctuary Harmony finale under Logs/CP14/driver.</summary>
+        public static void RunM025SessionCP14()
+        {
+            SessionState.SetString(RootKey,Path.GetFullPath("Logs/CP14/driver"));
+            SessionState.SetBool(QuitKey,true);
+            Start(M025ScenePath);
+        }
         private static void Start(string path)
         {
             if(EditorApplication.isPlaying) throw new InvalidOperationException("Stop play before starting a driver session.");
@@ -301,6 +308,48 @@ namespace Aether.M02.Editor
                         +" bytes="+(File.Exists(Aether.M03.M03SanctuarySave.SavePath)?new FileInfo(Aether.M03.M03SanctuarySave.SavePath).Length:0)
                         +" content="+(File.Exists(Aether.M03.M03SanctuarySave.SavePath)?File.ReadAllText(Aether.M03.M03SanctuarySave.SavePath).Replace("\n"," ").Replace("\r"," "):"none"));
                     end=now+.5;break;
+                case "landmark":
+                {
+                    // CP14: the discovery triggers are box colliders, so standing inside one is the
+                    // deterministic way to exercise them. c.tag holds an optional label substring.
+                    // Shard/lore teleports can incidentally cross a trigger, so match every child,
+                    // not just the still-pending ones, and report whether it was already unlocked.
+                    var landmarkRoute=UnityEngine.Object.FindFirstObjectByType<M02Route>();
+                    if(landmarkRoute==null||landmarkRoute.DiscoveryRoot==null)throw new InvalidDataException("M02Route discovery root missing.");
+                    string want=(c.tag??"").Trim();
+                    BoxCollider landmarkBox=null;string landmarkLabel=null;
+                    foreach(Transform child in landmarkRoute.DiscoveryRoot)
+                    {
+                        int split=child.name.IndexOf("::",StringComparison.Ordinal);
+                        if(split<=0)continue;
+                        string label=child.name.Substring(split+2);
+                        if(want.Length>0&&label.IndexOf(want,StringComparison.OrdinalIgnoreCase)<0)continue;
+                        var box=child.GetComponent<BoxCollider>();
+                        if(box==null)continue;
+                        landmarkBox=box;landmarkLabel=label;break;
+                    }
+                    if(landmarkBox==null)throw new InvalidDataException("No landmark matches '"+want+"'.");
+                    bool wasPending=landmarkRoute.PendingDiscoveries.Contains(landmarkLabel);
+                    Bounds bounds=landmarkBox.bounds;
+                    Vector3 stand=new Vector3(bounds.center.x,bounds.center.y,bounds.center.z);
+                    if(Physics.Raycast(bounds.center+Vector3.up*3f,Vector3.down,out RaycastHit groundHit,12f,~0,QueryTriggerInteraction.Ignore))
+                        stand.y=groundHit.point.y+.05f;
+                    MoveProbe("LANDMARK '"+landmarkLabel+"' pending="+wasPending+" @"+bounds.center.ToString("F2"),stand);
+                    end=now+1.2;break;
+                }
+                case "awaken":
+                {
+                    // CP14: stand inside the shrine destination trigger; the route only fires once
+                    // M01PlayerController reports Grounded, so aim at the trigger volume's centre
+                    // (a downward ray can land on the shrine's overhang above the trigger) and let
+                    // the controller settle before sampling.
+                    var shrineRoute=UnityEngine.Object.FindFirstObjectByType<M02Route>();
+                    if(shrineRoute==null)throw new InvalidDataException("M02Route missing.");
+                    Bounds bounds=shrineRoute.DestinationBounds;
+                    Vector3 stand=bounds.center+Vector3.up*.1f;
+                    MoveProbe("SHRINE awake bounds="+bounds+" -> "+stand.ToString("F2"),stand);
+                    end=now+3.0;break;
+                }
                 case "resetprogress":
                     Aether.M03.M03SanctuarySave.ResetProgress();
                     Log("RESETPROGRESS "+(Aether.M03.M03SanctuarySave.Describe()));
@@ -394,15 +443,21 @@ namespace Aether.M02.Editor
             var stones=UnityEngine.Object.FindObjectsByType<Aether.M03.M03LoreStone>(FindObjectsSortMode.None);
             int readStones=0;
             foreach(var stone in stones)if(stone!=null&&stone.HasBeenRead)readStones++;
+            var harmony=UnityEngine.Object.FindFirstObjectByType<Aether.M03.M03SanctuaryHarmony>();
             return $"shards={Aether.M03.M03SanctuarySave.CollectedShardCount}/7 sceneCollected={collected}/{shards.Length}"
                 +$" lore={Aether.M03.M03SanctuarySave.ReadLoreCount}/3 sceneRead={readStones}/{stones.Length}"
+                +$" landmarks={Aether.M03.M03SanctuarySave.LandmarkCount}/3"
                 +$" camp={(Aether.M03.M03SanctuarySave.CampDiscovered?1:0)}"
                 +$" lookout={(Aether.M03.M03SanctuarySave.LookoutDiscovered?1:0)}"
                 +$" gorge={(Aether.M03.M03SanctuarySave.GorgeDiscovered?1:0)}"
                 +$" shrine={(Aether.M03.M03SanctuarySave.ShrineAwakened?1:0)}"
+                +$" harmony={(Aether.M03.M03SanctuarySave.HarmonyAchieved?1:0)}"
+                +$" requirements={(Aether.M03.M03SanctuarySave.HarmonyRequirementsMet?1:0)}"
+                +$" harmonyApplied={(harmony!=null&&harmony.HarmonyApplied?1:0)}"
                 +$" hasSave={(Aether.M03.M03SanctuarySave.HasAnyProgress?1:0)}"
                 +$" file={(File.Exists(Aether.M03.M03SanctuarySave.SavePath)?1:0)}"
-                +$" hudShards={(hud!=null?hud.ShardCount:-1)} hudLore={(hud!=null&&hud.LoreOpen?1:0)}";
+                +$" hudShards={(hud!=null?hud.ShardCount:-1)} hudLore={(hud!=null&&hud.LoreOpen?1:0)}"
+                +$" hudHarmony={(hud!=null&&hud.HarmonyBadgeVisible?1:0)}";
         }
         private static string DescribeAudio()
         {
@@ -412,13 +467,13 @@ namespace Aether.M02.Editor
             if(manager!=null)
                 foreach(var source in manager.GetComponentsInChildren<AudioSource>(true))
                     if(source.isPlaying){playing++;names.Add(source.clip!=null?source.clip.name:"?");}
-            return $"listener={(listener!=null&&listener.enabled)} manager={(manager!=null)} muted={(manager!=null&&manager.Muted)} ambient={(manager!=null&&manager.AmbientPlaying)} playing={playing}[{string.Join(",",names)}] master={AudioListener.volume:F2} steps={(manager!=null?manager.FootstepCount:0)} takeoffs={(manager!=null?manager.TakeoffCount:0)} landings={(manager!=null?manager.LandingCount:0)} chimes={(manager!=null?manager.DiscoveryChimeCount:0)} shardChimes={(manager!=null?manager.ShardChimeCount:0)} shrine={(manager!=null?manager.ShrineChordCount:0)}";
+            return $"listener={(listener!=null&&listener.enabled)} manager={(manager!=null)} muted={(manager!=null&&manager.Muted)} ambient={(manager!=null&&manager.AmbientPlaying)} playing={playing}[{string.Join(",",names)}] master={AudioListener.volume:F2} steps={(manager!=null?manager.FootstepCount:0)} takeoffs={(manager!=null?manager.TakeoffCount:0)} landings={(manager!=null?manager.LandingCount:0)} chimes={(manager!=null?manager.DiscoveryChimeCount:0)} shardChimes={(manager!=null?manager.ShardChimeCount:0)} shrine={(manager!=null?manager.ShrineChordCount:0)} harmonyChords={(manager!=null?manager.HarmonyChordCount:0)}";
         }
         private static string DescribeFlow()
         {
             var flow=UnityEngine.Object.FindFirstObjectByType<Aether.M03.M03GameFlowUI>();
             if(flow==null)return "none";
-            return $"title={(flow.TitleVisible?1:0)} paused={(flow.PausedVisible?1:0)} complete={(flow.CompletionVisible?1:0)} timeScale={Time.timeScale:F2} cursorLocked={(Cursor.lockState==CursorLockMode.Locked?1:0)} volume={flow.Volume01:F2} sensitivity={flow.Sensitivity01:F2} camSensitivity={(orbit!=null?orbit.MouseSensitivity:0f):F3} found={flow.DiscoveriesFound}/{flow.DiscoveriesTotal}";
+            return $"title={(flow.TitleVisible?1:0)} paused={(flow.PausedVisible?1:0)} complete={(flow.CompletionVisible?1:0)} timeScale={Time.timeScale:F2} cursorLocked={(Cursor.lockState==CursorLockMode.Locked?1:0)} volume={flow.Volume01:F2} sensitivity={flow.Sensitivity01:F2} camSensitivity={(orbit!=null?orbit.MouseSensitivity:0f):F3} found={flow.DiscoveriesFound}/{flow.DiscoveriesTotal} rank=[{flow.RankText}]";
         }
         private static string DescribeWildlife()
         {

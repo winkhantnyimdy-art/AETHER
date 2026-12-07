@@ -47,9 +47,13 @@ namespace Aether.M03
         [SerializeField] private Slider sensitivitySlider;
         [SerializeField] private Text volumeValueText;
         [SerializeField] private Text sensitivityValueText;
+        [SerializeField] private Text pauseSummary;
 
         [Header("Completion")]
         [SerializeField] private Text completionDiscoveries;
+        [SerializeField] private Text completionShards;
+        [SerializeField] private Text completionLore;
+        [SerializeField] private Text completionRank;
         [SerializeField] private Button continueButton;
         [SerializeField] private Button completionRestartButton;
 
@@ -61,6 +65,9 @@ namespace Aether.M03
 
         private const float FadePerSecond = 4.5f;
         private const float SliderStep = 0.05f;
+
+        private static readonly Color GoldColor = new Color(0.949f, 0.839f, 0.620f, 1f);
+        private static readonly Color MutedTextColor = new Color(0.960f, 0.930f, 0.860f, 0.72f);
 
         private FlowScreen screen = FlowScreen.Playing;
         private Selectable[] titleRows = new Selectable[0];
@@ -87,6 +94,8 @@ namespace Aether.M03
         public float Sensitivity01 => sensitivitySlider != null ? sensitivitySlider.value : -1f;
         public int DiscoveriesFound => found;
         public int DiscoveriesTotal => total;
+        /// <summary>CP14: the completion card's rank line ("Sanctuary Keeper (100%)" at harmony).</summary>
+        public string RankText => completionRank != null ? completionRank.text : string.Empty;
 
         private void Awake()
         {
@@ -135,6 +144,9 @@ namespace Aether.M03
                 route.OnDestinationReached += HandleDestinationReached;
                 route.OnProgressChanged += HandleProgressChanged;
             }
+            M03SanctuarySave.ShardCollected += HandleProgressionChanged;
+            M03SanctuarySave.LoreRead += HandleProgressionChanged;
+            M03SanctuarySave.HarmonyRestored += HandleHarmonyRestored;
         }
 
         private void Start()
@@ -156,6 +168,9 @@ namespace Aether.M03
                 route.OnDestinationReached -= HandleDestinationReached;
                 route.OnProgressChanged -= HandleProgressChanged;
             }
+            M03SanctuarySave.ShardCollected -= HandleProgressionChanged;
+            M03SanctuarySave.LoreRead -= HandleProgressionChanged;
+            M03SanctuarySave.HarmonyRestored -= HandleHarmonyRestored;
 
             // Leaving play mode (or disabling the shell) must not strand a frozen clock or a
             // suppressed cursor: both are global state that outlives the component.
@@ -463,6 +478,7 @@ namespace Aether.M03
             float normalized = Mathf.InverseLerp(sensitivityRange.x, sensitivityRange.y, sensitivity);
             if (sensitivitySlider != null) sensitivitySlider.SetValueWithoutNotify(normalized);
             UpdateSensitivityLabel(normalized);
+            RefreshStatsText();
         }
 
         private void ApplyVolume(float value)
@@ -516,11 +532,44 @@ namespace Aether.M03
             RefreshCompletionText();
         }
 
+        private void HandleProgressionChanged(int unused) => RefreshStatsText();
+
+        private void HandleHarmonyRestored() => RefreshStatsText();
+
         private void RefreshCompletionText()
         {
+            RefreshStatsText();
             if (completionDiscoveries != null)
                 completionDiscoveries.text = $"Discoveries  {found} / {Mathf.Max(0, total)}";
         }
+
+        /// <summary>CP14: refresh every completion-card stat plus the pause summary line.</summary>
+        private void RefreshStatsText()
+        {
+            int shards = M03SanctuarySave.CollectedShardCount;
+            int lore = M03SanctuarySave.ReadLoreCount;
+            bool harmony = M03SanctuarySave.HarmonyAchieved;
+
+            if (completionShards != null)
+                completionShards.text = $"Light Shards  {shards} / {M03SanctuarySave.ShardCount}";
+            if (completionLore != null)
+                completionLore.text = $"Lore Stones  {lore} / {M03SanctuarySave.LoreCount}";
+            if (completionRank != null)
+            {
+                completionRank.text = harmony ? "Sanctuary Keeper (100%)" : "Sanctuary Awakener";
+                completionRank.color = harmony ? GoldColor : MutedTextColor;
+            }
+            if (pauseSummary != null)
+            {
+                pauseSummary.text = $"Discoveries  {found} / {Mathf.Max(0, total)}   ·   "
+                                    + $"Shards  {shards} / {M03SanctuarySave.ShardCount}   ·   "
+                                    + $"Lore  {lore} / {M03SanctuarySave.LoreCount}"
+                                    + (harmony ? "   ·   Sanctuary Keeper" : string.Empty);
+            }
+        }
+
+        /// <summary>CP14: called by the harmony finale so an open completion card matches the world.</summary>
+        public void RefreshCompletionStats() => RefreshStatsText();
 
         /// <summary>CP13: "Continue" reads as a resume when a save exists; otherwise "Begin Journey".</summary>
         private void RefreshTitleLabels()
@@ -562,6 +611,8 @@ namespace Aether.M03
             volumeSlider != null && sensitivitySlider != null &&
             volumeValueText != null && sensitivityValueText != null &&
             completionDiscoveries != null &&
+            completionShards != null && completionLore != null && completionRank != null &&
+            pauseSummary != null &&
             continueButton != null && completionRestartButton != null;
 #endif
     }

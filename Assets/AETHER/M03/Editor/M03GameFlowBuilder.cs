@@ -155,14 +155,16 @@ namespace Aether.M03.Editor
             Button resumeButton, resetProgressButton, restartButton, quitButton;
             Slider volumeSlider, sensitivitySlider;
             Text volumeValue, sensitivityValue;
-            Text completionDiscoveries;
+            Text completionDiscoveries, completionShards, completionLore, completionRank;
+            Text pauseSummary;
             Button continueButton, completionRestartButton;
 
             BuildTitle(canvasTransform, out titleGroup, out beginButton, out newJourneyButton);
             BuildPause(canvasTransform, out pauseGroup, out resumeButton,
                 out volumeSlider, out volumeValue, out sensitivitySlider, out sensitivityValue,
-                out resetProgressButton, out restartButton, out quitButton);
+                out resetProgressButton, out restartButton, out quitButton, out pauseSummary);
             BuildCompletion(canvasTransform, out completionGroup, out completionDiscoveries,
+                out completionShards, out completionLore, out completionRank,
                 out continueButton, out completionRestartButton);
 
             var flow = root.AddComponent<M03GameFlowUI>();
@@ -185,7 +187,11 @@ namespace Aether.M03.Editor
             Assign(so, "sensitivitySlider", sensitivitySlider);
             Assign(so, "volumeValueText", volumeValue);
             Assign(so, "sensitivityValueText", sensitivityValue);
+            Assign(so, "pauseSummary", pauseSummary);
             Assign(so, "completionDiscoveries", completionDiscoveries);
+            Assign(so, "completionShards", completionShards);
+            Assign(so, "completionLore", completionLore);
+            Assign(so, "completionRank", completionRank);
             Assign(so, "continueButton", continueButton);
             Assign(so, "completionRestartButton", completionRestartButton);
             SetBool(so, "skipTitleOnStart", false);
@@ -242,7 +248,8 @@ namespace Aether.M03.Editor
         private static void BuildPause(Transform parent, out CanvasGroup group,
             out Button resumeButton, out Slider volumeSlider, out Text volumeValue,
             out Slider sensitivitySlider, out Text sensitivityValue,
-            out Button resetProgressButton, out Button restartButton, out Button quitButton)
+            out Button resetProgressButton, out Button restartButton, out Button quitButton,
+            out Text pauseSummary)
         {
             RectTransform pause = FullScreen("Pause Overlay", parent);
             Image dim = pause.gameObject.AddComponent<Image>();
@@ -269,8 +276,14 @@ namespace Aether.M03.Editor
             Text subtitle = NewText("Subtitle", card, "AETHER  /  Sunset Sanctuary", 20, MutedText, TextAnchor.MiddleCenter);
             Anchor((RectTransform)subtitle.transform, Center, Center, new Vector2(0f, 188f), new Vector2(700f, 34f));
 
+            // CP14: live progression summary (discoveries · shards · lore · rank).
+            pauseSummary = NewText("Progress Summary", card,
+                "Discoveries  0 / 3   ·   Shards  0 / 7   ·   Lore  0 / 3",
+                15, MutedText, TextAnchor.MiddleCenter);
+            Anchor((RectTransform)pauseSummary.transform, Center, Center, new Vector2(0f, 152f), new Vector2(700f, 24f));
+
             resumeButton = NewButton("Resume", card, "Resume",
-                new Vector2(0f, 108f), new Vector2(420f, 62f), Teal, Ivory, 26);
+                new Vector2(0f, 92f), new Vector2(420f, 62f), Teal, Ivory, 26);
 
             volumeSlider = NewSliderRow(card, "Master Volume", "Master Volume", "100%", 26f,
                 out volumeValue);
@@ -291,7 +304,8 @@ namespace Aether.M03.Editor
         }
 
         private static void BuildCompletion(Transform parent, out CanvasGroup group,
-            out Text discoveries, out Button continueButton, out Button restartButton)
+            out Text discoveries, out Text shards, out Text lore, out Text rank,
+            out Button continueButton, out Button restartButton)
         {
             RectTransform completion = FullScreen("Completion Overlay", parent);
             Image dim = completion.gameObject.AddComponent<Image>();
@@ -300,37 +314,47 @@ namespace Aether.M03.Editor
             group = AddGroup(completion, 0f);
 
             RectTransform card = NewRect("Completion Card", completion);
-            Anchor(card, Center, Center, Vector2.zero, new Vector2(820f, 540f));
+            Anchor(card, Center, Center, Vector2.zero, new Vector2(860f, 700f));
             var cardImage = card.gameObject.AddComponent<Image>();
             cardImage.color = CardBacking;
             cardImage.raycastTarget = true;
 
             Text header = NewText("Header", card, "SANCTUARY AWAKENED", 40, Gold, TextAnchor.MiddleCenter);
             header.fontStyle = FontStyle.Bold;
-            Anchor((RectTransform)header.transform, Center, Center, new Vector2(0f, 186f), new Vector2(760f, 64f));
+            Anchor((RectTransform)header.transform, Center, Center, new Vector2(0f, 300f), new Vector2(800f, 64f));
 
             RectTransform rule = NewRect("Accent Rule", card);
-            Anchor(rule, Center, Center, new Vector2(0f, 146f), new Vector2(220f, 3f));
+            Anchor(rule, Center, Center, new Vector2(0f, 258f), new Vector2(220f, 3f));
             var ruleImage = rule.gameObject.AddComponent<Image>();
             ruleImage.color = Gold;
             ruleImage.raycastTarget = false;
 
             Text subtitle = NewText("Subtitle", card, "The ancient shrine answers your journey.",
                 22, Ivory, TextAnchor.MiddleCenter);
-            Anchor((RectTransform)subtitle.transform, Center, Center, new Vector2(0f, 104f), new Vector2(740f, 40f));
+            Anchor((RectTransform)subtitle.transform, Center, Center, new Vector2(0f, 216f), new Vector2(780f, 40f));
 
             discoveries = NewText("Discoveries", card, "Discoveries  0 / 3", 30, Gold, TextAnchor.MiddleCenter);
-            Anchor((RectTransform)discoveries.transform, Center, Center, new Vector2(0f, 42f), new Vector2(740f, 52f));
+            Anchor((RectTransform)discoveries.transform, Center, Center, new Vector2(0f, 160f), new Vector2(780f, 48f));
+
+            shards = NewText("Shards", card, "Light Shards  0 / 7", 26, Ivory, TextAnchor.MiddleCenter);
+            Anchor((RectTransform)shards.transform, Center, Center, new Vector2(0f, 112f), new Vector2(780f, 42f));
+
+            lore = NewText("Lore", card, "Lore Stones  0 / 3", 26, Ivory, TextAnchor.MiddleCenter);
+            Anchor((RectTransform)lore.transform, Center, Center, new Vector2(0f, 64f), new Vector2(780f, 42f));
+
+            rank = NewText("Rank", card, "Sanctuary Awakener", 26, MutedText, TextAnchor.MiddleCenter);
+            rank.fontStyle = FontStyle.Bold;
+            Anchor((RectTransform)rank.transform, Center, Center, new Vector2(0f, 6f), new Vector2(780f, 42f));
 
             continueButton = NewButton("Continue Exploring", card, "Continue Exploring",
-                new Vector2(0f, -52f), new Vector2(420f, 64f), Teal, Ivory, 26);
+                new Vector2(0f, -70f), new Vector2(420f, 64f), Teal, Ivory, 26);
 
             restartButton = NewButton("Restart Journey", card, "Restart Journey",
-                new Vector2(0f, -132f), new Vector2(420f, 56f), new Color(0.13f, 0.12f, 0.105f, 0.95f), Gold, 22);
+                new Vector2(0f, -148f), new Vector2(420f, 56f), new Color(0.13f, 0.12f, 0.105f, 0.95f), Gold, 22);
 
             Text hint = NewText("Completion Hint", card, "Esc  Continue exploring",
                 15, MutedText, TextAnchor.MiddleCenter);
-            Anchor((RectTransform)hint.transform, Center, Center, new Vector2(0f, -204f), new Vector2(600f, 24f));
+            Anchor((RectTransform)hint.transform, Center, Center, new Vector2(0f, -222f), new Vector2(600f, 24f));
         }
 
         // ------------------------------------------------------------------ widget helpers

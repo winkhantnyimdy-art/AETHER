@@ -103,6 +103,7 @@ namespace Aether.M03.Editor
             Assign(so, "jumpLandClip", clips.JumpLand);
             Assign(so, "discoveryClip", clips.DiscoveryChime);
             Assign(so, "shrineClip", clips.ShrineAwakened);
+            Assign(so, "harmonyClip", clips.HarmonyFinale);
             if (toastGroup != null) Assign(so, "muteGroup", toastGroup);
             if (toastText != null) Assign(so, "muteText", toastText);
             so.ApplyModifiedPropertiesWithoutUndo();
@@ -136,7 +137,7 @@ namespace Aether.M03.Editor
 
         private sealed class Clips
         {
-            public AudioClip Ambience, FootstepA, FootstepB, JumpStart, JumpLand, DiscoveryChime, ShrineAwakened;
+            public AudioClip Ambience, FootstepA, FootstepB, JumpStart, JumpLand, DiscoveryChime, ShrineAwakened, HarmonyFinale;
         }
 
         private static Clips GenerateClips()
@@ -150,6 +151,8 @@ namespace Aether.M03.Editor
                 JumpLand = Bake("sfx_jump_land", JumpLand()),
                 DiscoveryChime = Bake("sfx_discovery_chime", Chime()),
                 ShrineAwakened = Bake("sfx_shrine_awakened", ShrineChord()),
+                // CP14 finale: a warm, layered major-add9 completion chord.
+                HarmonyFinale = Bake("AE_SFX_HarmonyFinale", HarmonyFinaleChord()),
             };
             return clips;
         }
@@ -339,6 +342,24 @@ namespace Aether.M03.Editor
             LowPassInPlace(buffer, 5200f);
             Normalize(buffer, 0.62f);
             FadeEdges(buffer, 0.004f, 0.18f);
+            return buffer;
+        }
+
+        /// <summary>
+        /// CP14 celebration: a warm D-major add9 stack (D2, D3, A3, D4, F#4, A4) layered with
+        /// staggered onsets and long decays, then softened with a hall-like echo tail.
+        /// </summary>
+        private static float[] HarmonyFinaleChord()
+        {
+            var buffer = Chord(
+                new[] { 73.42f, 146.83f, 220f, 293.66f, 369.99f, 440f },
+                new[] { 0f, 0.03f, 0.10f, 0.17f, 0.26f, 0.34f },
+                new[] { 2.6f, 2.2f, 1.9f, 1.7f, 1.5f, 1.4f },
+                4.9f, 7003, 0.09f);
+            AddEcho(buffer, 0.23f, 0.34f, 3);
+            LowPassInPlace(buffer, 6000f);
+            Normalize(buffer, 0.62f);
+            FadeEdges(buffer, 0.005f, 0.55f);
             return buffer;
         }
 

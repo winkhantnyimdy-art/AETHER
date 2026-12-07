@@ -30,6 +30,11 @@ namespace Aether.M03
         [SerializeField] private RectTransform shardRect;
         [SerializeField] private Text shardText;
 
+        [Header("Top-left harmony badge")]
+        [SerializeField] private CanvasGroup harmonyGroup;
+        [SerializeField] private RectTransform harmonyRect;
+        [SerializeField] private Text harmonyText;
+
         [Header("Lore prompt and inscription card")]
         [SerializeField] private CanvasGroup promptGroup;
         [SerializeField] private Text promptText;
@@ -60,8 +65,11 @@ namespace Aether.M03
         private float bannerBaseY;
         private Vector3 counterBaseScale = Vector3.one;
         private Vector3 shardBaseScale = Vector3.one;
+        private Vector3 harmonyBaseScale = Vector3.one;
         private float shardVisibleUntil;
         private float shardPop;
+        private float harmonyPop;
+        private bool harmonyVisible;
         private bool tabWasHeld;
         private bool controlsDismissed;
         private int discoveredCount;
@@ -87,6 +95,9 @@ namespace Aether.M03
         /// <summary>CP13: true while the inscription card is displayed.</summary>
         public bool LoreOpen => loreOpen;
 
+        /// <summary>CP14: the permanent gold badge is on screen.</summary>
+        public bool HarmonyBadgeVisible => harmonyVisible;
+
         private void Awake()
         {
             if (route == null) route = FindFirstObjectByType<M02Route>();
@@ -98,6 +109,7 @@ namespace Aether.M03
             }
             if (counterRect != null) counterBaseScale = counterRect.localScale;
             if (shardRect != null) shardBaseScale = shardRect.localScale;
+            if (harmonyRect != null) harmonyBaseScale = harmonyRect.localScale;
             if (loreBody != null)
             {
                 loreBody.horizontalOverflow = HorizontalWrapMode.Wrap;
@@ -130,6 +142,9 @@ namespace Aether.M03
             RefreshShardText();
             SetAlpha(counterGroup, 0f);
             SetAlpha(shardGroup, 0f);
+            // The harmony badge is permanent state, so a 100% save shows it from the first frame.
+            harmonyVisible = M03SanctuarySave.HarmonyAchieved;
+            SetAlpha(harmonyGroup, harmonyVisible ? 1f : 0f);
             SetAlpha(promptGroup, 0f);
             SetAlpha(loreGroup, 0f);
             SetAlpha(bannerGroup, 0f);
@@ -171,6 +186,7 @@ namespace Aether.M03
 
             UpdateCounter(now, dt);
             UpdateShardCounter(now, dt);
+            UpdateHarmonyBadge(dt);
             UpdateLorePrompt(dt);
             UpdateLoreCard(dt);
             UpdateBanner(now);
@@ -208,6 +224,18 @@ namespace Aether.M03
             shardPop = Mathf.MoveTowards(shardPop, 0f, dt * 3.2f);
             if (shardRect != null)
                 shardRect.localScale = shardBaseScale * (1f + 0.06f * shardPop);
+        }
+
+        private void UpdateHarmonyBadge(float dt)
+        {
+            if (harmonyGroup == null || harmonyText == null) return;
+
+            float target = harmonyVisible ? 1f : 0f;
+            harmonyGroup.alpha = SmoothAlpha(harmonyGroup.alpha, target, dt);
+
+            harmonyPop = Mathf.MoveTowards(harmonyPop, 0f, dt * 2.6f);
+            if (harmonyRect != null)
+                harmonyRect.localScale = harmonyBaseScale * (1f + 0.05f * harmonyPop);
         }
 
         private void UpdateLorePrompt(float dt)
@@ -295,9 +323,11 @@ namespace Aether.M03
 
         private void HandleDestinationReached()
         {
+            // MarkShrineAwakened raises the event synchronously, so a 100% completion has already
+            // been detected (and its finale banner queued) by the time this returns.
             M03SanctuarySave.MarkShrineAwakened();
             ShowCounter(4f);
-            EnqueueBanner("Ancient Shrine Awakened");
+            if (!M03SanctuarySave.HarmonyAchieved) EnqueueBanner("Ancient Shrine Awakened");
         }
 
         private void HandleProgressChanged(int found, int total)
@@ -340,6 +370,17 @@ namespace Aether.M03
         {
             shardVisibleUntil = Mathf.Max(shardVisibleUntil, Time.unscaledTime + seconds);
             shardPop = 1f;
+        }
+
+        /// <summary>
+        /// CP14: reveal the permanent gold Sanctuary Harmony badge. <paramref name="celebrate"/>
+        /// also queues the celebratory banner; a restored 100% save only reveals the badge.
+        /// </summary>
+        public void ShowHarmonyBadge(bool celebrate)
+        {
+            harmonyVisible = true;
+            harmonyPop = 1f;
+            if (celebrate) EnqueueBanner("SANCTUARY HARMONY RESTORED — 100%");
         }
 
         /// <summary>CP13: show or hide the "[E] Read Inscription" prompt near a Lore Stone.</summary>
@@ -456,6 +497,7 @@ namespace Aether.M03
             route != null && player != null &&
             counterGroup != null && counterRect != null && counterText != null &&
             shardGroup != null && shardRect != null && shardText != null &&
+            harmonyGroup != null && harmonyRect != null && harmonyText != null &&
             promptGroup != null && promptText != null &&
             loreGroup != null && loreTitle != null && loreBody != null &&
             bannerGroup != null && bannerRect != null && bannerTitle != null &&

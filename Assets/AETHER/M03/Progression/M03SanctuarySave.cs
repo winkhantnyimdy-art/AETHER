@@ -12,9 +12,12 @@ namespace Aether.M03
     /// </summary>
     public static class M03SanctuarySave
     {
-        public const int CurrentVersion = 1;
+        // Version 2 adds "harmonyAchieved". Older (v1) files load with it false and the
+        // runtime harmony detector grants it once the three shrine requirements are met.
+        public const int CurrentVersion = 2;
         public const int ShardCount = 7;
         public const int LoreCount = 3;
+        public const int LandmarkTotal = 3;
 
         /// <summary>Landmark labels used by M02Route, mapped to stable save ids.</summary>
         public const string LandmarkCamp = "Camp";
@@ -29,6 +32,7 @@ namespace Aether.M03
             public bool lookout;
             public bool gorge;
             public bool shrineAwakened;
+            public bool harmonyAchieved;
             public bool[] shards = new bool[ShardCount];
             public bool[] lore = new bool[LoreCount];
         }
@@ -40,6 +44,12 @@ namespace Aether.M03
         public static event Action<int> ShardCollected;
         /// <summary>Raised after a lore stone is read (id 0..2) and persisted.</summary>
         public static event Action<int> LoreRead;
+        /// <summary>Raised after a landmark discovery is persisted (stable save id).</summary>
+        public static event Action<string> LandmarkDiscovered;
+        /// <summary>Raised after the Ancient Shrine awakening is persisted.</summary>
+        public static event Action ShrineAwakenedEvent;
+        /// <summary>Raised the first time 100% Sanctuary Harmony is persisted.</summary>
+        public static event Action HarmonyRestored;
         /// <summary>Raised after the save has been erased to a fresh state.</summary>
         public static event Action ProgressReset;
 
@@ -50,6 +60,30 @@ namespace Aether.M03
         public static bool LookoutDiscovered { get { EnsureLoaded(); return data.lookout; } }
         public static bool GorgeDiscovered { get { EnsureLoaded(); return data.gorge; } }
         public static bool ShrineAwakened { get { EnsureLoaded(); return data.shrineAwakened; } }
+        /// <summary>CP14: true once the 100% Sanctuary Harmony finale has been persisted.</summary>
+        public static bool HarmonyAchieved { get { EnsureLoaded(); return data.harmonyAchieved; } }
+
+        public static int LandmarkCount
+        {
+            get
+            {
+                EnsureLoaded();
+                int count = 0;
+                if (data.camp) count++;
+                if (data.lookout) count++;
+                if (data.gorge) count++;
+                return count;
+            }
+        }
+
+        /// <summary>CP14: all three finale requirements — shrine awakened, 7 shards, 3 inscriptions.</summary>
+        public static bool HarmonyRequirementsMet
+        {
+            get
+            {
+                return ShrineAwakened && CollectedShardCount >= ShardCount && ReadLoreCount >= LoreCount;
+            }
+        }
 
         public static int CollectedShardCount
         {
@@ -154,6 +188,7 @@ namespace Aether.M03
                     return false;
             }
             Save();
+            LandmarkDiscovered?.Invoke(id);
             return true;
         }
 
@@ -163,6 +198,21 @@ namespace Aether.M03
             if (data.shrineAwakened) return false;
             data.shrineAwakened = true;
             Save();
+            ShrineAwakenedEvent?.Invoke();
+            return true;
+        }
+
+        /// <summary>
+        /// CP14: persist 100% Sanctuary Harmony. Returns true only on the first transition, so
+        /// the celebration fanfare/banner fires once and a reload restores the world quietly.
+        /// </summary>
+        public static bool MarkHarmonyAchieved()
+        {
+            EnsureLoaded();
+            if (data.harmonyAchieved) return false;
+            data.harmonyAchieved = true;
+            Save();
+            HarmonyRestored?.Invoke();
             return true;
         }
 
@@ -199,8 +249,10 @@ namespace Aether.M03
             return "version=" + data.version
                    + " shards=" + CollectedShardCount + "/" + ShardCount
                    + " lore=" + ReadLoreCount + "/" + LoreCount
-                   + " landmarks=" + (data.camp ? "1" : "0") + (data.lookout ? "1" : "0") + (data.gorge ? "1" : "0")
+                   + " landmarks=" + LandmarkCount + "/" + LandmarkTotal
+                   + " camp=" + (data.camp ? "1" : "0") + (data.lookout ? "1" : "0") + (data.gorge ? "1" : "0")
                    + " shrine=" + (data.shrineAwakened ? "1" : "0")
+                   + " harmony=" + (data.harmonyAchieved ? "1" : "0")
                    + " path=" + SavePath;
         }
 

@@ -117,6 +117,25 @@ namespace Aether.M03.Editor
             Text shardLabel = NewText("Label", shard, "Shards  0 / 7", 21, Ivory, TextAnchor.MiddleLeft);
             Stretch((RectTransform)shardLabel.transform, 46f, 14f, 0f, 0f);
 
+            // --- Top-left harmony badge (CP14) ------------------------------------
+            RectTransform harmony = NewRect("Harmony Badge", canvasTransform);
+            Anchor(harmony, new Vector2(0f, 1f), new Vector2(0f, 1f), new Vector2(40f, -154f), new Vector2(312f, 48f));
+            Image harmonyBacking = harmony.gameObject.AddComponent<Image>();
+            harmonyBacking.color = new Color(0.40f, 0.30f, 0.11f, 0.58f);
+            harmonyBacking.raycastTarget = false;
+            CanvasGroup harmonyGroup = AddGroup(harmony, 0f);
+
+            RectTransform harmonyDiamond = NewRect("Accent", harmony);
+            Anchor(harmonyDiamond, new Vector2(0f, 0.5f), new Vector2(0.5f, 0.5f), new Vector2(24f, 0f), new Vector2(10f, 10f));
+            Image harmonyDiamondImage = harmonyDiamond.gameObject.AddComponent<Image>();
+            harmonyDiamondImage.color = Gold;
+            harmonyDiamondImage.raycastTarget = false;
+            harmonyDiamond.localEulerAngles = new Vector3(0f, 0f, 45f);
+
+            Text harmonyLabel = NewText("Label", harmony, "SANCTUARY HARMONY  ·  100%", 19, Gold, TextAnchor.MiddleLeft);
+            harmonyLabel.fontStyle = FontStyle.Bold;
+            Stretch((RectTransform)harmonyLabel.transform, 46f, 10f, 0f, 0f);
+
             // --- Center-top discovery banner --------------------------------------
             RectTransform banner = NewRect("Banner", canvasTransform);
             Anchor(banner, new Vector2(0.5f, 1f), new Vector2(0.5f, 1f), new Vector2(0f, -44f), new Vector2(780f, 132f));
@@ -197,6 +216,9 @@ namespace Aether.M03.Editor
             Assign(so, "shardGroup", shardGroup);
             Assign(so, "shardRect", shard);
             Assign(so, "shardText", shardLabel);
+            Assign(so, "harmonyGroup", harmonyGroup);
+            Assign(so, "harmonyRect", harmony);
+            Assign(so, "harmonyText", harmonyLabel);
             Assign(so, "promptGroup", promptGroup);
             Assign(so, "promptText", promptLabel);
             Assign(so, "loreGroup", loreGroup);

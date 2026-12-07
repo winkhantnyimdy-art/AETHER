@@ -72,6 +72,12 @@ namespace Aether.M02
         /// <summary>CP13: keep a loaded save from re-triggering the shrine completion card.</summary>
         public void RestoreDestinationReached() => ReachedDestination = true;
 
+        /// <summary>CP14: world bounds of the shrine destination trigger, for probe teleports.</summary>
+        public Bounds DestinationBounds => destination != null ? destination.bounds : new Bounds(Vector3.zero, Vector3.zero);
+
+        /// <summary>CP14: parent of the "DISCOVERY::&lt;label&gt;" trigger objects.</summary>
+        public Transform DiscoveryRoot => discoveryRoot;
+
         private void LateUpdate()
         {
             if (player == null) return;

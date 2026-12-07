@@ -27,6 +27,7 @@ namespace Aether.M03
         [SerializeField] private AudioClip jumpLandClip;
         [SerializeField] private AudioClip discoveryClip;
         [SerializeField] private AudioClip shrineClip;
+        [SerializeField] private AudioClip harmonyClip;
 
         [Header("Mix (linear 0..1)")]
         [SerializeField, Range(0f, 1f)] private float masterVolume = 1f;
@@ -81,6 +82,7 @@ namespace Aether.M03
         public int DiscoveryChimeCount { get; private set; }
         public int ShrineChordCount { get; private set; }
         public int ShardChimeCount { get; private set; }
+        public int HarmonyChordCount { get; private set; }
 
         private void Awake()
         {
@@ -247,6 +249,13 @@ namespace Aether.M03
             Play(eventSource, shrineClip, eventVolume * 0.45f, 0.86f);
         }
 
+        /// <summary>CP14: warm layered completion chord for reaching 100% Sanctuary Harmony.</summary>
+        public void PlayHarmonyFinale()
+        {
+            HarmonyChordCount++;
+            Play(eventSource, harmonyClip, eventVolume, 1f);
+        }
+
         private void ToggleMute()
         {
             Muted = !Muted;
@@ -314,7 +323,7 @@ namespace Aether.M03
             footstepClips != null && footstepClips.Length >= 2 &&
             footstepClips[0] != null && footstepClips[1] != null &&
             jumpStartClip != null && jumpLandClip != null &&
-            discoveryClip != null && shrineClip != null &&
+            discoveryClip != null && shrineClip != null && harmonyClip != null &&
             muteGroup != null && muteText != null;
 #endif
     }
