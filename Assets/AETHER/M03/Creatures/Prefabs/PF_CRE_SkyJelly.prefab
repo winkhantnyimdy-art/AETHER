@@ -1001,6 +1001,7 @@ MonoBehaviour:
   anchor: {fileID: 6821139209586246299}
   player: {fileID: 0}
   body: {fileID: 0}
+  neckPivot: {fileID: 0}
   swayParts:
   - pivot: {fileID: 2751450819287224392}
     axis: {x: 0, y: 0, z: 1}
@@ -1032,6 +1033,31 @@ MonoBehaviour:
   shySpeed: 2.1
   breathAmplitude: 0.018
   breathSpeed: 0.34
+  grazeAlertRadius: 6
+  grazeDipDegrees: 32
+  grazePeriod: 6.5
+  grazeWalkRadius: 2.6
+  grazeWalkSpeed: 0.55
+  grazeAlertRaiseDegrees: 4
+  hopHeight: 0.16
+  hopPeriod: 0.9
+  hopMoveSpeed: 0.55
+  hopMoveRadius: 1.1
+  hopExciteRadius: 3.4
+  hopExciteHeightBoost: 1.6
+  hopExciteFreqBoost: 1.4
+  hopCuriousRadius: 7
+  hopCuriousTurnSpeed: 140
+  hopSquash: 0.09
+  hopStretch: 0.07
+  hopTiltDegrees: 7
+  crawlRadius: 2.2
+  crawlSpeed: 0.32
+  crawlWaitMin: 2
+  crawlWaitVar: 2.5
+  crawlTurnSpeed: 60
+  crawlRockDegrees: 1.4
+  crawlRockSpeed: 2
 --- !u!1 &7211971659969677392
 GameObject:
   m_ObjectHideFlags: 0

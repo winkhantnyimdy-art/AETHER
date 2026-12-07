@@ -98,6 +98,13 @@ namespace Aether.M02.Editor
             SessionState.SetBool(QuitKey,true);
             Start(M025ScenePath);
         }
+        /// <summary>CP10 verification probe: second wildlife wave (deer/puffling/turtle) under Logs/CP10/driver.</summary>
+        public static void RunM025SessionCP10()
+        {
+            SessionState.SetString(RootKey,Path.GetFullPath("Logs/CP10/driver"));
+            SessionState.SetBool(QuitKey,true);
+            Start(M025ScenePath);
+        }
         private static void Start(string path)
         {
             if(EditorApplication.isPlaying) throw new InvalidOperationException("Stop play before starting a driver session.");
@@ -273,7 +280,7 @@ namespace Aether.M02.Editor
         {
             var all=UnityEngine.Object.FindObjectsByType<Aether.M03.M03CreatureAmbient>(FindObjectsSortMode.None);
             if(all==null||all.Length==0)return "none";
-            int jelly=0,moth=0,fox=0,grounded=0;float foxDist=float.PositiveInfinity;
+            int jelly=0,moth=0,fox=0,deer=0,puffling=0,turtle=0,grounded=0;float foxDist=float.PositiveInfinity;
             foreach(var c in all)
             {
                 if(c==null)continue;
@@ -282,11 +289,14 @@ namespace Aether.M02.Editor
                     case Aether.M03.M03CreatureMode.EtherFloat:jelly++;break;
                     case Aether.M03.M03CreatureMode.FlutterOrbit:moth++;break;
                     case Aether.M03.M03CreatureMode.MeadowPatrol:fox++;foxDist=Mathf.Min(foxDist,c.DistanceToPlayer);break;
+                    case Aether.M03.M03CreatureMode.HerdGraze:deer++;break;
+                    case Aether.M03.M03CreatureMode.HopNest:puffling++;break;
+                    case Aether.M03.M03CreatureMode.SlowCrawl:turtle++;break;
                 }
                 if(c.isActiveAndEnabled)grounded++;
             }
             string states=string.Join("; ",all.Where(c=>c!=null).Select(c=>c.DescribeState()));
-            return $"count={all.Length} jelly={jelly} moth={moth} fox={fox} foxPlayerDist={(float.IsInfinity(foxDist)?"inf":foxDist.ToString("F2"))} active={grounded} states=[{states}]";
+            return $"count={all.Length} jelly={jelly} moth={moth} fox={fox} deer={deer} puffling={puffling} turtle={turtle} foxPlayerDist={(float.IsInfinity(foxDist)?"inf":foxDist.ToString("F2"))} active={grounded} states=[{states}]";
         }
         private static void Audit()
         {
