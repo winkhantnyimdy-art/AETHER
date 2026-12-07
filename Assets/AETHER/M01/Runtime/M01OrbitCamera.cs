@@ -33,6 +33,10 @@ namespace Aether.M01
         [SerializeField, Min(0.01f)] private float foliageCheckInterval = 0.05f;
         [Tooltip("Near plane is clamped to at most this value so close-up framing never clips props.")]
         [SerializeField, Range(0.01f, 0.2f)] private float nearClipCeiling = 0.05f;
+        [Tooltip("Hide radius smoothly expands to this value at the closest orbit distance so dense grass at the lens is culled.")]
+        [SerializeField, Min(0.1f)] private float foliageCloseUpHideDistance = 1.85f;
+        [Tooltip("Orbit distance at or beyond which the normal hide radius applies.")]
+        [SerializeField, Min(0.2f)] private float foliageCloseUpRange = 2.0f;
 
         private Vector3 focus, focusVelocity;
         private float yaw, pitch = 22f, smoothYaw, smoothPitch;
@@ -46,13 +50,25 @@ namespace Aether.M01
         private bool[] foliageHidden;
         private float[] foliageRestoreAt;
         private float foliageTimer;
+        private float foliageCloseUpBlend;
+        private float foliageCloseUpVelocity;
+
+        // Decorative clutter layer assigned by the CP12 scene optimizer. Camera.layerCullDistances
+        // is not serialized with the scene, so it is applied on every load here instead.
+        private const int SmallClutterLayer = 6;
+        private const float SmallClutterCullDistance = 48f;
 
         public float ActualDistance { get; private set; }
         public float RequestedDistance => followDistance;
+        /// <summary>Set the orbit distance as if the player had scrolled there (probe hook).</summary>
+        public void SetOrbitDistance(float value) =>
+            followDistance = Mathf.Clamp(value, distanceLimits.x, distanceLimits.y);
         /// <summary>Cached decorative foliage/shrub renderers eligible for near-camera culling.</summary>
         public int FoliageCandidateCount => foliage != null ? foliage.Length : 0;
         /// <summary>Renderers currently hidden by the near-camera occlusion guard.</summary>
         public int FoliageHiddenCount { get; private set; }
+        /// <summary>Hide radius in effect this check; expands at the closest orbit distance.</summary>
+        public float FoliageHideRadius { get; private set; } = 1.35f;
         /// <summary>Degrees per pointer count; the pause menu slider drives this at runtime.</summary>
         public float MouseSensitivity
         {
@@ -69,6 +85,16 @@ namespace Aether.M01
                 // first geometry from being sliced by the frustum. Never raise it, only cap it.
                 float near = view.nearClipPlane > 0f ? view.nearClipPlane : nearClipCeiling;
                 view.nearClipPlane = Mathf.Min(near, nearClipCeiling);
+
+                // Distance-cull the decorative clutter layer; the scene optimizer puts those props
+                // on layer 6 and this keeps them from drawing past 48 m (they are sub-4 m props).
+                float[] layerCulls = view.layerCullDistances;
+                if (layerCulls == null || layerCulls.Length < 32) layerCulls = new float[32];
+                if (!Mathf.Approximately(layerCulls[SmallClutterLayer], SmallClutterCullDistance))
+                {
+                    layerCulls[SmallClutterLayer] = SmallClutterCullDistance;
+                    view.layerCullDistances = layerCulls;
+                }
             }
         }
 
@@ -201,13 +227,25 @@ namespace Aether.M01
         private void UpdateFoliageOcclusion(float dt)
         {
             if (!foliageOcclusion || foliage == null || foliage.Length == 0) return;
+
+            // Expand the hide radius as the camera reaches its closest orbit distance. Damped so
+            // the radius eases in through the 2 m threshold instead of popping.
+            float closeUpTarget = Mathf.Clamp01((foliageCloseUpRange - ActualDistance) /
+                Mathf.Max(0.01f, foliageCloseUpRange - distanceLimits.x));
+            foliageCloseUpBlend = Mathf.SmoothDamp(foliageCloseUpBlend, closeUpTarget,
+                ref foliageCloseUpVelocity, 0.12f, Mathf.Infinity, dt);
+
             foliageTimer += dt;
             if (foliageTimer < foliageCheckInterval) return;
             foliageTimer = 0f;
 
             Vector3 camPos = transform.position;
-            float hideSqr = foliageHideDistance * foliageHideDistance;
-            float restoreSqr = foliageRestoreDistance * foliageRestoreDistance;
+            float hideDistance = Mathf.Lerp(foliageHideDistance, foliageCloseUpHideDistance,
+                foliageCloseUpBlend);
+            float restoreDistance = hideDistance + (foliageRestoreDistance - foliageHideDistance);
+            FoliageHideRadius = hideDistance;
+            float hideSqr = hideDistance * hideDistance;
+            float restoreSqr = restoreDistance * restoreDistance;
             int hidden = 0;
 
             for (int i = 0; i < foliage.Length; i++)

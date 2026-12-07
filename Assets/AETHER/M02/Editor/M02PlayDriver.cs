@@ -6,8 +6,8 @@ using Aether.M01;
 using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
-using UnityEngine.InputSystem;
-using UnityEngine.InputSystem.LowLevel;
+using UnityEngine.InputSystem;using UnityEngine.InputSystem.LowLevel;
+using UnityEngine.Rendering;
 using UnityEngine.SceneManagement;
 
 namespace Aether.M02.Editor
@@ -36,6 +36,7 @@ namespace Aether.M02.Editor
         private static Command running;
         private static double end,idleSince;
         private static int lastFrame=-1,frames,jumps,landings,overlaps;
+        private static int peakTris,peakDraws,peakSetPass,peakBatched;
         private static float maxSpeed,minY=float.PositiveInfinity,maxY=float.NegativeInfinity;
         private static bool wasGrounded;
         private static double sampleStart;
@@ -112,6 +113,13 @@ namespace Aether.M02.Editor
             SessionState.SetBool(QuitKey,true);
             Start(M025ScenePath);
         }
+        /// <summary>CP12 verification probe: scene optimization + close-up overdraw under Logs/CP12/driver.</summary>
+        public static void RunM025SessionCP12()
+        {
+            SessionState.SetString(RootKey,Path.GetFullPath("Logs/CP12/driver"));
+            SessionState.SetBool(QuitKey,true);
+            Start(M025ScenePath);
+        }
         private static void Start(string path)
         {
             if(EditorApplication.isPlaying) throw new InvalidOperationException("Stop play before starting a driver session.");
@@ -161,9 +169,13 @@ namespace Aether.M02.Editor
             QualitySettings.vSyncCount=0;Application.targetFrameRate=1000;
             Application.runInBackground=true;
             sampleStart=Time.realtimeSinceStartupAsDouble;idleSince=sampleStart;wasGrounded=player.Grounded;
+            var liveCamera=orbit.GetComponent<Camera>();
             Log("LIVE START scene="+SceneManager.GetActiveScene().path+" focus="+Application.isFocused
                 +" vSync="+QualitySettings.vSyncCount+" targetFps="+Application.targetFrameRate
-                +" screen="+Screen.width+"x"+Screen.height);
+                +" screen="+Screen.width+"x"+Screen.height
+                +" farClip="+(liveCamera!=null?liveCamera.farClipPlane:0f)
+                +" clutterCull="+(liveCamera!=null&&liveCamera.layerCullDistances.Length>6?liveCamera.layerCullDistances[6]:0f)
+                +" sceneViews="+Resources.FindObjectsOfTypeAll<UnityEditor.SceneView>().Length);
         }
         private static void Update()
         {
@@ -173,6 +185,12 @@ namespace Aether.M02.Editor
                 if(keyboard==null){if(Time.frameCount<10)return;Setup();}
                 if(lastFrame==Time.frameCount)return;lastFrame=Time.frameCount;
                 frames++;maxSpeed=Mathf.Max(maxSpeed,player.HorizontalSpeed);
+                // Per-frame peak render load between samples: a single frame's triangle spike is
+                // what stalls the GPU, so capture the max rather than the sample-instant value.
+                peakTris=Mathf.Max(peakTris,UnityStats.triangles);
+                peakDraws=Mathf.Max(peakDraws,UnityStats.drawCalls);
+                peakSetPass=Mathf.Max(peakSetPass,UnityStats.setPassCalls);
+                peakBatched=Mathf.Max(peakBatched,UnityStats.staticBatchedDrawCalls+UnityStats.dynamicBatchedDrawCalls+UnityStats.instancedBatchedDrawCalls);
                 minY=Mathf.Min(minY,player.transform.position.y);maxY=Mathf.Max(maxY,player.transform.position.y);
                 if(wasGrounded&&!player.Grounded&&player.VerticalSpeed>1)jumps++;
                 if(!wasGrounded&&player.Grounded)landings++;
@@ -236,6 +254,15 @@ namespace Aether.M02.Editor
                     Log("ISOLATED PROBE teleport (not route evidence)");break;
                 case "respawn":player.Respawn();end=now+.5;break;
                 case "audit":Audit();break;
+                case "sceneview":SetSceneViews(c.x>=0.5f);end=now+.4;break;
+                case "distance":orbit.SetOrbitDistance(c.x);end=now+.6;break;
+                case "shadowdist":QualitySettings.shadowDistance=c.x;Log("SHADOWDIST "+QualitySettings.shadowDistance);end=now+.8;break;
+                case "urpshadow":
+                    if(GraphicsSettings.currentRenderPipeline is UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset urp)
+                        urp.shadowDistance=c.x;
+                    Log("URPSHADOW "+c.x);end=now+.8;break;
+                case "casters":SetCasters(c.x>=0.5f&&c.x<1.5f,c.x>=1.5f);end=now+.8;break;
+                case "ssao":SetSsao(c.x>=0.5f);end=now+.8;break;
                 case "switchM01":SessionState.SetString("AETHER.M02.NextScene","Assets/AETHER/M01/Scenes/M01_PlayableIsland.unity");Cleanup();EditorApplication.ExitPlaymode();break;
                 case "switchM02":SessionState.SetString("AETHER.M02.NextScene",M02SceneBuilder.ScenePath);Cleanup();EditorApplication.ExitPlaymode();break;
                 case "exit":Cleanup();EditorApplication.ExitPlaymode();break;
@@ -270,8 +297,9 @@ namespace Aether.M02.Editor
         {
             var route=UnityEngine.Object.FindFirstObjectByType<M02Route>();var oldRoute=UnityEngine.Object.FindFirstObjectByType<M01Route>();
             double elapsed=Time.realtimeSinceStartupAsDouble-sampleStart;
-            Log($"SAMPLE {tag} pos={player.transform.position:F3} grounded={player.Grounded} speed={player.HorizontalSpeed:F3} vertical={player.VerticalSpeed:F3} active={input.GameplayActive} camera={orbit.ActualDistance:F3}/{orbit.RequestedDistance:F3} yaw={orbit.transform.eulerAngles.y:F1} goal={(route!=null?route.ReachedDestination:oldRoute!=null&&oldRoute.ReachedDestination)} found={(route!=null?route.DiscoveredCount+" / "+route.TotalDiscoveries:"n/a")} pending={(route!=null?string.Join("|",route.PendingDiscoveries):"n/a")} audio={DescribeAudio()} flow={DescribeFlow()} wildlife={DescribeWildlife()} renderedTris={UnityStats.triangles} vertices={UnityStats.vertices} draws={UnityStats.drawCalls} setPass={UnityStats.setPassCalls} batchedDraws={UnityStats.staticBatchedDrawCalls + UnityStats.dynamicBatchedDrawCalls + UnityStats.instancedBatchedDrawCalls} animator={(characterBridge!=null?characterBridge.DescribeState():"none")} observedFPS={frames/Math.Max(.001,elapsed):F1} intervalMaxSpeed={maxSpeed:F3} minY={minY:F3} maxY={maxY:F3} takeoffs={jumps} landings={landings} cameraOverlapFrames={overlaps} foliage={orbit.FoliageHiddenCount}/{orbit.FoliageCandidateCount}");
+            Log($"SAMPLE {tag} pos={player.transform.position:F3} grounded={player.Grounded} speed={player.HorizontalSpeed:F3} vertical={player.VerticalSpeed:F3} active={input.GameplayActive} camera={orbit.ActualDistance:F3}/{orbit.RequestedDistance:F3} yaw={orbit.transform.eulerAngles.y:F1} goal={(route!=null?route.ReachedDestination:oldRoute!=null&&oldRoute.ReachedDestination)} found={(route!=null?route.DiscoveredCount+" / "+route.TotalDiscoveries:"n/a")} pending={(route!=null?string.Join("|",route.PendingDiscoveries):"n/a")} audio={DescribeAudio()} flow={DescribeFlow()} wildlife={DescribeWildlife()} renderedTris={UnityStats.triangles} vertices={UnityStats.vertices} draws={UnityStats.drawCalls} setPass={UnityStats.setPassCalls} batchedDraws={UnityStats.staticBatchedDrawCalls + UnityStats.dynamicBatchedDrawCalls + UnityStats.instancedBatchedDrawCalls} animator={(characterBridge!=null?characterBridge.DescribeState():"none")} observedFPS={frames/Math.Max(.001,elapsed):F1} intervalMaxSpeed={maxSpeed:F3} minY={minY:F3} maxY={maxY:F3} takeoffs={jumps} landings={landings} cameraOverlapFrames={overlaps} foliage={orbit.FoliageHiddenCount}/{orbit.FoliageCandidateCount} hideRadius={orbit.FoliageHideRadius:F2} peakTris={peakTris} peakDraws={peakDraws} peakSetPass={peakSetPass} peakBatched={peakBatched}");
             sampleStart=Time.realtimeSinceStartupAsDouble;frames=jumps=landings=overlaps=0;maxSpeed=0;minY=float.PositiveInfinity;maxY=float.NegativeInfinity;
+            peakTris=peakDraws=peakSetPass=peakBatched=0;
         }
         private static string DescribeAudio()
         {
@@ -310,6 +338,64 @@ namespace Aether.M02.Editor
             }
             string states=string.Join("; ",all.Where(c=>c!=null).Select(c=>c.DescribeState()));
             return $"count={all.Length} jelly={jelly} moth={moth} fox={fox} deer={deer} puffling={puffling} turtle={turtle} foxPlayerDist={(float.IsInfinity(foxDist)?"inf":foxDist.ToString("F2"))} active={grounded} states=[{states}]";
+        }
+        private static readonly List<Renderer> casterRenderers=new List<Renderer>();
+        private static readonly List<UnityEngine.Rendering.ShadowCastingMode> casterModes=new List<UnityEngine.Rendering.ShadowCastingMode>();
+        private static void SetCasters(bool on,bool decorativeOnly)
+        {
+            // Diagnostic only: toggles renderer shadow-caster flags so a sample can attribute the
+            // shadow-pass triangle share. decorativeOnly=off applies to foliage/clutter only.
+            if(casterRenderers.Count==0)
+                foreach(var r in UnityEngine.Object.FindObjectsByType<Renderer>(FindObjectsSortMode.None))
+                { if(r==null)continue; casterRenderers.Add(r); casterModes.Add(r.shadowCastingMode); }
+            int n=0;
+            for(int i=0;i<casterRenderers.Count;i++)
+            {
+                var r=casterRenderers[i]; if(r==null)continue;
+                var mode=on?casterModes[i]:UnityEngine.Rendering.ShadowCastingMode.Off;
+                if(!on&&decorativeOnly&&!IsDecorativeClutter(r.transform))continue;
+                if(r.shadowCastingMode==mode)continue;
+                r.shadowCastingMode=mode;n++;
+            }
+            Log("CASTERS on="+on+" decorative="+decorativeOnly+" changed="+n);
+        }
+        private static readonly string[] DecorativeTokens={"grass","fern","bush","shrub","leaf","leaves","flower","wildflower","mushroom","pebble","clover","weed","plant","ivy","vine","sapling","glint"};
+        private static bool IsDecorativeClutter(Transform t)
+        {
+            for(;t!=null;t=t.parent)
+            {
+                string n=t.name;
+                if(n.StartsWith("AE_CRE_",StringComparison.OrdinalIgnoreCase)||n.Contains("Wildlife",StringComparison.OrdinalIgnoreCase))return false;
+                if(n.StartsWith("AE_CH_",StringComparison.OrdinalIgnoreCase)||n.Contains("YoungExplorer",StringComparison.OrdinalIgnoreCase))return false;
+                if(n.Contains("AncientTwistedTree",StringComparison.OrdinalIgnoreCase)||n.Contains("Perimeter",StringComparison.OrdinalIgnoreCase))return false;
+                for(int i=0;i<DecorativeTokens.Length;i++)
+                    if(n.IndexOf(DecorativeTokens[i],StringComparison.OrdinalIgnoreCase)>=0)return true;
+            }
+            return false;
+        }
+        private static void SetSsao(bool enable)
+        {
+            // Diagnostic only: toggles the SSAO renderer feature's depth-normals prepass at runtime
+            // so a sample can attribute rendered-triangle cost between shadow, SSAO and base passes.
+            int changed=0;
+            foreach(var feature in Resources.FindObjectsOfTypeAll<UnityEngine.Rendering.Universal.ScriptableRendererFeature>())
+            {
+                if(feature==null)continue;
+                if(feature.GetType().Name.IndexOf("ScreenSpaceAmbientOcclusion",StringComparison.OrdinalIgnoreCase)<0)continue;
+                feature.SetActive(enable);changed++;
+            }
+            Log("SSAO "+enable+" features="+changed);
+        }
+        private static void SetSceneViews(bool show)
+        {
+            // The Scene view renders the play-mode scene a second time, so UnityStats counts it.
+            // Closing it isolates the game camera for an honest render measurement (probe only).
+            var windows=Resources.FindObjectsOfTypeAll<UnityEditor.SceneView>();
+            int existing=0;
+            foreach(var window in windows){if(window==null)continue;existing++;
+                if(show)window.Repaint();else window.Close();}
+            if(show&&existing==0)EditorWindow.GetWindow(typeof(UnityEditor.SceneView));
+            Log("SCENEVIEWS now="+existing+" show="+show);
         }
         private static void Audit()
         {
