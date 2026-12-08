@@ -13,7 +13,11 @@ namespace Aether.M01
         private InputAction move, look, jump, sprint;
         private InputAction releaseCursor, captureCursor, reset, zoom;
 
-        public bool GameplayActive => Application.isFocused && Cursor.lockState == CursorLockMode.Locked;
+        public bool GameplayActive => ForceGameplayActive
+            || (Application.isFocused && Cursor.lockState == CursorLockMode.Locked);
+        /// <summary>CP16 showcase capture only: an offline render runs windowed and may lose OS
+        /// focus while frames are written, which must not freeze the player. Never set in play.</summary>
+        public static bool ForceGameplayActive { get; set; }
         /// <summary>
         /// False while a full-screen overlay (title, pause, completion) owns the pointer; auto
         /// capture on click is then suppressed so a UI click cannot re-lock the cursor behind it.

@@ -84,6 +84,14 @@ namespace Aether.M03
         public int ShardChimeCount { get; private set; }
         public int HarmonyChordCount { get; private set; }
 
+        /// <summary>CP16: every one-shot that reaches an AudioSource is reported here with the
+        /// exact volume and pitch it was played at (clip, volume, pitch). The showcase recorder
+        /// uses it to rebuild the mix offline, frame-locked to the captured video.</summary>
+        public static event System.Action<AudioClip, float, float> SoundPlayed;
+
+        /// <summary>CP16: current ambience gain (Perlin gusts) for the offline mix envelope.</summary>
+        public float AmbientVolume => ambientSource != null ? ambientSource.volume : 0f;
+
         private void Awake()
         {
             if (route == null) route = FindFirstObjectByType<M02Route>();
@@ -222,6 +230,7 @@ namespace Aether.M03
             float volume = footstepVolume * speedScale * Random.Range(0.85f, 1.08f);
             voice.pitch = 1f + Random.Range(-0.055f, 0.045f);
             voice.PlayOneShot(clip, volume);
+            SoundPlayed?.Invoke(clip, Mathf.Clamp01(volume), voice.pitch);
         }
 
         private void HandleDiscoveryUnlocked(string label)
@@ -302,6 +311,7 @@ namespace Aether.M03
             if (source == null || clip == null) return;
             source.pitch = pitch;
             source.PlayOneShot(clip, Mathf.Clamp01(volume));
+            SoundPlayed?.Invoke(clip, Mathf.Clamp01(volume), pitch);
         }
 
         private static bool MuteHeld()

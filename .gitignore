@@ -26,3 +26,6 @@ Thumbs.db
 
 # CP15 rollback backup (local only, including generated .meta files)
 M025.preCP15.unity*
+
+# CP16 rollback backup (local only, including generated .meta files)
+M025.preCP16.unity*

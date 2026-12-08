@@ -63,6 +63,17 @@ namespace Aether.M01
         /// <summary>Set the orbit distance as if the player had scrolled there (probe hook).</summary>
         public void SetOrbitDistance(float value) =>
             followDistance = Mathf.Clamp(value, distanceLimits.x, distanceLimits.y);
+        /// <summary>CP16 showcase hook: aim the orbit (degrees) without synthesising pointer
+        /// deltas. The existing smoothing in LateUpdate still eases the move.</summary>
+        public void SetOrbitAngles(float yawDegrees, float pitchDegrees)
+        {
+            yaw = yawDegrees;
+            pitch = Mathf.Clamp(pitchDegrees, pitchLimits.x, pitchLimits.y);
+        }
+        /// <summary>Target orbit yaw in degrees (smoothing not applied).</summary>
+        public float OrbitYaw => yaw;
+        /// <summary>Target orbit pitch in degrees (smoothing not applied).</summary>
+        public float OrbitPitch => pitch;
         /// <summary>Cached decorative foliage/shrub renderers eligible for near-camera culling.</summary>
         public int FoliageCandidateCount => foliage != null ? foliage.Length : 0;
         /// <summary>Renderers currently hidden by the near-camera occlusion guard.</summary>

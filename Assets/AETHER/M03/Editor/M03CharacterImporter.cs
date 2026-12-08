@@ -406,7 +406,10 @@ namespace Aether.M03.Editor
             visual.transform.SetParent(player.transform, false);
             float feetY = cc.center.y - cc.height * 0.5f; // capsule bottom = ground contact plane
             visual.transform.localPosition = new Vector3(0f, feetY, 0f);
-            visual.transform.localRotation = Quaternion.identity;
+            // CP16: the FBX rig is authored facing -Z while M01PlayerController points the player
+            // root along the movement vector (+Z). Correct the visual child, never the root, so
+            // the animation and the controller keep their own conventions.
+            visual.transform.localRotation = Quaternion.Euler(0f, 180f, 0f);
 
             Animator animator = visual.GetComponent<Animator>();
             if (animator == null) animator = visual.AddComponent<Animator>(); // Unity null check, not ??
