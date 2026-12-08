@@ -33,6 +33,14 @@ namespace Aether.M03.Editor
         private const string PlayerName = "Explorer - M02 placeholder";
         private const string VisualName = "YoungExplorer";
 
+        // CP15: the M01 stand-in visuals built by M02SceneBuilder (teal capsule torso, gold
+        // sphere head, gold "forward indicator" visor and dark box backpack). They are removed
+        // so that only the imported Young Explorer rig renders on the player.
+        private static readonly string[] PlaceholderVisualNames =
+        {
+            "Body", "Head", "Forward indicator", "Backpack", "Visor",
+        };
+
         // (clip name, first frame, last frame, loop) — CP05-08 §4 clip table @24 FPS.
         private static readonly (string Base, float First, float Last, bool Loop)[] ClipTable =
         {
@@ -386,6 +394,9 @@ namespace Aether.M03.Editor
             if (cc == null || controllerScript == null || cam == null)
                 throw new InvalidOperationException("Player is missing CharacterController/M01PlayerController or the scene has no M01OrbitCamera");
 
+            // CP15: strip the M01 placeholder primitives so a re-run never resurrects them.
+            int stripped = StripPlaceholderVisuals(player);
+
             // Idempotent: rebuild the visual child if a previous run wired one.
             Transform old = player.transform.Find(VisualName);
             if (old != null) UnityEngine.Object.DestroyImmediate(old.gameObject);
@@ -438,7 +449,51 @@ namespace Aether.M03.Editor
 
             EditorSceneManager.MarkSceneDirty(scene);
             EditorSceneManager.SaveScene(scene);
-            Log($"WIRE OK scene saved. cc(center={cc.center} height={cc.height} radius={cc.radius}) feetY={feetY:F3} visualHeight={heightWorld:F3} headLocal={headLocal:F3} focusOffset {oldOffset}->{newOffset} bridge.player='{controllerScript.name}' layer={visual.layer}");
+            Log($"WIRE OK scene saved. placeholdersRemoved={stripped} cc(center={cc.center} height={cc.height} radius={cc.radius}) feetY={feetY:F3} visualHeight={heightWorld:F3} headLocal={headLocal:F3} focusOffset {oldOffset}->{newOffset} bridge.player='{controllerScript.name}' layer={visual.layer}");
+        }
+
+        // ------------------------------------------------------------------ CP15 cleanup
+
+        /// <summary>CP15: removes the legacy M01 stand-in primitives (teal capsule torso,
+        /// sphere head, visor cube and box backpack) from the player root and its placeholder
+        /// child group. The CharacterController, M01Input, M01PlayerController and the
+        /// imported Young Explorer prefab instance are never touched. Idempotent; callable
+        /// from the finalizer as well as from a full import re-run.</summary>
+        public static int StripPlaceholderVisuals(GameObject player)
+        {
+            if (player == null) throw new ArgumentNullException(nameof(player));
+            int removed = 0;
+
+            // A primitive MeshFilter/MeshRenderer added directly to the player root.
+            foreach (MeshFilter filter in player.GetComponents<MeshFilter>())
+            {
+                Log("STRIP removing root MeshFilter '" + (filter.sharedMesh != null ? filter.sharedMesh.name : "null") + "'");
+                UnityEngine.Object.DestroyImmediate(filter);
+                removed++;
+            }
+            foreach (MeshRenderer renderer in player.GetComponents<MeshRenderer>())
+            {
+                Log("STRIP removing root MeshRenderer '" + renderer.name + "'");
+                UnityEngine.Object.DestroyImmediate(renderer);
+                removed++;
+            }
+
+            // The placeholder child group. Skip the imported rig and any other prefab instance.
+            for (int i = player.transform.childCount - 1; i >= 0; i--)
+            {
+                Transform child = player.transform.GetChild(i);
+                if (child.name == VisualName) continue;
+                if (PrefabUtility.IsPartOfPrefabInstance(child.gameObject)) continue;
+                bool named = Array.IndexOf(PlaceholderVisualNames, child.name) >= 0;
+                bool primitive = child.GetComponentInChildren<MeshFilter>(true) != null;
+                if (!named && !primitive) continue;
+                Log("STRIP removing placeholder visual '" + child.name + "'");
+                UnityEngine.Object.DestroyImmediate(child.gameObject);
+                removed++;
+            }
+
+            Log("STRIP placeholder visuals removed=" + removed);
+            return removed;
         }
 
         // ------------------------------------------------------------------ reporting

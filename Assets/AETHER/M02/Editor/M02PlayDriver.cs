@@ -45,6 +45,8 @@ namespace Aether.M02.Editor
         private static M01Input input;
         private static Aether.M03.M03ExplorerAnimator characterBridge;
         private static string keysHeld="";
+        // CP15: runtime error budget for the release probe.
+        private static int loggedErrors,loggedExceptions;
 
         static M02PlayDriver()
         {
@@ -134,6 +136,13 @@ namespace Aether.M02.Editor
             SessionState.SetBool(QuitKey,true);
             Start(M025ScenePath);
         }
+        /// <summary>CP15 release probe: clean player visual + full progression checklist under Logs/CP15/driver.</summary>
+        public static void RunM025SessionCP15()
+        {
+            SessionState.SetString(RootKey,Path.GetFullPath("Logs/CP15/driver"));
+            SessionState.SetBool(QuitKey,true);
+            Start(M025ScenePath);
+        }
         private static void Start(string path)
         {
             if(EditorApplication.isPlaying) throw new InvalidOperationException("Stop play before starting a driver session.");
@@ -173,6 +182,8 @@ namespace Aether.M02.Editor
             input=UnityEngine.Object.FindFirstObjectByType<M01Input>();
             characterBridge=UnityEngine.Object.FindFirstObjectByType<Aether.M03.M03ExplorerAnimator>();
             if(player==null||orbit==null||input==null) throw new InvalidOperationException("Missing live gameplay components.");
+            loggedErrors=loggedExceptions=0;
+            Application.logMessageReceivedThreaded+=HandleLogMessage;
             foreach(var device in InputSystem.devices.ToArray())
                 if((device is Keyboard || device is Mouse) && device.enabled){Disabled.Add(device);InputSystem.DisableDevice(device);}
             keyboard=InputSystem.AddDevice<Keyboard>("M02ObservationKeyboard");
@@ -361,6 +372,36 @@ namespace Aether.M02.Editor
                     SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
                     end=now+1.2;break;
                 case "audit":Audit();break;
+                case "cp15check":
+                {
+                    int wildlife=UnityEngine.Object.FindObjectsByType<Aether.M03.M03CreatureAmbient>(FindObjectsSortMode.None).Length;
+                    int shardTotal=UnityEngine.Object.FindObjectsByType<Aether.M03.M03LightShard>(FindObjectsSortMode.None).Length;
+                    int loreTotal=UnityEngine.Object.FindObjectsByType<Aether.M03.M03LoreStone>(FindObjectsSortMode.None).Length;
+                    Transform visual=player!=null?player.transform.Find("YoungExplorer"):null;
+                    int meshOutside=0,renderersOutside=0,skinned=0;
+                    if(player!=null)
+                    {
+                        foreach(var filter in player.GetComponentsInChildren<MeshFilter>(true))
+                            if(visual==null||!filter.transform.IsChildOf(visual))meshOutside++;
+                        foreach(var renderer in player.GetComponentsInChildren<Renderer>(true))
+                            if(visual==null||!renderer.transform.IsChildOf(visual))renderersOutside++;
+                        if(visual!=null)skinned=visual.GetComponentsInChildren<SkinnedMeshRenderer>(true).Length;
+                    }
+                    bool rigOnly=visual!=null&&skinned>0&&meshOutside==0&&renderersOutside==0;
+                    bool progression=Aether.M03.M03SanctuarySave.CollectedShardCount==7
+                        &&Aether.M03.M03SanctuarySave.ReadLoreCount==3
+                        &&Aether.M03.M03SanctuarySave.HarmonyAchieved;
+                    bool clean=loggedErrors==0&&loggedExceptions==0;
+                    bool pass=rigOnly&&wildlife==10&&progression&&clean;
+                    Log($"CP15CHECK pass={pass} rigOnly={rigOnly} visual={(visual!=null?visual.name:"missing")} skinnedRenderers={skinned}"
+                        +$" meshFiltersOutsideRig={meshOutside} renderersOutsideRig={renderersOutside}"
+                        +$" wildlife={wildlife} shards={Aether.M03.M03SanctuarySave.CollectedShardCount}/{shardTotal}"
+                        +$" lore={Aether.M03.M03SanctuarySave.ReadLoreCount}/{loreTotal}"
+                        +$" landmarks={Aether.M03.M03SanctuarySave.LandmarkCount}/3"
+                        +$" shrine={(Aether.M03.M03SanctuarySave.ShrineAwakened?1:0)} harmony={(Aether.M03.M03SanctuarySave.HarmonyAchieved?1:0)}"
+                        +$" errors={loggedErrors} exceptions={loggedExceptions} compiling={EditorApplication.isCompiling}"+(pass?" PASS":" FAIL"));
+                    end=now+.5;break;
+                }
                 case "sceneview":SetSceneViews(c.x>=0.5f);end=now+.4;break;
                 case "distance":orbit.SetOrbitDistance(c.x);end=now+.6;break;
                 case "shadowdist":QualitySettings.shadowDistance=c.x;Log("SHADOWDIST "+QualitySettings.shadowDistance);end=now+.8;break;
@@ -577,10 +618,16 @@ namespace Aether.M02.Editor
         }
         private static void Cleanup()
         {
+            Application.logMessageReceivedThreaded-=HandleLogMessage;
             if(keyboard!=null){InputSystem.QueueStateEvent(keyboard,new KeyboardState());InputSystem.RemoveDevice(keyboard);keyboard=null;}
             if(mouse!=null){InputSystem.RemoveDevice(mouse);mouse=null;}
             foreach(var device in Disabled)if(device.added)InputSystem.EnableDevice(device);
             Disabled.Clear();keysHeld="";running=null;Queue.Clear();
+        }
+        private static void HandleLogMessage(string condition,string stackTrace,LogType type)
+        {
+            if(type==LogType.Exception)loggedExceptions++;
+            else if(type==LogType.Error||type==LogType.Assert)loggedErrors++;
         }
         private static void Log(string text)
         {

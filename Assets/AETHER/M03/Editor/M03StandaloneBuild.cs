@@ -13,11 +13,13 @@ namespace Aether.M03.Editor
     /// Batch entries:
     ///   -executeMethod Aether.M03.Editor.M03StandaloneBuild.BuildCP08
     ///   -executeMethod Aether.M03.Editor.M03StandaloneBuild.BuildCP11
+    ///   -executeMethod Aether.M03.Editor.M03StandaloneBuild.BuildCP15
     /// </summary>
     public static class M03StandaloneBuild
     {
         private const string CP08OutputPath = "Builds/AETHER_CP08/AETHER.exe";
         private const string CP11OutputPath = "Builds/AETHER_CP11/AETHER.exe";
+        private const string CP15OutputPath = "Builds/AETHER_CP15/AETHER.exe";
         private const string RequiredFirstScene = "Assets/AETHER/M02/Scenes/M02_ForestSanctuary_M025.unity";
 
         [MenuItem("AETHER/M03/Build Windows x64 (CP08 gate)")]
@@ -27,11 +29,18 @@ namespace Aether.M03.Editor
         [MenuItem("AETHER/M03/Build Windows x64 (CP11 gate)")]
         public static void BuildCP11Menu() => BuildCP11();
 
+        /// <summary>CP15 release: v1.0 Windows x64 package.</summary>
+        [MenuItem("AETHER/M03/Build Windows x64 (CP15 release)")]
+        public static void BuildCP15Menu() => BuildCP15();
+
         /// <summary>Batch-mode entry used by the CP08 checkpoint command line.</summary>
         public static void BuildCP08() => Build(CP08OutputPath);
 
         /// <summary>Batch-mode entry used by the CP11 checkpoint command line.</summary>
         public static void BuildCP11() => Build(CP11OutputPath);
+
+        /// <summary>Batch-mode entry used by the CP15 release line.</summary>
+        public static void BuildCP15() => Build(CP15OutputPath);
 
         private static void Build(string outputPath)
         {
