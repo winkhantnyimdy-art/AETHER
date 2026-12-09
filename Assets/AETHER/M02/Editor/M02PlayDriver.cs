@@ -143,6 +143,13 @@ namespace Aether.M02.Editor
             SessionState.SetBool(QuitKey,true);
             Start(M025ScenePath);
         }
+        /// <summary>CP18 probe: shard lighting ramp, footstep dust, and Photo Mode under Logs/CP18/driver.</summary>
+        public static void RunM025SessionCP18()
+        {
+            SessionState.SetString(RootKey,Path.GetFullPath("Logs/CP18/driver"));
+            SessionState.SetBool(QuitKey,true);
+            Start(M025ScenePath);
+        }
         private static void Start(string path)
         {
             if(EditorApplication.isPlaying) throw new InvalidOperationException("Stop play before starting a driver session.");
@@ -402,6 +409,57 @@ namespace Aether.M02.Editor
                         +$" errors={loggedErrors} exceptions={loggedExceptions} compiling={EditorApplication.isCompiling}"+(pass?" PASS":" FAIL"));
                     end=now+.5;break;
                 }
+                // CP18 polish probes ------------------------------------------------------
+                case "atmosphere":
+                {
+                    var atmosphere=UnityEngine.Object.FindFirstObjectByType<Aether.M03.M03ShardAtmosphere>();
+                    Log("ATMOSPHERE ["+(c.tag??"")+"] "+(atmosphere!=null?atmosphere.DescribeState():"missing"));
+                    end=now+.5;break;
+                }
+                case "dust":
+                {
+                    var dust=UnityEngine.Object.FindFirstObjectByType<Aether.M03.M03FootstepDust>();
+                    Log("DUST ["+(c.tag??"")+"] "+(dust!=null?dust.DescribeState():"missing"));
+                    end=now+.5;break;
+                }
+                case "photo":
+                {
+                    var photo=UnityEngine.Object.FindFirstObjectByType<Aether.M03.M03PhotoMode>();
+                    Log("PHOTO ["+(c.tag??"")+"] "+(photo!=null?photo.DescribeState():"missing")+" flow="+DescribeFlow());
+                    end=now+.5;break;
+                }
+                case "cp18check":
+                {
+                    var atmosphere=UnityEngine.Object.FindFirstObjectByType<Aether.M03.M03ShardAtmosphere>();
+                    var dust=UnityEngine.Object.FindFirstObjectByType<Aether.M03.M03FootstepDust>();
+                    var photo=UnityEngine.Object.FindFirstObjectByType<Aether.M03.M03PhotoMode>();
+                    var flow=UnityEngine.Object.FindFirstObjectByType<Aether.M03.M03GameFlowUI>();
+                    int wildlife=UnityEngine.Object.FindObjectsByType<Aether.M03.M03CreatureAmbient>(FindObjectsSortMode.None).Length;
+                    int shards=Aether.M03.M03SanctuarySave.CollectedShardCount;
+                    bool atmosphereWired=atmosphere!=null&&atmosphere.HasCompleteWiring;
+                    bool atmosphereGoal=atmosphere!=null&&atmosphere.ShardTarget==7&&atmosphere.Progress01>.95f;
+                    bool dustWired=dust!=null&&dust.HasCompleteWiring;
+                    bool dustEmitted=dust!=null&&dust.EmissionCount>0&&dust.PeakParticles>0;
+                    bool photoWired=photo!=null&&photo.HasCompleteWiring;
+                    bool photoClosed=photo==null||!photo.IsActive;
+                    bool photoToggled=photo!=null&&photo.ToggleCount>=1;
+                    bool paused=flow!=null&&flow.PausedVisible;
+                    bool timeScaleOk=Mathf.Approximately(Time.timeScale,1f);
+                    bool clean=loggedErrors==0&&loggedExceptions==0;
+                    bool pass=shards==7&&wildlife==10&&timeScaleOk&&!paused
+                        &&atmosphereWired&&atmosphereGoal&&dustWired&&dustEmitted
+                        &&photoWired&&photoClosed&&photoToggled&&clean;
+                    Log($"CP18CHECK pass={pass} shards={shards}/7 wildlife={wildlife}"
+                        +$" atmosphereWired={atmosphereWired} shardTarget={(atmosphere!=null?atmosphere.ShardTarget:-1)}"
+                        +$" progress={(atmosphere!=null?atmosphere.Progress01:0f):F3} fireflies={(atmosphere!=null?atmosphere.FireflyParticles:-1)}"
+                        +$" dustWired={dustWired} dustEmissions={(dust!=null?dust.EmissionCount:-1)}"
+                        +$" dustPeak={(dust!=null?dust.PeakParticles:-1)} dustLive={(dust!=null?dust.LiveParticles:-1)}"
+                        +$" photoWired={photoWired} photoClosed={photoClosed} photoToggles={(photo!=null?photo.ToggleCount:-1)}"
+                        +$" paused={paused} timeScale={Time.timeScale:F2}"
+                        +$" errors={loggedErrors} exceptions={loggedExceptions} compiling={EditorApplication.isCompiling}"
+                        +(pass?" PASS":" FAIL"));
+                    end=now+.5;break;
+                }
                 case "sceneview":SetSceneViews(c.x>=0.5f);end=now+.4;break;
                 case "distance":orbit.SetOrbitDistance(c.x);end=now+.6;break;
                 case "shadowdist":QualitySettings.shadowDistance=c.x;Log("SHADOWDIST "+QualitySettings.shadowDistance);end=now+.8;break;
@@ -457,6 +515,9 @@ namespace Aether.M02.Editor
                     case "m":keys.Add(Key.M);break;
                     case "p":keys.Add(Key.P);break;
                     case "e":keys.Add(Key.E);break;
+                    case "h":keys.Add(Key.H);break;
+                    case "f":keys.Add(Key.F);break;
+                    case "q":keys.Add(Key.Q);break;
                     case "enter":keys.Add(Key.Enter);break;
                     case "up":keys.Add(Key.UpArrow);break;
                     case "down":keys.Add(Key.DownArrow);break;

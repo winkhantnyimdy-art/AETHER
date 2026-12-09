@@ -88,6 +88,7 @@ namespace Aether.M03
 
         /// <summary>The title card is on screen (pointer and time are free).</summary>
         public bool TitleVisible => screen == FlowScreen.Title;
+        public bool PlayingVisible => screen == FlowScreen.Playing;
         public bool PausedVisible => screen == FlowScreen.Paused;
         public bool CompletionVisible => screen == FlowScreen.Complete;
         public float Volume01 => volumeSlider != null ? volumeSlider.value : -1f;
@@ -215,7 +216,10 @@ namespace Aether.M03
                 case FlowScreen.Playing:
                     // CP13: while an inscription card is up, Escape belongs to the card. The
                     // closed-frame check covers the frame where the card closed before this ran.
-                    if (pausePressed && !M03ExplorationHUD.AnyLoreOpen
+                    // CP18: P toggles Photo Mode, and the press that enters or exits it belongs to
+                    // the photo camera, never to this menu.
+                    if (pausePressed && M03PhotoMode.InputConsumedThisFrame != Time.frameCount
+                        && !M03ExplorationHUD.AnyLoreOpen
                         && M03ExplorationHUD.LoreClosedFrame != Time.frameCount) PauseGame();
                     break;
                 case FlowScreen.Paused:

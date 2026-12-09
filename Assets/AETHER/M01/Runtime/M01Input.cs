@@ -13,8 +13,10 @@ namespace Aether.M01
         private InputAction move, look, jump, sprint;
         private InputAction releaseCursor, captureCursor, reset, zoom;
 
-        public bool GameplayActive => ForceGameplayActive
-            || (Application.isFocused && Cursor.lockState == CursorLockMode.Locked);
+        public bool GameplayActive => !SuppressGameplay && (ForceGameplayActive
+            || (Application.isFocused && Cursor.lockState == CursorLockMode.Locked));
+        /// <summary>CP18 Photo Mode owns the camera and keyboard; gameplay input is muted.</summary>
+        public bool SuppressGameplay { get; set; }
         /// <summary>CP16 showcase capture only: an offline render runs windowed and may lose OS
         /// focus while frames are written, which must not freeze the player. Never set in play.</summary>
         public static bool ForceGameplayActive { get; set; }
@@ -65,6 +67,8 @@ namespace Aether.M01
 
         private void Update()
         {
+            // CP18: Photo Mode already consumed this frame's P/Esc; never release the cursor.
+            if (M03PhotoMode.InputConsumedThisFrame == Time.frameCount) return;
             if (!AllowAutoCapture)
             {
                 if (Cursor.lockState == CursorLockMode.Locked) SetCursor(false);
