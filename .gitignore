@@ -32,3 +32,9 @@ M025.preCP16.unity*
 
 # CP18 rollback backup (local only, including generated .meta files)
 M025.preCP18.unity*
+
+# Any CP rollback backup (local only, including generated .meta files)
+*.preCP*.unity*
+
+# Plastic SCM workspace metadata (local only)
+.plastic/
