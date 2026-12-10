@@ -133,8 +133,12 @@ def main(showcase_dir, out_mp4):
         "ffmpeg", "-y", "-hide_banner", "-loglevel", "warning",
         "-framerate", str(fps), "-i", os.path.join(showcase_dir, "frames", "%05d.jpg"),
         "-i", wav_path,
+        # JPEG sources are full-range; convert to limited-range 4:2:0 or the output is
+        # tagged yuvj420p (full range), which TikTok/ffprobe reject as yuv420p.
+        "-vf", "scale=1080:1920:in_range=full:out_range=tv,format=yuv420p",
         "-c:v", "libx264", "-preset", "slow", "-crf", "18",
-        "-pix_fmt", "yuv420p", "-profile:v", "high", "-movflags", "+faststart",
+        "-pix_fmt", "yuv420p", "-color_range", "tv",
+        "-profile:v", "high", "-movflags", "+faststart",
         "-c:a", "aac", "-b:a", "192k", "-ar", str(SR),
         "-shortest", out_mp4,
     ]
